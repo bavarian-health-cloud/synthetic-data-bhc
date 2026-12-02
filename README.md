@@ -32,4 +32,5 @@ shasum -a 256 -c <(awk -F, 'NR>1 {print $6"  "$1}' manifest.csv)
 
 ## Licence
 
-Apache License 2.0. See `LICENSE`.
+- **Data** (`data/`, `manifest.csv`): [Creative Commons Attribution 4.0 International](LICENSE-DATA) (CC-BY-4.0). Attribution: Bavarian Health Cloud GmbH, generated with Synthea (MITRE Corporation) via medblocks/synthea_highmed.
+- **Code and documentation** (`README.md`): [Apache License 2.0](LICENSE).
