@@ -1,0 +1,909 @@
+{
+  "resourceType": "Bundle",
+  "type": "transaction",
+  "entry": [ {
+    "fullUrl": "urn:uuid:4b5dd69d-68c4-ef40-fef5-7a25aee32841",
+    "resource": {
+      "resourceType": "Patient",
+      "id": "4b5dd69d-68c4-ef40-fef5-7a25aee32841",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient" ]
+      },
+      "identifier": [ {
+        "use": "usual",
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "MR"
+          } ]
+        },
+        "system": "https://www.example.org/fhir/sid/patienten",
+        "value": "81907496"
+      }, {
+        "use": "official",
+        "type": {
+          "coding": [ {
+            "system": "http://fhir.de/CodeSystem/identifier-type-de-basis",
+            "code": "GKV"
+          } ]
+        },
+        "system": "http://fhir.de/NamingSystem/gkv/kvid-10",
+        "value": "T152463896"
+      }, {
+        "use": "secondary",
+        "type": {
+          "coding": [ {
+            "system": "http://fhir.de/CodeSystem/identifier-type-de-basis",
+            "code": "PKV"
+          } ]
+        },
+        "system": "http://fhir.de/NamingSystem/gkv/kvid-10",
+        "value": "722224"
+      } ],
+      "name": [ {
+        "use": "official",
+        "family": "Hein",
+        "given": [ "Elsa", "Addison" ]
+      } ],
+      "telecom": [ {
+        "system": "phone",
+        "value": "030-446-1219",
+        "use": "home"
+      } ],
+      "gender": "female",
+      "birthDate": "2026-10-23",
+      "address": [ {
+        "line": [ "563 Busch Park" ],
+        "city": "Chelmsford",
+        "state": "MA",
+        "postalCode": "00000",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Patient"
+    }
+  }, {
+    "fullUrl": "urn:uuid:a153c519-7543-808e-27fa-783fd38688c9",
+    "resource": {
+      "resourceType": "ResearchSubject",
+      "id": "a153c519-7543-808e-27fa-783fd38688c9",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/ResearchSubject" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "ANON"
+          } ]
+        },
+        "system": "https://www.example.org/fhir/core/sid/SubjectIdentificationCode",
+        "value": "90841"
+      } ],
+      "status": "candidate",
+      "period": {
+        "start": "2026-10-23T11:14:59+00:00",
+        "end": "2026-12-04T11:14:59+00:00"
+      },
+      "individual": {
+        "reference": "Patient/4b5dd69d-68c4-ef40-fef5-7a25aee32841"
+      },
+      "consent": {
+        "reference": "Consent/a5fa6e31-7d44-0917-4759-a86075884db4"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "ResearchSubject"
+    }
+  }, {
+    "fullUrl": "urn:uuid:a5fa6e31-7d44-0917-4759-a86075884db4",
+    "resource": {
+      "resourceType": "Consent",
+      "id": "a5fa6e31-7d44-0917-4759-a86075884db4",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/modul-consent/StructureDefinition/mii-pr-consent-einwilligung" ]
+      },
+      "status": "active",
+      "scope": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/consentscope",
+          "code": "research",
+          "display": "Consent to participate in research protocol and information sharing required"
+        } ],
+        "text": "Consent to participate in research protocol and information sharing required"
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "57016-8",
+          "display": "Consent"
+        } ],
+        "text": "Consent"
+      }, {
+        "coding": [ {
+          "system": "https://www.medizininformatik-initiative.de/fhir/modul-consent/CodeSystem/mii-cs-consent-consent_category",
+          "code": "2.16.840.1.113883.3.1937.777.24.2.184",
+          "display": "Einwilligungserklärung"
+        } ],
+        "text": "Einwilligungserklärung"
+      } ],
+      "patient": {
+        "reference": "Patient/4b5dd69d-68c4-ef40-fef5-7a25aee32841"
+      },
+      "dateTime": "2026-12-04T11:14:59+00:00",
+      "policy": [ {
+        "uri": "urn:oid:2.16.840.1.113883.3.1937.777.24.2.1791"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Consent"
+    }
+  }, {
+    "fullUrl": "urn:uuid:e71b7ebd-ccba-460b-a171-eeee2252eed0",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "e71b7ebd-ccba-460b-a171-eeee2252eed0",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Vitalstatus" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "survey"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "67162-8"
+        } ]
+      },
+      "subject": {
+        "reference": "Patient/4b5dd69d-68c4-ef40-fef5-7a25aee32841"
+      },
+      "effectiveDateTime": "2026-12-04T11:14:59+00:00",
+      "valueCodeableConcept": {
+        "coding": [ {
+          "system": "https://www.medizininformatik-initiative.de/fhir/core/modul-person/CodeSystem/Vitalstatus",
+          "code": "L"
+        } ]
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:dd09025f-4d3f-c09d-c861-0e84abe12c3d",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "dd09025f-4d3f-c09d-c861-0e84abe12c3d",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "dd09025f-4d3f-c09d-c861-0e84abe12c3d"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:4b5dd69d-68c4-ef40-fef5-7a25aee32841",
+        "display": "Elsa Addison Hein"
+      },
+      "period": {
+        "start": "2026-10-23T11:14:59+00:00",
+        "end": "2026-10-23T11:29:59+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|10ffe7b1-2f94-3f12-9288-679da05a1ec9",
+        "display": "WESTFORD INTERNAL MEDICINE PC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:5ff8a551-bc11-26a2-593e-385d184d14b8",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "5ff8a551-bc11-26a2-593e-385d184d14b8",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:4b5dd69d-68c4-ef40-fef5-7a25aee32841"
+      },
+      "encounter": {
+        "reference": "urn:uuid:dd09025f-4d3f-c09d-c861-0e84abe12c3d"
+      },
+      "onsetDateTime": "2026-10-23T11:14:59+00:00",
+      "recordedDate": "2026-10-23T11:14:59+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:600bddd4-8c22-d92b-e4ca-b0b859014ed0",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "600bddd4-8c22-d92b-e4ca-b0b859014ed0",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "6690-2",
+          "display": "Leukocytes [#/volume] in Blood by Automated count"
+        } ],
+        "text": "Leukocytes [#/volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:4b5dd69d-68c4-ef40-fef5-7a25aee32841"
+      },
+      "encounter": {
+        "reference": "urn:uuid:dd09025f-4d3f-c09d-c861-0e84abe12c3d"
+      },
+      "effectiveDateTime": "2026-10-23T11:14:59+00:00",
+      "issued": "2026-10-23T11:14:59.591+00:00",
+      "valueQuantity": {
+        "value": 3.7332,
+        "unit": "10*3/uL",
+        "system": "http://unitsofmeasure.org",
+        "code": "10*3/uL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:43bcd010-46c4-f39d-6a8f-04440069c6c5",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "43bcd010-46c4-f39d-6a8f-04440069c6c5",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "789-8",
+          "display": "Erythrocytes [#/volume] in Blood by Automated count"
+        } ],
+        "text": "Erythrocytes [#/volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:4b5dd69d-68c4-ef40-fef5-7a25aee32841"
+      },
+      "encounter": {
+        "reference": "urn:uuid:dd09025f-4d3f-c09d-c861-0e84abe12c3d"
+      },
+      "effectiveDateTime": "2026-10-23T11:14:59+00:00",
+      "issued": "2026-10-23T11:14:59.591+00:00",
+      "valueQuantity": {
+        "value": 5.4881,
+        "unit": "10*6/uL",
+        "system": "http://unitsofmeasure.org",
+        "code": "10*6/uL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:f8a10b4b-a14c-3c86-02d7-84719acaffd3",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "f8a10b4b-a14c-3c86-02d7-84719acaffd3",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "718-7",
+          "display": "Hemoglobin [Mass/volume] in Blood"
+        } ],
+        "text": "Hemoglobin [Mass/volume] in Blood"
+      },
+      "subject": {
+        "reference": "urn:uuid:4b5dd69d-68c4-ef40-fef5-7a25aee32841"
+      },
+      "encounter": {
+        "reference": "urn:uuid:dd09025f-4d3f-c09d-c861-0e84abe12c3d"
+      },
+      "effectiveDateTime": "2026-10-23T11:14:59+00:00",
+      "issued": "2026-10-23T11:14:59.591+00:00",
+      "valueQuantity": {
+        "value": 14.3,
+        "unit": "g/dL",
+        "system": "http://unitsofmeasure.org",
+        "code": "g/dL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:bef7c97c-837c-b549-e76f-3dd069ba44dc",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "bef7c97c-837c-b549-e76f-3dd069ba44dc",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "4544-3",
+          "display": "Hematocrit [Volume Fraction] of Blood by Automated count"
+        } ],
+        "text": "Hematocrit [Volume Fraction] of Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:4b5dd69d-68c4-ef40-fef5-7a25aee32841"
+      },
+      "encounter": {
+        "reference": "urn:uuid:dd09025f-4d3f-c09d-c861-0e84abe12c3d"
+      },
+      "effectiveDateTime": "2026-10-23T11:14:59+00:00",
+      "issued": "2026-10-23T11:14:59.591+00:00",
+      "valueQuantity": {
+        "value": 40.018,
+        "unit": "%",
+        "system": "http://unitsofmeasure.org",
+        "code": "%"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:b85c2894-42f1-76b3-8276-f982969f377a",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "b85c2894-42f1-76b3-8276-f982969f377a",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "787-2",
+          "display": "MCV [Entitic volume] by Automated count"
+        } ],
+        "text": "MCV [Entitic volume] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:4b5dd69d-68c4-ef40-fef5-7a25aee32841"
+      },
+      "encounter": {
+        "reference": "urn:uuid:dd09025f-4d3f-c09d-c861-0e84abe12c3d"
+      },
+      "effectiveDateTime": "2026-10-23T11:14:59+00:00",
+      "issued": "2026-10-23T11:14:59.591+00:00",
+      "valueQuantity": {
+        "value": 89.83,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:26442cc9-35a8-dd21-5840-709e16275942",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "26442cc9-35a8-dd21-5840-709e16275942",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "785-6",
+          "display": "MCH [Entitic mass] by Automated count"
+        } ],
+        "text": "MCH [Entitic mass] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:4b5dd69d-68c4-ef40-fef5-7a25aee32841"
+      },
+      "encounter": {
+        "reference": "urn:uuid:dd09025f-4d3f-c09d-c861-0e84abe12c3d"
+      },
+      "effectiveDateTime": "2026-10-23T11:14:59+00:00",
+      "issued": "2026-10-23T11:14:59.591+00:00",
+      "valueQuantity": {
+        "value": 28.387,
+        "unit": "pg",
+        "system": "http://unitsofmeasure.org",
+        "code": "pg"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:dbc2bae1-db9b-98de-60b0-480fc3fb40c9",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "dbc2bae1-db9b-98de-60b0-480fc3fb40c9",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "786-4",
+          "display": "MCHC [Mass/volume] by Automated count"
+        } ],
+        "text": "MCHC [Mass/volume] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:4b5dd69d-68c4-ef40-fef5-7a25aee32841"
+      },
+      "encounter": {
+        "reference": "urn:uuid:dd09025f-4d3f-c09d-c861-0e84abe12c3d"
+      },
+      "effectiveDateTime": "2026-10-23T11:14:59+00:00",
+      "issued": "2026-10-23T11:14:59.591+00:00",
+      "valueQuantity": {
+        "value": 35.264,
+        "unit": "g/dL",
+        "system": "http://unitsofmeasure.org",
+        "code": "g/dL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:d2307c16-47c6-44d2-ccd6-d021c48c8cc9",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "d2307c16-47c6-44d2-ccd6-d021c48c8cc9",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "21000-5",
+          "display": "Erythrocyte distribution width [Entitic volume] by Automated count"
+        } ],
+        "text": "Erythrocyte distribution width [Entitic volume] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:4b5dd69d-68c4-ef40-fef5-7a25aee32841"
+      },
+      "encounter": {
+        "reference": "urn:uuid:dd09025f-4d3f-c09d-c861-0e84abe12c3d"
+      },
+      "effectiveDateTime": "2026-10-23T11:14:59+00:00",
+      "issued": "2026-10-23T11:14:59.591+00:00",
+      "valueQuantity": {
+        "value": 41.886,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:007cffbb-66d5-7b06-ef53-4edad5531f17",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "007cffbb-66d5-7b06-ef53-4edad5531f17",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "777-3",
+          "display": "Platelets [#/volume] in Blood by Automated count"
+        } ],
+        "text": "Platelets [#/volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:4b5dd69d-68c4-ef40-fef5-7a25aee32841"
+      },
+      "encounter": {
+        "reference": "urn:uuid:dd09025f-4d3f-c09d-c861-0e84abe12c3d"
+      },
+      "effectiveDateTime": "2026-10-23T11:14:59+00:00",
+      "issued": "2026-10-23T11:14:59.591+00:00",
+      "valueQuantity": {
+        "value": 199.23,
+        "unit": "10*3/uL",
+        "system": "http://unitsofmeasure.org",
+        "code": "10*3/uL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:4c6282e5-d363-7d84-9189-6acbaa6c7a4f",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "4c6282e5-d363-7d84-9189-6acbaa6c7a4f",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "32207-3",
+          "display": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+        } ],
+        "text": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:4b5dd69d-68c4-ef40-fef5-7a25aee32841"
+      },
+      "encounter": {
+        "reference": "urn:uuid:dd09025f-4d3f-c09d-c861-0e84abe12c3d"
+      },
+      "effectiveDateTime": "2026-10-23T11:14:59+00:00",
+      "issued": "2026-10-23T11:14:59.591+00:00",
+      "valueQuantity": {
+        "value": 494.79,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:eafe1ca2-c693-c39e-ec51-2c0dfd891854",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "eafe1ca2-c693-c39e-ec51-2c0dfd891854",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "32623-1",
+          "display": "Platelet mean volume [Entitic volume] in Blood by Automated count"
+        } ],
+        "text": "Platelet mean volume [Entitic volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:4b5dd69d-68c4-ef40-fef5-7a25aee32841"
+      },
+      "encounter": {
+        "reference": "urn:uuid:dd09025f-4d3f-c09d-c861-0e84abe12c3d"
+      },
+      "effectiveDateTime": "2026-10-23T11:14:59+00:00",
+      "issued": "2026-10-23T11:14:59.591+00:00",
+      "valueQuantity": {
+        "value": 10.874,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:479c28b0-fe9c-5971-dec1-db4d4ca801d6",
+    "resource": {
+      "resourceType": "ServiceRequest",
+      "id": "479c28b0-fe9c-5971-dec1-db4d4ca801d6",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ServiceRequestLab" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "PLAC"
+          } ]
+        },
+        "system": "https://example.org/fhir/sid/anforderung-lab-identifier",
+        "value": "799631866"
+      } ],
+      "status": "active",
+      "intent": "order",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ],
+        "text": "Laboratory"
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://example.org/fhir/CodeSystem/LabTests",
+          "code": "CBC panel - Blood by Automated count"
+        } ]
+      },
+      "subject": {
+        "reference": "Patient/4b5dd69d-68c4-ef40-fef5-7a25aee32841"
+      },
+      "authoredOn": "2026-12-04T11:14:59+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "ServiceRequest"
+    }
+  }, {
+    "fullUrl": "urn:uuid:cc5de68c-a636-dcb4-1b92-b56f8c3dde9f",
+    "resource": {
+      "resourceType": "DiagnosticReport",
+      "id": "cc5de68c-a636-dcb4-1b92-b56f8c3dde9f",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "FILL"
+          } ]
+        },
+        "system": "https://example.org/fhir/sid/test-befund",
+        "value": "642877632"
+      } ],
+      "basedOn": [ {
+        "reference": "479c28b0-fe9c-5971-dec1-db4d4ca801d6"
+      } ],
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+          "code": "LAB",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "58410-2",
+          "display": "CBC panel - Blood by Automated count"
+        } ],
+        "text": "CBC panel - Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:4b5dd69d-68c4-ef40-fef5-7a25aee32841"
+      },
+      "encounter": {
+        "reference": "urn:uuid:dd09025f-4d3f-c09d-c861-0e84abe12c3d"
+      },
+      "effectiveDateTime": "2026-10-23T11:14:59+00:00",
+      "issued": "2026-10-23T11:14:59.591+00:00",
+      "performer": [ {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|10ffe7b1-2f94-3f12-9288-679da05a1ec9",
+        "display": "WESTFORD INTERNAL MEDICINE PC"
+      } ],
+      "result": [ {
+        "reference": "urn:uuid:600bddd4-8c22-d92b-e4ca-b0b859014ed0",
+        "display": "Leukocytes [#/volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:43bcd010-46c4-f39d-6a8f-04440069c6c5",
+        "display": "Erythrocytes [#/volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:f8a10b4b-a14c-3c86-02d7-84719acaffd3",
+        "display": "Hemoglobin [Mass/volume] in Blood"
+      }, {
+        "reference": "urn:uuid:bef7c97c-837c-b549-e76f-3dd069ba44dc",
+        "display": "Hematocrit [Volume Fraction] of Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:b85c2894-42f1-76b3-8276-f982969f377a",
+        "display": "MCV [Entitic volume] by Automated count"
+      }, {
+        "reference": "urn:uuid:26442cc9-35a8-dd21-5840-709e16275942",
+        "display": "MCH [Entitic mass] by Automated count"
+      }, {
+        "reference": "urn:uuid:dbc2bae1-db9b-98de-60b0-480fc3fb40c9",
+        "display": "MCHC [Mass/volume] by Automated count"
+      }, {
+        "reference": "urn:uuid:d2307c16-47c6-44d2-ccd6-d021c48c8cc9",
+        "display": "Erythrocyte distribution width [Entitic volume] by Automated count"
+      }, {
+        "reference": "urn:uuid:007cffbb-66d5-7b06-ef53-4edad5531f17",
+        "display": "Platelets [#/volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:4c6282e5-d363-7d84-9189-6acbaa6c7a4f",
+        "display": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:eafe1ca2-c693-c39e-ec51-2c0dfd891854",
+        "display": "Platelet mean volume [Entitic volume] in Blood by Automated count"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "DiagnosticReport"
+    }
+  }, {
+    "fullUrl": "urn:uuid:52b1a963-ff65-97c2-c374-fb08cfb2baf4",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "52b1a963-ff65-97c2-c374-fb08cfb2baf4",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "52b1a963-ff65-97c2-c374-fb08cfb2baf4"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:4b5dd69d-68c4-ef40-fef5-7a25aee32841",
+        "display": "Elsa Addison Hein"
+      },
+      "period": {
+        "start": "2026-11-27T11:14:59+00:00",
+        "end": "2026-11-27T11:29:59+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|10ffe7b1-2f94-3f12-9288-679da05a1ec9",
+        "display": "WESTFORD INTERNAL MEDICINE PC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  } ]
+}

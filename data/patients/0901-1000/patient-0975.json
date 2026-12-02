@@ -1,0 +1,2740 @@
+{
+  "resourceType": "Bundle",
+  "type": "transaction",
+  "entry": [ {
+    "fullUrl": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+    "resource": {
+      "resourceType": "Patient",
+      "id": "bee9a1b2-6318-9eef-3ba9-61554abb105c",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient" ]
+      },
+      "identifier": [ {
+        "use": "usual",
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "MR"
+          } ]
+        },
+        "system": "https://www.example.org/fhir/sid/patienten",
+        "value": "16141774"
+      }, {
+        "use": "official",
+        "type": {
+          "coding": [ {
+            "system": "http://fhir.de/CodeSystem/identifier-type-de-basis",
+            "code": "GKV"
+          } ]
+        },
+        "system": "http://fhir.de/NamingSystem/gkv/kvid-10",
+        "value": "U567553959"
+      }, {
+        "use": "secondary",
+        "type": {
+          "coding": [ {
+            "system": "http://fhir.de/CodeSystem/identifier-type-de-basis",
+            "code": "PKV"
+          } ]
+        },
+        "system": "http://fhir.de/NamingSystem/gkv/kvid-10",
+        "value": "746840"
+      } ],
+      "name": [ {
+        "use": "official",
+        "family": "Gruen",
+        "given": [ "Isabella", "Aaliyah" ]
+      } ],
+      "telecom": [ {
+        "system": "phone",
+        "value": "030-934-5798",
+        "use": "home"
+      } ],
+      "gender": "female",
+      "birthDate": "2016-01-09",
+      "address": [ {
+        "line": [ "888 Schwanenberg Park" ],
+        "city": "West Concord",
+        "state": "MA",
+        "postalCode": "00000",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Patient"
+    }
+  }, {
+    "fullUrl": "urn:uuid:017a47d2-1edf-9691-7732-b8ae834dcaa2",
+    "resource": {
+      "resourceType": "ResearchSubject",
+      "id": "017a47d2-1edf-9691-7732-b8ae834dcaa2",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/ResearchSubject" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "ANON"
+          } ]
+        },
+        "system": "https://www.example.org/fhir/core/sid/SubjectIdentificationCode",
+        "value": "50769"
+      } ],
+      "status": "candidate",
+      "period": {
+        "start": "2016-01-09T15:36:31+00:00",
+        "end": "2026-12-05T15:36:31+00:00"
+      },
+      "individual": {
+        "reference": "Patient/bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "consent": {
+        "reference": "Consent/f419a984-8748-7d68-3c38-51eb60cd69fe"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "ResearchSubject"
+    }
+  }, {
+    "fullUrl": "urn:uuid:f419a984-8748-7d68-3c38-51eb60cd69fe",
+    "resource": {
+      "resourceType": "Consent",
+      "id": "f419a984-8748-7d68-3c38-51eb60cd69fe",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/modul-consent/StructureDefinition/mii-pr-consent-einwilligung" ]
+      },
+      "status": "active",
+      "scope": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/consentscope",
+          "code": "research",
+          "display": "Consent to participate in research protocol and information sharing required"
+        } ],
+        "text": "Consent to participate in research protocol and information sharing required"
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "57016-8",
+          "display": "Consent"
+        } ],
+        "text": "Consent"
+      }, {
+        "coding": [ {
+          "system": "https://www.medizininformatik-initiative.de/fhir/modul-consent/CodeSystem/mii-cs-consent-consent_category",
+          "code": "2.16.840.1.113883.3.1937.777.24.2.184",
+          "display": "Einwilligungserklärung"
+        } ],
+        "text": "Einwilligungserklärung"
+      } ],
+      "patient": {
+        "reference": "Patient/bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "dateTime": "2026-12-05T15:36:31+00:00",
+      "policy": [ {
+        "uri": "urn:oid:2.16.840.1.113883.3.1937.777.24.2.1791"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Consent"
+    }
+  }, {
+    "fullUrl": "urn:uuid:6d54130a-b6cd-4461-b1dd-c665436bc99b",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "6d54130a-b6cd-4461-b1dd-c665436bc99b",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Vitalstatus" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "survey"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "67162-8"
+        } ]
+      },
+      "subject": {
+        "reference": "Patient/bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "effectiveDateTime": "2026-12-05T15:36:31+00:00",
+      "valueCodeableConcept": {
+        "coding": [ {
+          "system": "https://www.medizininformatik-initiative.de/fhir/core/modul-person/CodeSystem/Vitalstatus",
+          "code": "L"
+        } ]
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:aada6dec-e0df-eda0-4f21-3c9a18677326",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "aada6dec-e0df-eda0-4f21-3c9a18677326",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "aada6dec-e0df-eda0-4f21-3c9a18677326"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2016-01-09T15:36:31+00:00",
+        "end": "2016-01-09T15:51:31+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|9dbd44ba-59b2-3d1d-ac91-3880af8081d2",
+        "display": "INTEGRATIVE FAMILY MEDICINE ASSOCIATES"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:42edeb45-f030-9c0b-9f48-cfcb819130f2",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "42edeb45-f030-9c0b-9f48-cfcb819130f2",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:aada6dec-e0df-eda0-4f21-3c9a18677326"
+      },
+      "onsetDateTime": "2016-01-09T15:36:31+00:00",
+      "abatementDateTime": "2016-01-09T15:36:31+00:00",
+      "recordedDate": "2016-01-09T15:36:31+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:c5800022-570b-f5ca-d4ac-a64812bd4cdf",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "c5800022-570b-f5ca-d4ac-a64812bd4cdf",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "c5800022-570b-f5ca-d4ac-a64812bd4cdf"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2016-02-13T15:36:31+00:00",
+        "end": "2016-02-13T15:51:31+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|9dbd44ba-59b2-3d1d-ac91-3880af8081d2",
+        "display": "INTEGRATIVE FAMILY MEDICINE ASSOCIATES"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:bfb87eb9-8799-4886-b16f-af3d1274cb48",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "bfb87eb9-8799-4886-b16f-af3d1274cb48",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:c5800022-570b-f5ca-d4ac-a64812bd4cdf"
+      },
+      "onsetDateTime": "2016-02-13T15:36:31+00:00",
+      "abatementDateTime": "2016-02-13T15:36:31+00:00",
+      "recordedDate": "2016-02-13T15:36:31+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:5844e74b-3258-883f-9469-09ac6cbe1d3d",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "5844e74b-3258-883f-9469-09ac6cbe1d3d",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "5844e74b-3258-883f-9469-09ac6cbe1d3d"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2016-04-16T15:36:31+00:00",
+        "end": "2016-04-16T15:51:31+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|9dbd44ba-59b2-3d1d-ac91-3880af8081d2",
+        "display": "INTEGRATIVE FAMILY MEDICINE ASSOCIATES"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:7142aedc-9bff-b7ff-a4da-880ad43a416c",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "7142aedc-9bff-b7ff-a4da-880ad43a416c",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:5844e74b-3258-883f-9469-09ac6cbe1d3d"
+      },
+      "onsetDateTime": "2016-04-16T15:36:31+00:00",
+      "abatementDateTime": "2016-09-17T15:36:31+00:00",
+      "recordedDate": "2016-04-16T15:36:31+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:daacca25-fa74-70e9-cd96-52e0a912f322",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "daacca25-fa74-70e9-cd96-52e0a912f322",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "daacca25-fa74-70e9-cd96-52e0a912f322"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2016-12-17T15:36:31+00:00",
+        "end": "2016-12-17T15:51:31+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|9dbd44ba-59b2-3d1d-ac91-3880af8081d2",
+        "display": "INTEGRATIVE FAMILY MEDICINE ASSOCIATES"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:06671f4d-3f22-933a-e61f-88a7ccbfeef0",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "06671f4d-3f22-933a-e61f-88a7ccbfeef0",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:daacca25-fa74-70e9-cd96-52e0a912f322"
+      },
+      "onsetDateTime": "2016-12-17T15:36:31+00:00",
+      "abatementDateTime": "2017-03-18T15:36:31+00:00",
+      "recordedDate": "2016-12-17T15:36:31+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:40870360-a1b1-20da-b841-9e1e7c1c8806",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "40870360-a1b1-20da-b841-9e1e7c1c8806",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "40870360-a1b1-20da-b841-9e1e7c1c8806"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2017-03-18T15:36:31+00:00",
+        "end": "2017-03-18T15:51:31+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|9dbd44ba-59b2-3d1d-ac91-3880af8081d2",
+        "display": "INTEGRATIVE FAMILY MEDICINE ASSOCIATES"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:87baf018-a9d9-a807-21ea-8ef2a0dde0e3",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "87baf018-a9d9-a807-21ea-8ef2a0dde0e3",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:40870360-a1b1-20da-b841-9e1e7c1c8806"
+      },
+      "performedPeriod": {
+        "start": "2017-03-18T15:36:31+00:00",
+        "end": "2017-03-18T15:51:31+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:b9914079-9c0f-1518-689e-aa370067e2d7",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "b9914079-9c0f-1518-689e-aa370067e2d7",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "b9914079-9c0f-1518-689e-aa370067e2d7"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2017-06-17T15:36:31+00:00",
+        "end": "2017-06-17T15:51:31+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|9dbd44ba-59b2-3d1d-ac91-3880af8081d2",
+        "display": "INTEGRATIVE FAMILY MEDICINE ASSOCIATES"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:5dc65fd8-e845-3105-0277-6fe1473fc1a6",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "5dc65fd8-e845-3105-0277-6fe1473fc1a6",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:b9914079-9c0f-1518-689e-aa370067e2d7"
+      },
+      "onsetDateTime": "2017-06-17T15:36:31+00:00",
+      "abatementDateTime": "2017-12-16T15:36:31+00:00",
+      "recordedDate": "2017-06-17T15:36:31+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:99a10674-e5ef-f4c8-c9ba-006590943cfe",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "99a10674-e5ef-f4c8-c9ba-006590943cfe",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "99a10674-e5ef-f4c8-c9ba-006590943cfe"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2017-12-16T15:36:31+00:00",
+        "end": "2017-12-16T15:51:31+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|9dbd44ba-59b2-3d1d-ac91-3880af8081d2",
+        "display": "INTEGRATIVE FAMILY MEDICINE ASSOCIATES"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:62822b5f-1dd8-5e84-7325-b8dbb7d5bf77",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "62822b5f-1dd8-5e84-7325-b8dbb7d5bf77",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:99a10674-e5ef-f4c8-c9ba-006590943cfe"
+      },
+      "performedPeriod": {
+        "start": "2017-12-16T15:36:31+00:00",
+        "end": "2017-12-16T15:51:31+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:dc15d6a2-06d2-1c94-f443-b6098fb4a1d8",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "dc15d6a2-06d2-1c94-f443-b6098fb4a1d8",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "dc15d6a2-06d2-1c94-f443-b6098fb4a1d8"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2018-06-16T15:36:31+00:00",
+        "end": "2018-06-16T15:51:31+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|9dbd44ba-59b2-3d1d-ac91-3880af8081d2",
+        "display": "INTEGRATIVE FAMILY MEDICINE ASSOCIATES"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:4b048003-e974-0fc3-ab0e-dbccfd65599f",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "4b048003-e974-0fc3-ab0e-dbccfd65599f",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:dc15d6a2-06d2-1c94-f443-b6098fb4a1d8"
+      },
+      "onsetDateTime": "2018-06-16T15:36:31+00:00",
+      "abatementDateTime": "2019-12-14T15:36:31+00:00",
+      "recordedDate": "2018-06-16T15:36:31+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:2065b7aa-1337-1cf2-e8ea-adfb3799a251",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "2065b7aa-1337-1cf2-e8ea-adfb3799a251",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "2065b7aa-1337-1cf2-e8ea-adfb3799a251"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "AMBULATORY"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2018-07-05T20:36:31+00:00",
+        "end": "2018-07-05T20:51:31+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "75498004",
+          "display": "Acute bacterial sinusitis (disorder)"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|5fcff9db-16e4-3e56-aa78-abbc16338097",
+        "display": "THE LOWELL GENERAL HOSPITAL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:4b906e8b-b88a-7670-8305-49146b5a2757",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "4b906e8b-b88a-7670-8305-49146b5a2757",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "75498004",
+          "display": "Acute bacterial sinusitis (disorder)"
+        } ],
+        "text": "Acute bacterial sinusitis (disorder)"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2065b7aa-1337-1cf2-e8ea-adfb3799a251"
+      },
+      "onsetDateTime": "2018-07-05T20:36:31+00:00",
+      "abatementDateTime": "2018-09-10T20:36:31+00:00",
+      "recordedDate": "2018-07-05T20:36:31+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:8c23009d-d3c4-11ba-094c-0eb30ad09eb8",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "8c23009d-d3c4-11ba-094c-0eb30ad09eb8",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "8c23009d-d3c4-11ba-094c-0eb30ad09eb8"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "AMBULATORY"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2018-08-13T20:36:31+00:00",
+        "end": "2018-08-13T20:51:31+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "75498004",
+          "display": "Acute bacterial sinusitis (disorder)"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|5fcff9db-16e4-3e56-aa78-abbc16338097",
+        "display": "THE LOWELL GENERAL HOSPITAL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:165ddc0c-7f2b-a883-cec7-d3263278952c",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "165ddc0c-7f2b-a883-cec7-d3263278952c",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "40055000",
+          "display": "Chronic sinusitis (disorder)"
+        } ],
+        "text": "Chronic sinusitis (disorder)"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:8c23009d-d3c4-11ba-094c-0eb30ad09eb8"
+      },
+      "onsetDateTime": "2018-08-13T20:36:31+00:00",
+      "recordedDate": "2018-08-13T20:36:31+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:b1d0ccd1-73cb-87e7-f7d9-d34179c04453",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "b1d0ccd1-73cb-87e7-f7d9-d34179c04453",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "b1d0ccd1-73cb-87e7-f7d9-d34179c04453"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "OUTPATIENT"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2018-08-25T15:36:31+00:00",
+        "end": "2018-08-25T15:51:31+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|5fcff9db-16e4-3e56-aa78-abbc16338097",
+        "display": "THE LOWELL GENERAL HOSPITAL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:f388768d-e6b1-38c3-5d27-caf9a1931db8",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "f388768d-e6b1-38c3-5d27-caf9a1931db8",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "f388768d-e6b1-38c3-5d27-caf9a1931db8"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "AMBULATORY"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2018-08-27T20:36:31+00:00",
+        "end": "2018-08-27T20:51:31+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "75498004",
+          "display": "Acute bacterial sinusitis (disorder)"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|5fcff9db-16e4-3e56-aa78-abbc16338097",
+        "display": "THE LOWELL GENERAL HOSPITAL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:a6c8102f-ae33-ab84-fa16-e5ee2c164f4e",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "a6c8102f-ae33-ab84-fa16-e5ee2c164f4e",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "a6c8102f-ae33-ab84-fa16-e5ee2c164f4e"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "OUTPATIENT"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2018-09-08T15:36:31+00:00",
+        "end": "2018-09-08T15:51:31+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|5fcff9db-16e4-3e56-aa78-abbc16338097",
+        "display": "THE LOWELL GENERAL HOSPITAL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:f50e476e-525d-e2ea-df5e-af3b89bc5a6f",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "f50e476e-525d-e2ea-df5e-af3b89bc5a6f",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "f50e476e-525d-e2ea-df5e-af3b89bc5a6f"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2018-12-15T15:36:31+00:00",
+        "end": "2018-12-15T15:51:31+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|9dbd44ba-59b2-3d1d-ac91-3880af8081d2",
+        "display": "INTEGRATIVE FAMILY MEDICINE ASSOCIATES"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:cefed26c-1796-6386-433d-58764ce23c4f",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "cefed26c-1796-6386-433d-58764ce23c4f",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "cefed26c-1796-6386-433d-58764ce23c4f"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2019-06-15T15:36:31+00:00",
+        "end": "2019-06-15T15:51:31+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|9dbd44ba-59b2-3d1d-ac91-3880af8081d2",
+        "display": "INTEGRATIVE FAMILY MEDICINE ASSOCIATES"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:4b4391a9-17b3-a1f2-9991-12db3ab56526",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "4b4391a9-17b3-a1f2-9991-12db3ab56526",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "4b4391a9-17b3-a1f2-9991-12db3ab56526"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "AMBULATORY"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2019-07-13T09:36:31+00:00",
+        "end": "2019-07-13T09:51:31+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "444814009",
+          "display": "Viral sinusitis (disorder)"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|5fcff9db-16e4-3e56-aa78-abbc16338097",
+        "display": "THE LOWELL GENERAL HOSPITAL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:5058443c-8d40-a2a0-1129-12a9558804d9",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "5058443c-8d40-a2a0-1129-12a9558804d9",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "444814009",
+          "display": "Viral sinusitis (disorder)"
+        } ],
+        "text": "Viral sinusitis (disorder)"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:4b4391a9-17b3-a1f2-9991-12db3ab56526"
+      },
+      "onsetDateTime": "2019-07-13T09:36:31+00:00",
+      "abatementDateTime": "2019-08-09T09:36:31+00:00",
+      "recordedDate": "2019-07-13T09:36:31+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:9fe43506-9d40-8f48-4af8-6c85b0fd24dd",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "9fe43506-9d40-8f48-4af8-6c85b0fd24dd",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "9fe43506-9d40-8f48-4af8-6c85b0fd24dd"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2019-12-14T15:36:31+00:00",
+        "end": "2019-12-14T15:51:31+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|9dbd44ba-59b2-3d1d-ac91-3880af8081d2",
+        "display": "INTEGRATIVE FAMILY MEDICINE ASSOCIATES"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:8096153b-4616-6299-67fe-51f52b577cc9",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "8096153b-4616-6299-67fe-51f52b577cc9",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:9fe43506-9d40-8f48-4af8-6c85b0fd24dd"
+      },
+      "performedPeriod": {
+        "start": "2019-12-14T15:36:31+00:00",
+        "end": "2019-12-14T15:51:31+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:ed416002-3b86-55bc-7e16-902b21c5b6da",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "ed416002-3b86-55bc-7e16-902b21c5b6da",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "ed416002-3b86-55bc-7e16-902b21c5b6da"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2020-12-19T15:36:31+00:00",
+        "end": "2020-12-19T15:51:31+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|9dbd44ba-59b2-3d1d-ac91-3880af8081d2",
+        "display": "INTEGRATIVE FAMILY MEDICINE ASSOCIATES"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:c9c733e9-b1fe-d078-637e-f6e0f14d8937",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "c9c733e9-b1fe-d078-637e-f6e0f14d8937",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:ed416002-3b86-55bc-7e16-902b21c5b6da"
+      },
+      "onsetDateTime": "2020-12-19T15:36:31+00:00",
+      "abatementDateTime": "2021-12-25T15:36:31+00:00",
+      "recordedDate": "2020-12-19T15:36:31+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:fedd121c-cd21-0092-34a2-1b19390a16ab",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "fedd121c-cd21-0092-34a2-1b19390a16ab",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "fedd121c-cd21-0092-34a2-1b19390a16ab"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "EMER",
+        "display": "EMERGENCY"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2021-11-09T15:36:31+00:00",
+        "end": "2021-11-09T16:36:31+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "384709000",
+          "display": "Sprain (morphologic abnormality)"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|b3ada130-6443-3a8e-98c7-4ec127a2b0c4",
+        "display": "LIFE CARE CENTER OF ACTON"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:4a95b97b-d735-f9c4-c304-8bc1ecdce2cd",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "4a95b97b-d735-f9c4-c304-8bc1ecdce2cd",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "384709000",
+          "display": "Sprain (morphologic abnormality)"
+        } ],
+        "text": "Sprain (morphologic abnormality)"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:fedd121c-cd21-0092-34a2-1b19390a16ab"
+      },
+      "onsetDateTime": "2021-11-09T15:36:31+00:00",
+      "abatementDateTime": "2021-12-09T15:36:31+00:00",
+      "recordedDate": "2021-11-09T15:36:31+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:c4328250-4040-f9e1-05d0-f5a0933a39b4",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "c4328250-4040-f9e1-05d0-f5a0933a39b4",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "70704007",
+          "display": "Sprain of wrist"
+        } ],
+        "text": "Sprain of wrist"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:fedd121c-cd21-0092-34a2-1b19390a16ab"
+      },
+      "onsetDateTime": "2021-11-09T15:36:31+00:00",
+      "abatementDateTime": "2021-12-09T15:36:31+00:00",
+      "recordedDate": "2021-11-09T15:36:31+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:5240a21a-dc8a-3b9e-2e7c-8f405b1c3880",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "5240a21a-dc8a-3b9e-2e7c-8f405b1c3880",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement" ]
+      },
+      "status": "stopped",
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "198405",
+          "display": "Ibuprofen 100 MG Oral Tablet"
+        } ],
+        "text": "Ibuprofen 100 MG Oral Tablet"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "effectiveDateTime": "2021-11-09T15:36:31+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "MedicationStatement"
+    }
+  }, {
+    "fullUrl": "urn:uuid:0c11b15c-f327-9ef8-ee3b-af97374eb402",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "0c11b15c-f327-9ef8-ee3b-af97374eb402",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "0c11b15c-f327-9ef8-ee3b-af97374eb402"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2021-12-25T15:36:31+00:00",
+        "end": "2021-12-25T15:51:31+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|9dbd44ba-59b2-3d1d-ac91-3880af8081d2",
+        "display": "INTEGRATIVE FAMILY MEDICINE ASSOCIATES"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:8531ceaa-168f-b153-b40b-563124697ff0",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "8531ceaa-168f-b153-b40b-563124697ff0",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "6690-2",
+          "display": "Leukocytes [#/volume] in Blood by Automated count"
+        } ],
+        "text": "Leukocytes [#/volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:0c11b15c-f327-9ef8-ee3b-af97374eb402"
+      },
+      "effectiveDateTime": "2021-12-25T15:36:31+00:00",
+      "issued": "2021-12-25T15:36:31.753+00:00",
+      "valueQuantity": {
+        "value": 7.554,
+        "unit": "10*3/uL",
+        "system": "http://unitsofmeasure.org",
+        "code": "10*3/uL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:0c489827-0f25-0325-08da-175ed2a07a76",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "0c489827-0f25-0325-08da-175ed2a07a76",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "789-8",
+          "display": "Erythrocytes [#/volume] in Blood by Automated count"
+        } ],
+        "text": "Erythrocytes [#/volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:0c11b15c-f327-9ef8-ee3b-af97374eb402"
+      },
+      "effectiveDateTime": "2021-12-25T15:36:31+00:00",
+      "issued": "2021-12-25T15:36:31.753+00:00",
+      "valueQuantity": {
+        "value": 5.4678,
+        "unit": "10*6/uL",
+        "system": "http://unitsofmeasure.org",
+        "code": "10*6/uL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:27b46351-ce23-2d6e-757f-33714546fda9",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "27b46351-ce23-2d6e-757f-33714546fda9",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "718-7",
+          "display": "Hemoglobin [Mass/volume] in Blood"
+        } ],
+        "text": "Hemoglobin [Mass/volume] in Blood"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:0c11b15c-f327-9ef8-ee3b-af97374eb402"
+      },
+      "effectiveDateTime": "2021-12-25T15:36:31+00:00",
+      "issued": "2021-12-25T15:36:31.753+00:00",
+      "valueQuantity": {
+        "value": 13.34,
+        "unit": "g/dL",
+        "system": "http://unitsofmeasure.org",
+        "code": "g/dL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:e88f951a-1727-ac58-b79d-03bd06528e70",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "e88f951a-1727-ac58-b79d-03bd06528e70",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "4544-3",
+          "display": "Hematocrit [Volume Fraction] of Blood by Automated count"
+        } ],
+        "text": "Hematocrit [Volume Fraction] of Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:0c11b15c-f327-9ef8-ee3b-af97374eb402"
+      },
+      "effectiveDateTime": "2021-12-25T15:36:31+00:00",
+      "issued": "2021-12-25T15:36:31.753+00:00",
+      "valueQuantity": {
+        "value": 49.987,
+        "unit": "%",
+        "system": "http://unitsofmeasure.org",
+        "code": "%"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:c1b34a0c-a4e2-b53f-fca1-10538eda266e",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "c1b34a0c-a4e2-b53f-fca1-10538eda266e",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "787-2",
+          "display": "MCV [Entitic volume] by Automated count"
+        } ],
+        "text": "MCV [Entitic volume] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:0c11b15c-f327-9ef8-ee3b-af97374eb402"
+      },
+      "effectiveDateTime": "2021-12-25T15:36:31+00:00",
+      "issued": "2021-12-25T15:36:31.753+00:00",
+      "valueQuantity": {
+        "value": 80.359,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:9cafb360-912f-52f1-da30-40b1b890124f",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "9cafb360-912f-52f1-da30-40b1b890124f",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "785-6",
+          "display": "MCH [Entitic mass] by Automated count"
+        } ],
+        "text": "MCH [Entitic mass] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:0c11b15c-f327-9ef8-ee3b-af97374eb402"
+      },
+      "effectiveDateTime": "2021-12-25T15:36:31+00:00",
+      "issued": "2021-12-25T15:36:31.753+00:00",
+      "valueQuantity": {
+        "value": 32.91,
+        "unit": "pg",
+        "system": "http://unitsofmeasure.org",
+        "code": "pg"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:3a321c46-c028-25c4-3480-92f7c121fafc",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "3a321c46-c028-25c4-3480-92f7c121fafc",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "786-4",
+          "display": "MCHC [Mass/volume] by Automated count"
+        } ],
+        "text": "MCHC [Mass/volume] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:0c11b15c-f327-9ef8-ee3b-af97374eb402"
+      },
+      "effectiveDateTime": "2021-12-25T15:36:31+00:00",
+      "issued": "2021-12-25T15:36:31.753+00:00",
+      "valueQuantity": {
+        "value": 34.62,
+        "unit": "g/dL",
+        "system": "http://unitsofmeasure.org",
+        "code": "g/dL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:543864ec-75d1-df4c-f8f0-5c2d17365daa",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "543864ec-75d1-df4c-f8f0-5c2d17365daa",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "21000-5",
+          "display": "Erythrocyte distribution width [Entitic volume] by Automated count"
+        } ],
+        "text": "Erythrocyte distribution width [Entitic volume] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:0c11b15c-f327-9ef8-ee3b-af97374eb402"
+      },
+      "effectiveDateTime": "2021-12-25T15:36:31+00:00",
+      "issued": "2021-12-25T15:36:31.753+00:00",
+      "valueQuantity": {
+        "value": 45.144,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:b99cbe97-00b0-5276-d3bb-dc4bd54d79ea",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "b99cbe97-00b0-5276-d3bb-dc4bd54d79ea",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "777-3",
+          "display": "Platelets [#/volume] in Blood by Automated count"
+        } ],
+        "text": "Platelets [#/volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:0c11b15c-f327-9ef8-ee3b-af97374eb402"
+      },
+      "effectiveDateTime": "2021-12-25T15:36:31+00:00",
+      "issued": "2021-12-25T15:36:31.753+00:00",
+      "valueQuantity": {
+        "value": 404.49,
+        "unit": "10*3/uL",
+        "system": "http://unitsofmeasure.org",
+        "code": "10*3/uL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:8ace04c4-4586-dc4b-8d80-9b32e7bfba10",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "8ace04c4-4586-dc4b-8d80-9b32e7bfba10",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "32207-3",
+          "display": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+        } ],
+        "text": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:0c11b15c-f327-9ef8-ee3b-af97374eb402"
+      },
+      "effectiveDateTime": "2021-12-25T15:36:31+00:00",
+      "issued": "2021-12-25T15:36:31.753+00:00",
+      "valueQuantity": {
+        "value": 494.37,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:b62ac130-1483-4eb1-0e86-9faa3e5fa1b6",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "b62ac130-1483-4eb1-0e86-9faa3e5fa1b6",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "32623-1",
+          "display": "Platelet mean volume [Entitic volume] in Blood by Automated count"
+        } ],
+        "text": "Platelet mean volume [Entitic volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:0c11b15c-f327-9ef8-ee3b-af97374eb402"
+      },
+      "effectiveDateTime": "2021-12-25T15:36:31+00:00",
+      "issued": "2021-12-25T15:36:31.753+00:00",
+      "valueQuantity": {
+        "value": 11.007,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:d2473f74-4918-73af-72b9-53a91e10754b",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "d2473f74-4918-73af-72b9-53a91e10754b",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:0c11b15c-f327-9ef8-ee3b-af97374eb402"
+      },
+      "performedPeriod": {
+        "start": "2021-12-25T15:36:31+00:00",
+        "end": "2021-12-25T15:51:31+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:55ebf8ee-46f5-9ac6-178c-5f35681e5a24",
+    "resource": {
+      "resourceType": "ServiceRequest",
+      "id": "55ebf8ee-46f5-9ac6-178c-5f35681e5a24",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ServiceRequestLab" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "PLAC"
+          } ]
+        },
+        "system": "https://example.org/fhir/sid/anforderung-lab-identifier",
+        "value": "430427952"
+      } ],
+      "status": "active",
+      "intent": "order",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ],
+        "text": "Laboratory"
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://example.org/fhir/CodeSystem/LabTests",
+          "code": "CBC panel - Blood by Automated count"
+        } ]
+      },
+      "subject": {
+        "reference": "Patient/bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "authoredOn": "2026-12-05T15:36:31+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "ServiceRequest"
+    }
+  }, {
+    "fullUrl": "urn:uuid:04126f85-19f1-3cdd-bb1c-cd2701a035db",
+    "resource": {
+      "resourceType": "DiagnosticReport",
+      "id": "04126f85-19f1-3cdd-bb1c-cd2701a035db",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "FILL"
+          } ]
+        },
+        "system": "https://example.org/fhir/sid/test-befund",
+        "value": "216072481"
+      } ],
+      "basedOn": [ {
+        "reference": "55ebf8ee-46f5-9ac6-178c-5f35681e5a24"
+      } ],
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+          "code": "LAB",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "58410-2",
+          "display": "CBC panel - Blood by Automated count"
+        } ],
+        "text": "CBC panel - Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:0c11b15c-f327-9ef8-ee3b-af97374eb402"
+      },
+      "effectiveDateTime": "2021-12-25T15:36:31+00:00",
+      "issued": "2021-12-25T15:36:31.753+00:00",
+      "performer": [ {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|9dbd44ba-59b2-3d1d-ac91-3880af8081d2",
+        "display": "INTEGRATIVE FAMILY MEDICINE ASSOCIATES"
+      } ],
+      "result": [ {
+        "reference": "urn:uuid:8531ceaa-168f-b153-b40b-563124697ff0",
+        "display": "Leukocytes [#/volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:0c489827-0f25-0325-08da-175ed2a07a76",
+        "display": "Erythrocytes [#/volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:27b46351-ce23-2d6e-757f-33714546fda9",
+        "display": "Hemoglobin [Mass/volume] in Blood"
+      }, {
+        "reference": "urn:uuid:e88f951a-1727-ac58-b79d-03bd06528e70",
+        "display": "Hematocrit [Volume Fraction] of Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:c1b34a0c-a4e2-b53f-fca1-10538eda266e",
+        "display": "MCV [Entitic volume] by Automated count"
+      }, {
+        "reference": "urn:uuid:9cafb360-912f-52f1-da30-40b1b890124f",
+        "display": "MCH [Entitic mass] by Automated count"
+      }, {
+        "reference": "urn:uuid:3a321c46-c028-25c4-3480-92f7c121fafc",
+        "display": "MCHC [Mass/volume] by Automated count"
+      }, {
+        "reference": "urn:uuid:543864ec-75d1-df4c-f8f0-5c2d17365daa",
+        "display": "Erythrocyte distribution width [Entitic volume] by Automated count"
+      }, {
+        "reference": "urn:uuid:b99cbe97-00b0-5276-d3bb-dc4bd54d79ea",
+        "display": "Platelets [#/volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:8ace04c4-4586-dc4b-8d80-9b32e7bfba10",
+        "display": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:b62ac130-1483-4eb1-0e86-9faa3e5fa1b6",
+        "display": "Platelet mean volume [Entitic volume] in Blood by Automated count"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "DiagnosticReport"
+    }
+  }, {
+    "fullUrl": "urn:uuid:b62a6064-78a5-da97-80a5-89cba8e5a64b",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "b62a6064-78a5-da97-80a5-89cba8e5a64b",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "b62a6064-78a5-da97-80a5-89cba8e5a64b"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2022-12-31T15:36:31+00:00",
+        "end": "2022-12-31T15:51:31+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|9dbd44ba-59b2-3d1d-ac91-3880af8081d2",
+        "display": "INTEGRATIVE FAMILY MEDICINE ASSOCIATES"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:e8e7be17-0d62-2fc8-f382-b28965688622",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "e8e7be17-0d62-2fc8-f382-b28965688622",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:b62a6064-78a5-da97-80a5-89cba8e5a64b"
+      },
+      "onsetDateTime": "2022-12-31T15:36:31+00:00",
+      "abatementDateTime": "2022-12-31T15:36:31+00:00",
+      "recordedDate": "2022-12-31T15:36:31+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:6b874c92-9b7c-177f-a0da-616474f617ac",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "6b874c92-9b7c-177f-a0da-616474f617ac",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:b62a6064-78a5-da97-80a5-89cba8e5a64b"
+      },
+      "performedPeriod": {
+        "start": "2022-12-31T15:36:31+00:00",
+        "end": "2022-12-31T15:51:31+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:e7ec54c0-a4fb-d60f-c94b-7c1b4c46130a",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "e7ec54c0-a4fb-d60f-c94b-7c1b4c46130a",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "e7ec54c0-a4fb-d60f-c94b-7c1b4c46130a"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "AMBULATORY"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2023-04-09T15:36:31+00:00",
+        "end": "2023-04-09T15:51:31+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "192127007",
+          "display": "Child attention deficit disorder"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|5fcff9db-16e4-3e56-aa78-abbc16338097",
+        "display": "THE LOWELL GENERAL HOSPITAL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:3e887f4a-2960-0ae2-7af9-8f87f186514f",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "3e887f4a-2960-0ae2-7af9-8f87f186514f",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "192127007",
+          "display": "Child attention deficit disorder"
+        } ],
+        "text": "Child attention deficit disorder"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:e7ec54c0-a4fb-d60f-c94b-7c1b4c46130a"
+      },
+      "onsetDateTime": "2023-04-09T15:36:31+00:00",
+      "recordedDate": "2023-04-09T15:36:31+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:f951db6c-a8f7-e0ee-1c43-23e8143186ce",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "f951db6c-a8f7-e0ee-1c43-23e8143186ce",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "f951db6c-a8f7-e0ee-1c43-23e8143186ce"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2024-01-06T15:36:31+00:00",
+        "end": "2024-01-06T15:51:31+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|9dbd44ba-59b2-3d1d-ac91-3880af8081d2",
+        "display": "INTEGRATIVE FAMILY MEDICINE ASSOCIATES"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:7e26a071-3b92-fb31-3fcb-19c6892939e4",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "7e26a071-3b92-fb31-3fcb-19c6892939e4",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:f951db6c-a8f7-e0ee-1c43-23e8143186ce"
+      },
+      "onsetDateTime": "2024-01-06T15:36:31+00:00",
+      "abatementDateTime": "2024-01-06T15:36:31+00:00",
+      "recordedDate": "2024-01-06T15:36:31+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:93ee896e-774c-37bb-7c74-b7d2446b742a",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "93ee896e-774c-37bb-7c74-b7d2446b742a",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:f951db6c-a8f7-e0ee-1c43-23e8143186ce"
+      },
+      "performedPeriod": {
+        "start": "2024-01-06T15:36:31+00:00",
+        "end": "2024-01-06T15:51:31+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:a164f01b-9c12-c0a7-a864-90e56df8022d",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "a164f01b-9c12-c0a7-a864-90e56df8022d",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "a164f01b-9c12-c0a7-a864-90e56df8022d"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2025-01-11T15:36:31+00:00",
+        "end": "2025-01-11T15:51:31+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|9dbd44ba-59b2-3d1d-ac91-3880af8081d2",
+        "display": "INTEGRATIVE FAMILY MEDICINE ASSOCIATES"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:8fc04a91-25d7-46cb-74c8-5c69086ebf6f",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "8fc04a91-25d7-46cb-74c8-5c69086ebf6f",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c"
+      },
+      "encounter": {
+        "reference": "urn:uuid:a164f01b-9c12-c0a7-a864-90e56df8022d"
+      },
+      "onsetDateTime": "2025-01-11T15:36:31+00:00",
+      "recordedDate": "2025-01-11T15:36:31+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:3bd1e38c-41dc-2ac7-2bec-4ba93d07b36e",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "3bd1e38c-41dc-2ac7-2bec-4ba93d07b36e",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "3bd1e38c-41dc-2ac7-2bec-4ba93d07b36e"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:bee9a1b2-6318-9eef-3ba9-61554abb105c",
+        "display": "Isabella Aaliyah Gruen"
+      },
+      "period": {
+        "start": "2026-01-17T15:36:31+00:00",
+        "end": "2026-01-17T15:51:31+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|9dbd44ba-59b2-3d1d-ac91-3880af8081d2",
+        "display": "INTEGRATIVE FAMILY MEDICINE ASSOCIATES"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  } ]
+}

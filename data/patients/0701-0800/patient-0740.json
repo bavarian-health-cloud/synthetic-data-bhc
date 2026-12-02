@@ -1,0 +1,3240 @@
+{
+  "resourceType": "Bundle",
+  "type": "transaction",
+  "entry": [ {
+    "fullUrl": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+    "resource": {
+      "resourceType": "Patient",
+      "id": "09fda86b-c396-5afa-2a6c-177a33b8942e",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient" ]
+      },
+      "identifier": [ {
+        "use": "usual",
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "MR"
+          } ]
+        },
+        "system": "https://www.example.org/fhir/sid/patienten",
+        "value": "90321048"
+      }, {
+        "use": "official",
+        "type": {
+          "coding": [ {
+            "system": "http://fhir.de/CodeSystem/identifier-type-de-basis",
+            "code": "GKV"
+          } ]
+        },
+        "system": "http://fhir.de/NamingSystem/gkv/kvid-10",
+        "value": "B748296297"
+      }, {
+        "use": "secondary",
+        "type": {
+          "coding": [ {
+            "system": "http://fhir.de/CodeSystem/identifier-type-de-basis",
+            "code": "PKV"
+          } ]
+        },
+        "system": "http://fhir.de/NamingSystem/gkv/kvid-10",
+        "value": "329077"
+      } ],
+      "name": [ {
+        "use": "official",
+        "family": "Schwarz",
+        "given": [ "Neo", "Ronin" ]
+      } ],
+      "telecom": [ {
+        "system": "phone",
+        "value": "030-938-2348",
+        "use": "home"
+      } ],
+      "gender": "male",
+      "birthDate": "2016-03-10",
+      "address": [ {
+        "line": [ "800 Klemm Way" ],
+        "city": "Salem",
+        "state": "MA",
+        "postalCode": "01907",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Patient"
+    }
+  }, {
+    "fullUrl": "urn:uuid:d224a4de-a725-46c2-fdd9-17cc9516ea76",
+    "resource": {
+      "resourceType": "ResearchSubject",
+      "id": "d224a4de-a725-46c2-fdd9-17cc9516ea76",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/ResearchSubject" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "ANON"
+          } ]
+        },
+        "system": "https://www.example.org/fhir/core/sid/SubjectIdentificationCode",
+        "value": "96699"
+      } ],
+      "status": "candidate",
+      "period": {
+        "start": "2016-03-10T00:11:27+00:00",
+        "end": "2026-12-03T00:11:27+00:00"
+      },
+      "individual": {
+        "reference": "Patient/09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "consent": {
+        "reference": "Consent/129109d1-9700-3d71-bea0-8402622c7b0a"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "ResearchSubject"
+    }
+  }, {
+    "fullUrl": "urn:uuid:129109d1-9700-3d71-bea0-8402622c7b0a",
+    "resource": {
+      "resourceType": "Consent",
+      "id": "129109d1-9700-3d71-bea0-8402622c7b0a",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/modul-consent/StructureDefinition/mii-pr-consent-einwilligung" ]
+      },
+      "status": "active",
+      "scope": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/consentscope",
+          "code": "research",
+          "display": "Consent to participate in research protocol and information sharing required"
+        } ],
+        "text": "Consent to participate in research protocol and information sharing required"
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "57016-8",
+          "display": "Consent"
+        } ],
+        "text": "Consent"
+      }, {
+        "coding": [ {
+          "system": "https://www.medizininformatik-initiative.de/fhir/modul-consent/CodeSystem/mii-cs-consent-consent_category",
+          "code": "2.16.840.1.113883.3.1937.777.24.2.184",
+          "display": "Einwilligungserklärung"
+        } ],
+        "text": "Einwilligungserklärung"
+      } ],
+      "patient": {
+        "reference": "Patient/09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "dateTime": "2026-12-03T00:11:27+00:00",
+      "policy": [ {
+        "uri": "urn:oid:2.16.840.1.113883.3.1937.777.24.2.1791"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Consent"
+    }
+  }, {
+    "fullUrl": "urn:uuid:57e2ab93-c0c3-456d-9662-c7cabf3c4c45",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "57e2ab93-c0c3-456d-9662-c7cabf3c4c45",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Vitalstatus" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "survey"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "67162-8"
+        } ]
+      },
+      "subject": {
+        "reference": "Patient/09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "effectiveDateTime": "2026-12-03T00:11:27+00:00",
+      "valueCodeableConcept": {
+        "coding": [ {
+          "system": "https://www.medizininformatik-initiative.de/fhir/core/modul-person/CodeSystem/Vitalstatus",
+          "code": "L"
+        } ]
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:c8d416b6-8499-5e67-809e-fdaa937bea4d",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "c8d416b6-8499-5e67-809e-fdaa937bea4d",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "c8d416b6-8499-5e67-809e-fdaa937bea4d"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2016-03-10T00:11:27+00:00",
+        "end": "2016-03-10T00:26:27+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c0cc8f8d-a479-3f83-9e1f-1fd556b944ef",
+        "display": "FAMILY DOCTORS, LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:c571ccb3-bb03-26b1-6a13-61df13296e68",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "c571ccb3-bb03-26b1-6a13-61df13296e68",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:c8d416b6-8499-5e67-809e-fdaa937bea4d"
+      },
+      "onsetDateTime": "2016-03-10T00:11:27+00:00",
+      "abatementDateTime": "2017-02-16T00:11:27+00:00",
+      "recordedDate": "2016-03-10T00:11:27+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:cbc0f586-68ac-6982-d98e-5f1cb70ad9ac",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "cbc0f586-68ac-6982-d98e-5f1cb70ad9ac",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "cbc0f586-68ac-6982-d98e-5f1cb70ad9ac"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "EMER",
+        "display": "EMERGENCY"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2017-01-16T00:11:27+00:00",
+        "end": "2017-01-16T01:11:27+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "312608009",
+          "display": "Laceration - injury (disorder)"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|0a8a4b11-d0b8-3cd2-92cd-983de5189cfa",
+        "display": "LIFE CARE CENTER OF THE NORTH SHORE"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:d6af2b65-990a-5003-d6ac-a3ba39851db7",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "d6af2b65-990a-5003-d6ac-a3ba39851db7",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "312608009",
+          "display": "Laceration - injury (disorder)"
+        } ],
+        "text": "Laceration - injury (disorder)"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:cbc0f586-68ac-6982-d98e-5f1cb70ad9ac"
+      },
+      "onsetDateTime": "2017-01-16T00:11:27+00:00",
+      "abatementDateTime": "2017-02-05T00:31:44+00:00",
+      "recordedDate": "2017-01-16T00:11:27+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:f24c032a-a5c7-5d7f-31f0-8f64c4cea237",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "f24c032a-a5c7-5d7f-31f0-8f64c4cea237",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "284549007",
+          "display": "Laceration of hand"
+        } ],
+        "text": "Laceration of hand"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:cbc0f586-68ac-6982-d98e-5f1cb70ad9ac"
+      },
+      "onsetDateTime": "2017-01-16T00:11:27+00:00",
+      "abatementDateTime": "2017-02-05T00:31:44+00:00",
+      "recordedDate": "2017-01-16T00:11:27+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:7f789edd-44b3-0117-8605-24979647f85f",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "7f789edd-44b3-0117-8605-24979647f85f",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "288086009",
+          "display": "Suture open wound"
+        } ],
+        "text": "Suture open wound"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:cbc0f586-68ac-6982-d98e-5f1cb70ad9ac"
+      },
+      "performedPeriod": {
+        "start": "2017-01-16T00:11:27+00:00",
+        "end": "2017-01-16T00:31:44+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:469f5c78-9bd0-6b86-aa48-8221fd4f80ad",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "469f5c78-9bd0-6b86-aa48-8221fd4f80ad",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement" ]
+      },
+      "status": "stopped",
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "198405",
+          "display": "Ibuprofen 100 MG Oral Tablet"
+        } ],
+        "text": "Ibuprofen 100 MG Oral Tablet"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "effectiveDateTime": "2017-01-16T00:31:44+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "MedicationStatement"
+    }
+  }, {
+    "fullUrl": "urn:uuid:158d2018-3f56-858a-e0a0-436172bf6ba1",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "158d2018-3f56-858a-e0a0-436172bf6ba1",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "158d2018-3f56-858a-e0a0-436172bf6ba1"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2017-02-16T00:11:27+00:00",
+        "end": "2017-02-16T00:26:27+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c0cc8f8d-a479-3f83-9e1f-1fd556b944ef",
+        "display": "FAMILY DOCTORS, LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:8bd99af6-3512-9b6f-bd57-37339afdd648",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "8bd99af6-3512-9b6f-bd57-37339afdd648",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:158d2018-3f56-858a-e0a0-436172bf6ba1"
+      },
+      "performedPeriod": {
+        "start": "2017-02-16T00:11:27+00:00",
+        "end": "2017-02-16T00:26:27+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:50667df3-98aa-d802-e151-6ccb85f4aee2",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "50667df3-98aa-d802-e151-6ccb85f4aee2",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "50667df3-98aa-d802-e151-6ccb85f4aee2"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2017-05-18T00:11:27+00:00",
+        "end": "2017-05-18T00:26:27+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c0cc8f8d-a479-3f83-9e1f-1fd556b944ef",
+        "display": "FAMILY DOCTORS, LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:eb893904-915d-fbb7-1ce7-af855c97940c",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "eb893904-915d-fbb7-1ce7-af855c97940c",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:50667df3-98aa-d802-e151-6ccb85f4aee2"
+      },
+      "onsetDateTime": "2017-05-18T00:11:27+00:00",
+      "abatementDateTime": "2018-02-15T00:11:27+00:00",
+      "recordedDate": "2017-05-18T00:11:27+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:4eee5c63-341d-d29f-c361-8768f1e29a0d",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "4eee5c63-341d-d29f-c361-8768f1e29a0d",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "4eee5c63-341d-d29f-c361-8768f1e29a0d"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2017-08-17T00:11:27+00:00",
+        "end": "2017-08-17T00:26:27+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c0cc8f8d-a479-3f83-9e1f-1fd556b944ef",
+        "display": "FAMILY DOCTORS, LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:c61ee3a4-9948-171b-4b4d-226f04b7e9a4",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "c61ee3a4-9948-171b-4b4d-226f04b7e9a4",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "c61ee3a4-9948-171b-4b4d-226f04b7e9a4"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2018-02-15T00:11:27+00:00",
+        "end": "2018-02-15T00:26:27+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c0cc8f8d-a479-3f83-9e1f-1fd556b944ef",
+        "display": "FAMILY DOCTORS, LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:9a26fb89-a7ec-f846-6598-91ba6f9aa0a5",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "9a26fb89-a7ec-f846-6598-91ba6f9aa0a5",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:c61ee3a4-9948-171b-4b4d-226f04b7e9a4"
+      },
+      "performedPeriod": {
+        "start": "2018-02-15T00:11:27+00:00",
+        "end": "2018-02-15T00:26:27+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:22da9eef-c06a-ea68-e6ae-7b2567a27e1c",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "22da9eef-c06a-ea68-e6ae-7b2567a27e1c",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "22da9eef-c06a-ea68-e6ae-7b2567a27e1c"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "OUTPATIENT"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2018-06-10T00:11:27+00:00",
+        "end": "2018-06-10T00:26:27+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "65363002",
+          "display": "Otitis media"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|af8566eb-8918-3ec7-ba44-92b6a2cf8097",
+        "display": "NORTH SHORE MEDICAL CENTER INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:fc807381-bf08-ce9d-885b-8c3b1c9f553f",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "fc807381-bf08-ce9d-885b-8c3b1c9f553f",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "65363002",
+          "display": "Otitis media"
+        } ],
+        "text": "Otitis media"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:22da9eef-c06a-ea68-e6ae-7b2567a27e1c"
+      },
+      "onsetDateTime": "2018-06-10T00:11:27+00:00",
+      "abatementDateTime": "2018-08-16T00:11:27+00:00",
+      "recordedDate": "2018-06-10T00:11:27+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:a70bb7c8-633b-6bc1-be1c-d53a36c07a5f",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "a70bb7c8-633b-6bc1-be1c-d53a36c07a5f",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement" ]
+      },
+      "status": "stopped",
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "309097",
+          "display": "Cefuroxime 250 MG Oral Tablet"
+        } ],
+        "text": "Cefuroxime 250 MG Oral Tablet"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "effectiveDateTime": "2018-06-10T00:11:27+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "MedicationStatement"
+    }
+  }, {
+    "fullUrl": "urn:uuid:89f23bbc-720c-6cd0-ac67-652c629bd70d",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "89f23bbc-720c-6cd0-ac67-652c629bd70d",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement" ]
+      },
+      "status": "stopped",
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "198405",
+          "display": "Ibuprofen 100 MG Oral Tablet"
+        } ],
+        "text": "Ibuprofen 100 MG Oral Tablet"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "effectiveDateTime": "2018-06-10T00:11:27+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "MedicationStatement"
+    }
+  }, {
+    "fullUrl": "urn:uuid:e5cef103-9802-d76a-0a30-34954feb1da8",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "e5cef103-9802-d76a-0a30-34954feb1da8",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "e5cef103-9802-d76a-0a30-34954feb1da8"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2018-08-16T00:11:27+00:00",
+        "end": "2018-08-16T00:26:27+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c0cc8f8d-a479-3f83-9e1f-1fd556b944ef",
+        "display": "FAMILY DOCTORS, LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:e3a13602-cd5a-defa-73ce-67d4ba1dfb3f",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "e3a13602-cd5a-defa-73ce-67d4ba1dfb3f",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:e5cef103-9802-d76a-0a30-34954feb1da8"
+      },
+      "onsetDateTime": "2018-08-16T00:11:27+00:00",
+      "abatementDateTime": "2019-08-15T00:11:27+00:00",
+      "recordedDate": "2018-08-16T00:11:27+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:f940aba2-0687-705a-0699-20993bea73b5",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "f940aba2-0687-705a-0699-20993bea73b5",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "f940aba2-0687-705a-0699-20993bea73b5"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "EMER",
+        "display": "EMERGENCY"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2018-11-18T00:31:44+00:00",
+        "end": "2018-11-18T01:31:44+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "384709000",
+          "display": "Sprain (morphologic abnormality)"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|0a8a4b11-d0b8-3cd2-92cd-983de5189cfa",
+        "display": "LIFE CARE CENTER OF THE NORTH SHORE"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:0c5817a9-e6b8-d554-131f-805c6c30ada2",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "0c5817a9-e6b8-d554-131f-805c6c30ada2",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "384709000",
+          "display": "Sprain (morphologic abnormality)"
+        } ],
+        "text": "Sprain (morphologic abnormality)"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:f940aba2-0687-705a-0699-20993bea73b5"
+      },
+      "onsetDateTime": "2018-11-18T00:31:44+00:00",
+      "abatementDateTime": "2018-12-11T00:31:44+00:00",
+      "recordedDate": "2018-11-18T00:31:44+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:f75e15db-167a-8b95-2e70-06f460a81b37",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "f75e15db-167a-8b95-2e70-06f460a81b37",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "44465007",
+          "display": "Sprain of ankle"
+        } ],
+        "text": "Sprain of ankle"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:f940aba2-0687-705a-0699-20993bea73b5"
+      },
+      "onsetDateTime": "2018-11-18T00:31:44+00:00",
+      "abatementDateTime": "2018-12-11T00:31:44+00:00",
+      "recordedDate": "2018-11-18T00:31:44+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:43efb6e4-d5e7-f029-0c18-1c7144523d77",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "43efb6e4-d5e7-f029-0c18-1c7144523d77",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement" ]
+      },
+      "status": "stopped",
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "198405",
+          "display": "Ibuprofen 100 MG Oral Tablet"
+        } ],
+        "text": "Ibuprofen 100 MG Oral Tablet"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "effectiveDateTime": "2018-11-18T00:31:44+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "MedicationStatement"
+    }
+  }, {
+    "fullUrl": "urn:uuid:fc6a1822-4364-3d5f-7eb6-b4e12a67670e",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "fc6a1822-4364-3d5f-7eb6-b4e12a67670e",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "fc6a1822-4364-3d5f-7eb6-b4e12a67670e"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2019-02-14T00:11:27+00:00",
+        "end": "2019-02-14T00:26:27+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c0cc8f8d-a479-3f83-9e1f-1fd556b944ef",
+        "display": "FAMILY DOCTORS, LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:1730d565-7c25-625f-8721-e3d9dd31b06a",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "1730d565-7c25-625f-8721-e3d9dd31b06a",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "1730d565-7c25-625f-8721-e3d9dd31b06a"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "OUTPATIENT"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2019-07-12T00:11:27+00:00",
+        "end": "2019-07-12T00:26:27+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "65363002",
+          "display": "Otitis media"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|af8566eb-8918-3ec7-ba44-92b6a2cf8097",
+        "display": "NORTH SHORE MEDICAL CENTER INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:7953bd94-9883-c465-16f5-11171ca32c07",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "7953bd94-9883-c465-16f5-11171ca32c07",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "65363002",
+          "display": "Otitis media"
+        } ],
+        "text": "Otitis media"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:1730d565-7c25-625f-8721-e3d9dd31b06a"
+      },
+      "onsetDateTime": "2019-07-12T00:11:27+00:00",
+      "abatementDateTime": "2019-08-15T00:11:27+00:00",
+      "recordedDate": "2019-07-12T00:11:27+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:53473710-a2d7-d38f-35a1-2d648ec7ee66",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "53473710-a2d7-d38f-35a1-2d648ec7ee66",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement" ]
+      },
+      "status": "stopped",
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "309097",
+          "display": "Cefuroxime 250 MG Oral Tablet"
+        } ],
+        "text": "Cefuroxime 250 MG Oral Tablet"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "effectiveDateTime": "2019-07-12T00:11:27+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "MedicationStatement"
+    }
+  }, {
+    "fullUrl": "urn:uuid:adc60f30-5194-6844-33e1-6e3c0fe7694b",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "adc60f30-5194-6844-33e1-6e3c0fe7694b",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement" ]
+      },
+      "status": "stopped",
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "313820",
+          "display": "Acetaminophen 160 MG Chewable Tablet"
+        } ],
+        "text": "Acetaminophen 160 MG Chewable Tablet"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "effectiveDateTime": "2019-07-12T00:11:27+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "MedicationStatement"
+    }
+  }, {
+    "fullUrl": "urn:uuid:2328f8e7-ad4f-35c6-f1db-dbcc32fd881e",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "2328f8e7-ad4f-35c6-f1db-dbcc32fd881e",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "2328f8e7-ad4f-35c6-f1db-dbcc32fd881e"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2019-08-15T00:11:27+00:00",
+        "end": "2019-08-15T00:26:27+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c0cc8f8d-a479-3f83-9e1f-1fd556b944ef",
+        "display": "FAMILY DOCTORS, LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:2b86d861-9dca-5d6c-dad6-a59b6f05d769",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "2b86d861-9dca-5d6c-dad6-a59b6f05d769",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2328f8e7-ad4f-35c6-f1db-dbcc32fd881e"
+      },
+      "performedPeriod": {
+        "start": "2019-08-15T00:11:27+00:00",
+        "end": "2019-08-15T00:26:27+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:51a19159-f49d-a5d9-fbf5-81fc61d4a427",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "51a19159-f49d-a5d9-fbf5-81fc61d4a427",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "51a19159-f49d-a5d9-fbf5-81fc61d4a427"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2020-02-13T00:11:27+00:00",
+        "end": "2020-02-13T00:26:27+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c0cc8f8d-a479-3f83-9e1f-1fd556b944ef",
+        "display": "FAMILY DOCTORS, LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:36b3d968-8c88-7500-97c9-f529228de1a1",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "36b3d968-8c88-7500-97c9-f529228de1a1",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:51a19159-f49d-a5d9-fbf5-81fc61d4a427"
+      },
+      "onsetDateTime": "2020-02-13T00:11:27+00:00",
+      "abatementDateTime": "2020-02-13T00:11:27+00:00",
+      "recordedDate": "2020-02-13T00:11:27+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:a434cefa-9767-e8cb-94f9-7154b89e66a2",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "a434cefa-9767-e8cb-94f9-7154b89e66a2",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:51a19159-f49d-a5d9-fbf5-81fc61d4a427"
+      },
+      "performedPeriod": {
+        "start": "2020-02-13T00:11:27+00:00",
+        "end": "2020-02-13T00:26:27+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:e0532248-501c-8323-19d0-d64b97d8aca2",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "e0532248-501c-8323-19d0-d64b97d8aca2",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "e0532248-501c-8323-19d0-d64b97d8aca2"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2021-02-18T00:11:27+00:00",
+        "end": "2021-02-18T00:26:27+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c0cc8f8d-a479-3f83-9e1f-1fd556b944ef",
+        "display": "FAMILY DOCTORS, LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:590742ed-bc5e-3aaa-7156-36fe4c3157aa",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "590742ed-bc5e-3aaa-7156-36fe4c3157aa",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:e0532248-501c-8323-19d0-d64b97d8aca2"
+      },
+      "onsetDateTime": "2021-02-18T00:11:27+00:00",
+      "abatementDateTime": "2021-02-18T00:11:27+00:00",
+      "recordedDate": "2021-02-18T00:11:27+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:1867fbce-5b38-846a-825b-b347cd546bf2",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "1867fbce-5b38-846a-825b-b347cd546bf2",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:e0532248-501c-8323-19d0-d64b97d8aca2"
+      },
+      "performedPeriod": {
+        "start": "2021-02-18T00:11:27+00:00",
+        "end": "2021-02-18T00:26:27+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:3db8633b-c76c-d6be-e0a4-587aeea7f89a",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "3db8633b-c76c-d6be-e0a4-587aeea7f89a",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "3db8633b-c76c-d6be-e0a4-587aeea7f89a"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "AMBULATORY"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2022-02-08T11:11:27+00:00",
+        "end": "2022-02-08T11:26:27+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "10509002",
+          "display": "Acute bronchitis (disorder)"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|af8566eb-8918-3ec7-ba44-92b6a2cf8097",
+        "display": "NORTH SHORE MEDICAL CENTER INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:cf951f50-effa-0aaa-0254-87a55d477a60",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "cf951f50-effa-0aaa-0254-87a55d477a60",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "10509002",
+          "display": "Acute bronchitis (disorder)"
+        } ],
+        "text": "Acute bronchitis (disorder)"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:3db8633b-c76c-d6be-e0a4-587aeea7f89a"
+      },
+      "onsetDateTime": "2022-02-08T11:11:27+00:00",
+      "abatementDateTime": "2022-02-24T11:11:27+00:00",
+      "recordedDate": "2022-02-08T11:11:27+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:0377d698-3c46-4311-a9a6-4ac9b606248e",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "0377d698-3c46-4311-a9a6-4ac9b606248e",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement" ]
+      },
+      "status": "stopped",
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "313782",
+          "display": "Acetaminophen 325 MG Oral Tablet"
+        } ],
+        "text": "Acetaminophen 325 MG Oral Tablet"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "effectiveDateTime": "2022-02-08T11:11:27+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "MedicationStatement"
+    }
+  }, {
+    "fullUrl": "urn:uuid:2cee3c70-7378-2d02-2226-721164b36bf0",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "2cee3c70-7378-2d02-2226-721164b36bf0",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "2cee3c70-7378-2d02-2226-721164b36bf0"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "OUTPATIENT"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2022-02-17T00:11:27+00:00",
+        "end": "2022-02-17T00:26:27+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|af8566eb-8918-3ec7-ba44-92b6a2cf8097",
+        "display": "NORTH SHORE MEDICAL CENTER INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:4abfb87e-1b3a-457d-405a-11a527e54653",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "4abfb87e-1b3a-457d-405a-11a527e54653",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cee3c70-7378-2d02-2226-721164b36bf0"
+      },
+      "onsetDateTime": "2022-02-17T00:11:27+00:00",
+      "abatementDateTime": "2023-03-02T00:11:27+00:00",
+      "recordedDate": "2022-02-17T00:11:27+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:7e2744a9-22f0-5039-750e-a1d555b7a990",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "7e2744a9-22f0-5039-750e-a1d555b7a990",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "6690-2",
+          "display": "Leukocytes [#/volume] in Blood by Automated count"
+        } ],
+        "text": "Leukocytes [#/volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cee3c70-7378-2d02-2226-721164b36bf0"
+      },
+      "effectiveDateTime": "2022-02-17T00:11:27+00:00",
+      "issued": "2022-02-17T00:11:27.229+00:00",
+      "valueQuantity": {
+        "value": 4.9473,
+        "unit": "10*3/uL",
+        "system": "http://unitsofmeasure.org",
+        "code": "10*3/uL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:a0db4dcd-a70d-06e5-23eb-7998d9e0ece7",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "a0db4dcd-a70d-06e5-23eb-7998d9e0ece7",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "789-8",
+          "display": "Erythrocytes [#/volume] in Blood by Automated count"
+        } ],
+        "text": "Erythrocytes [#/volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cee3c70-7378-2d02-2226-721164b36bf0"
+      },
+      "effectiveDateTime": "2022-02-17T00:11:27+00:00",
+      "issued": "2022-02-17T00:11:27.229+00:00",
+      "valueQuantity": {
+        "value": 5.0717,
+        "unit": "10*6/uL",
+        "system": "http://unitsofmeasure.org",
+        "code": "10*6/uL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:296ec942-2123-c09a-9127-4de51a345f6e",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "296ec942-2123-c09a-9127-4de51a345f6e",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "718-7",
+          "display": "Hemoglobin [Mass/volume] in Blood"
+        } ],
+        "text": "Hemoglobin [Mass/volume] in Blood"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cee3c70-7378-2d02-2226-721164b36bf0"
+      },
+      "effectiveDateTime": "2022-02-17T00:11:27+00:00",
+      "issued": "2022-02-17T00:11:27.229+00:00",
+      "valueQuantity": {
+        "value": 13.205,
+        "unit": "g/dL",
+        "system": "http://unitsofmeasure.org",
+        "code": "g/dL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:e7f033b8-fcc7-d073-dbf9-8174f06d8dfe",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "e7f033b8-fcc7-d073-dbf9-8174f06d8dfe",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "4544-3",
+          "display": "Hematocrit [Volume Fraction] of Blood by Automated count"
+        } ],
+        "text": "Hematocrit [Volume Fraction] of Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cee3c70-7378-2d02-2226-721164b36bf0"
+      },
+      "effectiveDateTime": "2022-02-17T00:11:27+00:00",
+      "issued": "2022-02-17T00:11:27.229+00:00",
+      "valueQuantity": {
+        "value": 42.317,
+        "unit": "%",
+        "system": "http://unitsofmeasure.org",
+        "code": "%"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:5b2a3f1e-fbae-4f90-4c50-f0baec31ec69",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "5b2a3f1e-fbae-4f90-4c50-f0baec31ec69",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "787-2",
+          "display": "MCV [Entitic volume] by Automated count"
+        } ],
+        "text": "MCV [Entitic volume] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cee3c70-7378-2d02-2226-721164b36bf0"
+      },
+      "effectiveDateTime": "2022-02-17T00:11:27+00:00",
+      "issued": "2022-02-17T00:11:27.229+00:00",
+      "valueQuantity": {
+        "value": 92.895,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:9bb3b009-4959-6f6a-a448-3af192e907a7",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "9bb3b009-4959-6f6a-a448-3af192e907a7",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "785-6",
+          "display": "MCH [Entitic mass] by Automated count"
+        } ],
+        "text": "MCH [Entitic mass] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cee3c70-7378-2d02-2226-721164b36bf0"
+      },
+      "effectiveDateTime": "2022-02-17T00:11:27+00:00",
+      "issued": "2022-02-17T00:11:27.229+00:00",
+      "valueQuantity": {
+        "value": 27.367,
+        "unit": "pg",
+        "system": "http://unitsofmeasure.org",
+        "code": "pg"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:095ccd86-718a-4580-ea12-def504997a9b",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "095ccd86-718a-4580-ea12-def504997a9b",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "786-4",
+          "display": "MCHC [Mass/volume] by Automated count"
+        } ],
+        "text": "MCHC [Mass/volume] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cee3c70-7378-2d02-2226-721164b36bf0"
+      },
+      "effectiveDateTime": "2022-02-17T00:11:27+00:00",
+      "issued": "2022-02-17T00:11:27.229+00:00",
+      "valueQuantity": {
+        "value": 33.801,
+        "unit": "g/dL",
+        "system": "http://unitsofmeasure.org",
+        "code": "g/dL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:fec6f4e1-fbb3-3727-a9fa-2ca7ac29aa97",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "fec6f4e1-fbb3-3727-a9fa-2ca7ac29aa97",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "21000-5",
+          "display": "Erythrocyte distribution width [Entitic volume] by Automated count"
+        } ],
+        "text": "Erythrocyte distribution width [Entitic volume] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cee3c70-7378-2d02-2226-721164b36bf0"
+      },
+      "effectiveDateTime": "2022-02-17T00:11:27+00:00",
+      "issued": "2022-02-17T00:11:27.229+00:00",
+      "valueQuantity": {
+        "value": 44.017,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:9c01a308-b8a6-87c8-7690-65f8aa823e04",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "9c01a308-b8a6-87c8-7690-65f8aa823e04",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "777-3",
+          "display": "Platelets [#/volume] in Blood by Automated count"
+        } ],
+        "text": "Platelets [#/volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cee3c70-7378-2d02-2226-721164b36bf0"
+      },
+      "effectiveDateTime": "2022-02-17T00:11:27+00:00",
+      "issued": "2022-02-17T00:11:27.229+00:00",
+      "valueQuantity": {
+        "value": 211.45,
+        "unit": "10*3/uL",
+        "system": "http://unitsofmeasure.org",
+        "code": "10*3/uL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:25d0a7b8-3c53-e0d8-b747-36c51776b6d6",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "25d0a7b8-3c53-e0d8-b747-36c51776b6d6",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "32207-3",
+          "display": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+        } ],
+        "text": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cee3c70-7378-2d02-2226-721164b36bf0"
+      },
+      "effectiveDateTime": "2022-02-17T00:11:27+00:00",
+      "issued": "2022-02-17T00:11:27.229+00:00",
+      "valueQuantity": {
+        "value": 472.75,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:803b4a9a-75ed-ca40-f5c5-79249793ebb3",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "803b4a9a-75ed-ca40-f5c5-79249793ebb3",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "32623-1",
+          "display": "Platelet mean volume [Entitic volume] in Blood by Automated count"
+        } ],
+        "text": "Platelet mean volume [Entitic volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cee3c70-7378-2d02-2226-721164b36bf0"
+      },
+      "effectiveDateTime": "2022-02-17T00:11:27+00:00",
+      "issued": "2022-02-17T00:11:27.229+00:00",
+      "valueQuantity": {
+        "value": 9.8666,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:6971a009-037c-43a4-8839-4e3a4f8bec36",
+    "resource": {
+      "resourceType": "ServiceRequest",
+      "id": "6971a009-037c-43a4-8839-4e3a4f8bec36",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ServiceRequestLab" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "PLAC"
+          } ]
+        },
+        "system": "https://example.org/fhir/sid/anforderung-lab-identifier",
+        "value": "514505655"
+      } ],
+      "status": "active",
+      "intent": "order",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ],
+        "text": "Laboratory"
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://example.org/fhir/CodeSystem/LabTests",
+          "code": "CBC panel - Blood by Automated count"
+        } ]
+      },
+      "subject": {
+        "reference": "Patient/09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "authoredOn": "2026-12-03T00:11:27+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "ServiceRequest"
+    }
+  }, {
+    "fullUrl": "urn:uuid:302ad095-e5b4-0bfa-1266-81009a2c431f",
+    "resource": {
+      "resourceType": "DiagnosticReport",
+      "id": "302ad095-e5b4-0bfa-1266-81009a2c431f",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "FILL"
+          } ]
+        },
+        "system": "https://example.org/fhir/sid/test-befund",
+        "value": "123757010"
+      } ],
+      "basedOn": [ {
+        "reference": "6971a009-037c-43a4-8839-4e3a4f8bec36"
+      } ],
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+          "code": "LAB",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "58410-2",
+          "display": "CBC panel - Blood by Automated count"
+        } ],
+        "text": "CBC panel - Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cee3c70-7378-2d02-2226-721164b36bf0"
+      },
+      "effectiveDateTime": "2022-02-17T00:11:27+00:00",
+      "issued": "2022-02-17T00:11:27.229+00:00",
+      "performer": [ {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|af8566eb-8918-3ec7-ba44-92b6a2cf8097",
+        "display": "NORTH SHORE MEDICAL CENTER INC"
+      } ],
+      "result": [ {
+        "reference": "urn:uuid:7e2744a9-22f0-5039-750e-a1d555b7a990",
+        "display": "Leukocytes [#/volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:a0db4dcd-a70d-06e5-23eb-7998d9e0ece7",
+        "display": "Erythrocytes [#/volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:296ec942-2123-c09a-9127-4de51a345f6e",
+        "display": "Hemoglobin [Mass/volume] in Blood"
+      }, {
+        "reference": "urn:uuid:e7f033b8-fcc7-d073-dbf9-8174f06d8dfe",
+        "display": "Hematocrit [Volume Fraction] of Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:5b2a3f1e-fbae-4f90-4c50-f0baec31ec69",
+        "display": "MCV [Entitic volume] by Automated count"
+      }, {
+        "reference": "urn:uuid:9bb3b009-4959-6f6a-a448-3af192e907a7",
+        "display": "MCH [Entitic mass] by Automated count"
+      }, {
+        "reference": "urn:uuid:095ccd86-718a-4580-ea12-def504997a9b",
+        "display": "MCHC [Mass/volume] by Automated count"
+      }, {
+        "reference": "urn:uuid:fec6f4e1-fbb3-3727-a9fa-2ca7ac29aa97",
+        "display": "Erythrocyte distribution width [Entitic volume] by Automated count"
+      }, {
+        "reference": "urn:uuid:9c01a308-b8a6-87c8-7690-65f8aa823e04",
+        "display": "Platelets [#/volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:25d0a7b8-3c53-e0d8-b747-36c51776b6d6",
+        "display": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:803b4a9a-75ed-ca40-f5c5-79249793ebb3",
+        "display": "Platelet mean volume [Entitic volume] in Blood by Automated count"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "DiagnosticReport"
+    }
+  }, {
+    "fullUrl": "urn:uuid:a6ea37a1-ffe8-8810-4e2a-ba6ab48e8c95",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "a6ea37a1-ffe8-8810-4e2a-ba6ab48e8c95",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "a6ea37a1-ffe8-8810-4e2a-ba6ab48e8c95"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2022-02-24T00:11:27+00:00",
+        "end": "2022-02-24T00:26:27+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c0cc8f8d-a479-3f83-9e1f-1fd556b944ef",
+        "display": "FAMILY DOCTORS, LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:71677cf4-c21d-3f38-1ad9-2a8c9ef53c50",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "71677cf4-c21d-3f38-1ad9-2a8c9ef53c50",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "71677cf4-c21d-3f38-1ad9-2a8c9ef53c50"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2023-03-02T00:11:27+00:00",
+        "end": "2023-03-02T00:26:27+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c0cc8f8d-a479-3f83-9e1f-1fd556b944ef",
+        "display": "FAMILY DOCTORS, LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:de394745-4e95-79a9-5076-dd514c102dbe",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "de394745-4e95-79a9-5076-dd514c102dbe",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:71677cf4-c21d-3f38-1ad9-2a8c9ef53c50"
+      },
+      "performedPeriod": {
+        "start": "2023-03-02T00:11:27+00:00",
+        "end": "2023-03-02T00:26:27+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:6807bb72-f4c5-d991-0983-7da9b69589bb",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "6807bb72-f4c5-d991-0983-7da9b69589bb",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "6807bb72-f4c5-d991-0983-7da9b69589bb"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "OUTPATIENT"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2023-07-25T00:11:27+00:00",
+        "end": "2023-07-25T00:26:27+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "65363002",
+          "display": "Otitis media"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|af8566eb-8918-3ec7-ba44-92b6a2cf8097",
+        "display": "NORTH SHORE MEDICAL CENTER INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:e1b3f1f0-fae8-8de8-dbd9-3a5ce70d5f2d",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "e1b3f1f0-fae8-8de8-dbd9-3a5ce70d5f2d",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "65363002",
+          "display": "Otitis media"
+        } ],
+        "text": "Otitis media"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:6807bb72-f4c5-d991-0983-7da9b69589bb"
+      },
+      "onsetDateTime": "2023-07-25T00:11:27+00:00",
+      "abatementDateTime": "2024-03-07T00:11:27+00:00",
+      "recordedDate": "2023-07-25T00:11:27+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:34fe6120-79a3-831e-a745-b683bbffb058",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "34fe6120-79a3-831e-a745-b683bbffb058",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement" ]
+      },
+      "status": "stopped",
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "309097",
+          "display": "Cefuroxime 250 MG Oral Tablet"
+        } ],
+        "text": "Cefuroxime 250 MG Oral Tablet"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "effectiveDateTime": "2023-07-25T00:11:27+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "MedicationStatement"
+    }
+  }, {
+    "fullUrl": "urn:uuid:679bd977-f60f-d995-ada5-03a6405dd57e",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "679bd977-f60f-d995-ada5-03a6405dd57e",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement" ]
+      },
+      "status": "stopped",
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "313820",
+          "display": "Acetaminophen 160 MG Chewable Tablet"
+        } ],
+        "text": "Acetaminophen 160 MG Chewable Tablet"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "effectiveDateTime": "2023-07-25T00:11:27+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "MedicationStatement"
+    }
+  }, {
+    "fullUrl": "urn:uuid:269776f1-d1f9-bc4d-39df-16aa06183768",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "269776f1-d1f9-bc4d-39df-16aa06183768",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "269776f1-d1f9-bc4d-39df-16aa06183768"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2024-03-07T00:11:27+00:00",
+        "end": "2024-03-07T00:26:27+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c0cc8f8d-a479-3f83-9e1f-1fd556b944ef",
+        "display": "FAMILY DOCTORS, LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:5ca60318-96f1-d7da-5970-081d737ebf8a",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "5ca60318-96f1-d7da-5970-081d737ebf8a",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:269776f1-d1f9-bc4d-39df-16aa06183768"
+      },
+      "onsetDateTime": "2024-03-07T00:11:27+00:00",
+      "abatementDateTime": "2026-03-19T00:11:27+00:00",
+      "recordedDate": "2024-03-07T00:11:27+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:8314fc25-2e6d-8489-6fa8-993f6475cef9",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "8314fc25-2e6d-8489-6fa8-993f6475cef9",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "8314fc25-2e6d-8489-6fa8-993f6475cef9"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "EMER",
+        "display": "EMERGENCY"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2025-02-05T00:31:44+00:00",
+        "end": "2025-02-05T01:31:44+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "125605004",
+          "display": "Fracture of bone (disorder)"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|0a8a4b11-d0b8-3cd2-92cd-983de5189cfa",
+        "display": "LIFE CARE CENTER OF THE NORTH SHORE"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:f99cf669-1857-9a22-a4ef-09c53b6d349d",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "f99cf669-1857-9a22-a4ef-09c53b6d349d",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "125605004",
+          "display": "Fracture of bone (disorder)"
+        } ],
+        "text": "Fracture of bone (disorder)"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:8314fc25-2e6d-8489-6fa8-993f6475cef9"
+      },
+      "onsetDateTime": "2025-02-05T00:31:44+00:00",
+      "abatementDateTime": "2025-05-28T00:51:53+00:00",
+      "recordedDate": "2025-02-05T00:31:44+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:07fea44b-0eab-3442-1204-7f66c083d375",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "07fea44b-0eab-3442-1204-7f66c083d375",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "65966004",
+          "display": "Fracture of forearm"
+        } ],
+        "text": "Fracture of forearm"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:8314fc25-2e6d-8489-6fa8-993f6475cef9"
+      },
+      "onsetDateTime": "2025-02-05T00:31:44+00:00",
+      "abatementDateTime": "2025-05-28T00:51:53+00:00",
+      "recordedDate": "2025-02-05T00:31:44+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:938b2894-5b79-b932-d548-bbac2978b914",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "938b2894-5b79-b932-d548-bbac2978b914",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "1225002",
+          "display": "Upper arm X-ray"
+        } ],
+        "text": "Upper arm X-ray"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:8314fc25-2e6d-8489-6fa8-993f6475cef9"
+      },
+      "performedPeriod": {
+        "start": "2025-02-05T00:31:44+00:00",
+        "end": "2025-02-05T01:01:44+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:a0417788-d861-3030-167c-12c3b69be2fc",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "a0417788-d861-3030-167c-12c3b69be2fc",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "274474001",
+          "display": "Bone immobilization"
+        } ],
+        "text": "Bone immobilization"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:8314fc25-2e6d-8489-6fa8-993f6475cef9"
+      },
+      "performedPeriod": {
+        "start": "2025-02-05T00:31:44+00:00",
+        "end": "2025-02-05T00:51:53+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:a621041e-759f-4049-2835-529f7d98a8fa",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "a621041e-759f-4049-2835-529f7d98a8fa",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement" ]
+      },
+      "status": "stopped",
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "313820",
+          "display": "Acetaminophen 160 MG Chewable Tablet"
+        } ],
+        "text": "Acetaminophen 160 MG Chewable Tablet"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "effectiveDateTime": "2025-02-05T00:51:53+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "MedicationStatement"
+    }
+  }, {
+    "fullUrl": "urn:uuid:d3445854-3b46-9dea-c38f-6be4f6201c8d",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "d3445854-3b46-9dea-c38f-6be4f6201c8d",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "d3445854-3b46-9dea-c38f-6be4f6201c8d"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2025-03-13T00:11:27+00:00",
+        "end": "2025-03-13T00:34:14+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c0cc8f8d-a479-3f83-9e1f-1fd556b944ef",
+        "display": "FAMILY DOCTORS, LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:5e3ac304-10c7-4b08-ebd9-dd3c8caf0246",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "5e3ac304-10c7-4b08-ebd9-dd3c8caf0246",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "762993000",
+          "display": "Assessment using Morse Fall Scale (procedure)"
+        } ],
+        "text": "Assessment using Morse Fall Scale (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:d3445854-3b46-9dea-c38f-6be4f6201c8d"
+      },
+      "performedPeriod": {
+        "start": "2025-03-13T00:11:27+00:00",
+        "end": "2025-03-13T00:34:14+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:f8bc33ab-a1d4-71e1-4cb7-9676af5b3339",
+    "resource": {
+      "resourceType": "ServiceRequest",
+      "id": "f8bc33ab-a1d4-71e1-4cb7-9676af5b3339",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ServiceRequestLab" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "PLAC"
+          } ]
+        },
+        "system": "https://example.org/fhir/sid/anforderung-lab-identifier",
+        "value": "248008933"
+      } ],
+      "status": "active",
+      "intent": "order",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ],
+        "text": "Laboratory"
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://example.org/fhir/CodeSystem/LabTests",
+          "code": "Morse Fall Scale panel"
+        } ]
+      },
+      "subject": {
+        "reference": "Patient/09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "authoredOn": "2026-12-03T00:11:27+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "ServiceRequest"
+    }
+  }, {
+    "fullUrl": "urn:uuid:e82841b9-8f57-eeef-a567-746cefc34181",
+    "resource": {
+      "resourceType": "DiagnosticReport",
+      "id": "e82841b9-8f57-eeef-a567-746cefc34181",
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "FILL"
+          } ]
+        },
+        "system": "https://example.org/fhir/sid/test-befund",
+        "value": "988065366"
+      } ],
+      "basedOn": [ {
+        "reference": "f8bc33ab-a1d4-71e1-4cb7-9676af5b3339"
+      } ],
+      "status": "final",
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "59453-1",
+          "display": "Morse Fall Scale panel"
+        } ],
+        "text": "Morse Fall Scale panel"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:d3445854-3b46-9dea-c38f-6be4f6201c8d"
+      },
+      "effectiveDateTime": "2025-03-13T00:34:14+00:00",
+      "issued": "2025-03-13T00:34:14.229+00:00",
+      "result": [ {
+        "display": "Fall risk total [Morse Fall Scale]"
+      }, {
+        "display": "Fall risk level [Morse Fall Scale]"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "DiagnosticReport"
+    }
+  }, {
+    "fullUrl": "urn:uuid:36403bda-6b87-2450-f69e-bf47b76b73d4",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "36403bda-6b87-2450-f69e-bf47b76b73d4",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "36403bda-6b87-2450-f69e-bf47b76b73d4"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "AMBULATORY"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2025-05-28T00:51:53+00:00",
+        "end": "2025-05-28T01:06:53+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "65966004",
+          "display": "Fracture of forearm"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|af8566eb-8918-3ec7-ba44-92b6a2cf8097",
+        "display": "NORTH SHORE MEDICAL CENTER INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:287baa50-a1dc-70aa-671e-58fcd07d7c97",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "287baa50-a1dc-70aa-671e-58fcd07d7c97",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "287baa50-a1dc-70aa-671e-58fcd07d7c97"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e",
+        "display": "Neo Ronin Schwarz"
+      },
+      "period": {
+        "start": "2026-03-19T00:11:27+00:00",
+        "end": "2026-03-19T00:26:27+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c0cc8f8d-a479-3f83-9e1f-1fd556b944ef",
+        "display": "FAMILY DOCTORS, LLC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:3b4103bc-0856-ac16-d509-c421d677d480",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "3b4103bc-0856-ac16-d509-c421d677d480",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:09fda86b-c396-5afa-2a6c-177a33b8942e"
+      },
+      "encounter": {
+        "reference": "urn:uuid:287baa50-a1dc-70aa-671e-58fcd07d7c97"
+      },
+      "performedPeriod": {
+        "start": "2026-03-19T00:11:27+00:00",
+        "end": "2026-03-19T00:26:27+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  } ]
+}
