@@ -1,0 +1,4309 @@
+{
+  "resourceType": "Bundle",
+  "type": "transaction",
+  "entry": [ {
+    "fullUrl": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+    "resource": {
+      "resourceType": "Patient",
+      "id": "51355f89-caea-fe00-e1d5-595865f8b9cf",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient" ]
+      },
+      "identifier": [ {
+        "use": "usual",
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "MR"
+          } ]
+        },
+        "system": "https://www.example.org/fhir/sid/patienten",
+        "value": "70495940"
+      }, {
+        "use": "official",
+        "type": {
+          "coding": [ {
+            "system": "http://fhir.de/CodeSystem/identifier-type-de-basis",
+            "code": "GKV"
+          } ]
+        },
+        "system": "http://fhir.de/NamingSystem/gkv/kvid-10",
+        "value": "P863291887"
+      }, {
+        "use": "secondary",
+        "type": {
+          "coding": [ {
+            "system": "http://fhir.de/CodeSystem/identifier-type-de-basis",
+            "code": "PKV"
+          } ]
+        },
+        "system": "http://fhir.de/NamingSystem/gkv/kvid-10",
+        "value": "204703"
+      } ],
+      "name": [ {
+        "use": "official",
+        "family": "Huber",
+        "given": [ "Nico", "Tamer" ]
+      } ],
+      "telecom": [ {
+        "system": "phone",
+        "value": "030-819-5070",
+        "use": "home"
+      } ],
+      "gender": "male",
+      "birthDate": "2018-12-04",
+      "address": [ {
+        "line": [ "561 Schröder Street Suite 98" ],
+        "city": "Boston",
+        "state": "MA",
+        "postalCode": "02113",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Patient"
+    }
+  }, {
+    "fullUrl": "urn:uuid:6b55f277-3b44-e269-2f9a-a5482ef10e4c",
+    "resource": {
+      "resourceType": "ResearchSubject",
+      "id": "6b55f277-3b44-e269-2f9a-a5482ef10e4c",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/ResearchSubject" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "ANON"
+          } ]
+        },
+        "system": "https://www.example.org/fhir/core/sid/SubjectIdentificationCode",
+        "value": "71522"
+      } ],
+      "status": "candidate",
+      "period": {
+        "start": "2018-12-04T21:35:57+00:00",
+        "end": "2026-12-08T21:35:57+00:00"
+      },
+      "individual": {
+        "reference": "Patient/51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "consent": {
+        "reference": "Consent/a22605ad-df78-d19f-4d2a-deeedba2ecd4"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "ResearchSubject"
+    }
+  }, {
+    "fullUrl": "urn:uuid:a22605ad-df78-d19f-4d2a-deeedba2ecd4",
+    "resource": {
+      "resourceType": "Consent",
+      "id": "a22605ad-df78-d19f-4d2a-deeedba2ecd4",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/modul-consent/StructureDefinition/mii-pr-consent-einwilligung" ]
+      },
+      "status": "active",
+      "scope": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/consentscope",
+          "code": "research",
+          "display": "Consent to participate in research protocol and information sharing required"
+        } ],
+        "text": "Consent to participate in research protocol and information sharing required"
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "57016-8",
+          "display": "Consent"
+        } ],
+        "text": "Consent"
+      }, {
+        "coding": [ {
+          "system": "https://www.medizininformatik-initiative.de/fhir/modul-consent/CodeSystem/mii-cs-consent-consent_category",
+          "code": "2.16.840.1.113883.3.1937.777.24.2.184",
+          "display": "Einwilligungserklärung"
+        } ],
+        "text": "Einwilligungserklärung"
+      } ],
+      "patient": {
+        "reference": "Patient/51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "dateTime": "2026-12-08T21:35:57+00:00",
+      "policy": [ {
+        "uri": "urn:oid:2.16.840.1.113883.3.1937.777.24.2.1791"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Consent"
+    }
+  }, {
+    "fullUrl": "urn:uuid:f31a6dc7-3246-48a0-9898-45cb742682ec",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "f31a6dc7-3246-48a0-9898-45cb742682ec",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Vitalstatus" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "survey"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "67162-8"
+        } ]
+      },
+      "subject": {
+        "reference": "Patient/51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "effectiveDateTime": "2026-12-08T21:35:57+00:00",
+      "valueCodeableConcept": {
+        "coding": [ {
+          "system": "https://www.medizininformatik-initiative.de/fhir/core/modul-person/CodeSystem/Vitalstatus",
+          "code": "L"
+        } ]
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:b1381122-4c27-a0f2-0c6a-95073d839113",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "b1381122-4c27-a0f2-0c6a-95073d839113",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "b1381122-4c27-a0f2-0c6a-95073d839113"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2018-12-04T21:35:57+00:00",
+        "end": "2018-12-04T21:50:57+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|2b97893e-dc50-378b-a266-f089b8450329",
+        "display": "HARBOR HEALTH SERVICES INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:3ab552b3-b9b1-b48c-ea9d-58844801c808",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "3ab552b3-b9b1-b48c-ea9d-58844801c808",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:b1381122-4c27-a0f2-0c6a-95073d839113"
+      },
+      "onsetDateTime": "2018-12-04T21:35:57+00:00",
+      "abatementDateTime": "2019-01-08T21:35:57+00:00",
+      "recordedDate": "2018-12-04T21:35:57+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:f2596db5-ddb7-6b1f-6043-4ddf2e5581a9",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "f2596db5-ddb7-6b1f-6043-4ddf2e5581a9",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "6690-2",
+          "display": "Leukocytes [#/volume] in Blood by Automated count"
+        } ],
+        "text": "Leukocytes [#/volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:b1381122-4c27-a0f2-0c6a-95073d839113"
+      },
+      "effectiveDateTime": "2018-12-04T21:35:57+00:00",
+      "issued": "2018-12-04T21:35:57.326+00:00",
+      "valueQuantity": {
+        "value": 4.5887,
+        "unit": "10*3/uL",
+        "system": "http://unitsofmeasure.org",
+        "code": "10*3/uL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:36f095b6-072c-50c0-6656-65e33f6b73bf",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "36f095b6-072c-50c0-6656-65e33f6b73bf",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "789-8",
+          "display": "Erythrocytes [#/volume] in Blood by Automated count"
+        } ],
+        "text": "Erythrocytes [#/volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:b1381122-4c27-a0f2-0c6a-95073d839113"
+      },
+      "effectiveDateTime": "2018-12-04T21:35:57+00:00",
+      "issued": "2018-12-04T21:35:57.326+00:00",
+      "valueQuantity": {
+        "value": 4.04,
+        "unit": "10*6/uL",
+        "system": "http://unitsofmeasure.org",
+        "code": "10*6/uL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:8228b95e-e355-a79c-435a-1be4fbdfe081",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "8228b95e-e355-a79c-435a-1be4fbdfe081",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "718-7",
+          "display": "Hemoglobin [Mass/volume] in Blood"
+        } ],
+        "text": "Hemoglobin [Mass/volume] in Blood"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:b1381122-4c27-a0f2-0c6a-95073d839113"
+      },
+      "effectiveDateTime": "2018-12-04T21:35:57+00:00",
+      "issued": "2018-12-04T21:35:57.326+00:00",
+      "valueQuantity": {
+        "value": 14.249,
+        "unit": "g/dL",
+        "system": "http://unitsofmeasure.org",
+        "code": "g/dL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:16163ab2-130b-acc7-a0d0-1c3e6313467c",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "16163ab2-130b-acc7-a0d0-1c3e6313467c",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "4544-3",
+          "display": "Hematocrit [Volume Fraction] of Blood by Automated count"
+        } ],
+        "text": "Hematocrit [Volume Fraction] of Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:b1381122-4c27-a0f2-0c6a-95073d839113"
+      },
+      "effectiveDateTime": "2018-12-04T21:35:57+00:00",
+      "issued": "2018-12-04T21:35:57.326+00:00",
+      "valueQuantity": {
+        "value": 46.215,
+        "unit": "%",
+        "system": "http://unitsofmeasure.org",
+        "code": "%"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:f79491e1-073c-1b6d-f223-a3e666814d8e",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "f79491e1-073c-1b6d-f223-a3e666814d8e",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "787-2",
+          "display": "MCV [Entitic volume] by Automated count"
+        } ],
+        "text": "MCV [Entitic volume] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:b1381122-4c27-a0f2-0c6a-95073d839113"
+      },
+      "effectiveDateTime": "2018-12-04T21:35:57+00:00",
+      "issued": "2018-12-04T21:35:57.326+00:00",
+      "valueQuantity": {
+        "value": 82.125,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:bfa0f4d7-491b-419c-3b3f-59b30f5e3d72",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "bfa0f4d7-491b-419c-3b3f-59b30f5e3d72",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "785-6",
+          "display": "MCH [Entitic mass] by Automated count"
+        } ],
+        "text": "MCH [Entitic mass] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:b1381122-4c27-a0f2-0c6a-95073d839113"
+      },
+      "effectiveDateTime": "2018-12-04T21:35:57+00:00",
+      "issued": "2018-12-04T21:35:57.326+00:00",
+      "valueQuantity": {
+        "value": 29.413,
+        "unit": "pg",
+        "system": "http://unitsofmeasure.org",
+        "code": "pg"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:53bb1f61-c6c8-6cba-bacd-5086ac5002a3",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "53bb1f61-c6c8-6cba-bacd-5086ac5002a3",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "786-4",
+          "display": "MCHC [Mass/volume] by Automated count"
+        } ],
+        "text": "MCHC [Mass/volume] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:b1381122-4c27-a0f2-0c6a-95073d839113"
+      },
+      "effectiveDateTime": "2018-12-04T21:35:57+00:00",
+      "issued": "2018-12-04T21:35:57.326+00:00",
+      "valueQuantity": {
+        "value": 34.106,
+        "unit": "g/dL",
+        "system": "http://unitsofmeasure.org",
+        "code": "g/dL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:bd0e8dff-2998-fd6a-c507-da9fb56c4a98",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "bd0e8dff-2998-fd6a-c507-da9fb56c4a98",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "21000-5",
+          "display": "Erythrocyte distribution width [Entitic volume] by Automated count"
+        } ],
+        "text": "Erythrocyte distribution width [Entitic volume] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:b1381122-4c27-a0f2-0c6a-95073d839113"
+      },
+      "effectiveDateTime": "2018-12-04T21:35:57+00:00",
+      "issued": "2018-12-04T21:35:57.326+00:00",
+      "valueQuantity": {
+        "value": 45.443,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:7058b056-3ba8-c4e9-0899-5b6c49e07c9c",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "7058b056-3ba8-c4e9-0899-5b6c49e07c9c",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "777-3",
+          "display": "Platelets [#/volume] in Blood by Automated count"
+        } ],
+        "text": "Platelets [#/volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:b1381122-4c27-a0f2-0c6a-95073d839113"
+      },
+      "effectiveDateTime": "2018-12-04T21:35:57+00:00",
+      "issued": "2018-12-04T21:35:57.326+00:00",
+      "valueQuantity": {
+        "value": 317.66,
+        "unit": "10*3/uL",
+        "system": "http://unitsofmeasure.org",
+        "code": "10*3/uL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:f60b85ea-7e9c-d22f-7a49-148a700712d2",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "f60b85ea-7e9c-d22f-7a49-148a700712d2",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "32207-3",
+          "display": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+        } ],
+        "text": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:b1381122-4c27-a0f2-0c6a-95073d839113"
+      },
+      "effectiveDateTime": "2018-12-04T21:35:57+00:00",
+      "issued": "2018-12-04T21:35:57.326+00:00",
+      "valueQuantity": {
+        "value": 179.41,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:a35e8e84-1e26-1b54-128e-53e06529272e",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "a35e8e84-1e26-1b54-128e-53e06529272e",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "32623-1",
+          "display": "Platelet mean volume [Entitic volume] in Blood by Automated count"
+        } ],
+        "text": "Platelet mean volume [Entitic volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:b1381122-4c27-a0f2-0c6a-95073d839113"
+      },
+      "effectiveDateTime": "2018-12-04T21:35:57+00:00",
+      "issued": "2018-12-04T21:35:57.326+00:00",
+      "valueQuantity": {
+        "value": 10.838,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:ba168a74-c40f-809e-164d-0802669f0959",
+    "resource": {
+      "resourceType": "ServiceRequest",
+      "id": "ba168a74-c40f-809e-164d-0802669f0959",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ServiceRequestLab" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "PLAC"
+          } ]
+        },
+        "system": "https://example.org/fhir/sid/anforderung-lab-identifier",
+        "value": "485740307"
+      } ],
+      "status": "active",
+      "intent": "order",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ],
+        "text": "Laboratory"
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://example.org/fhir/CodeSystem/LabTests",
+          "code": "CBC panel - Blood by Automated count"
+        } ]
+      },
+      "subject": {
+        "reference": "Patient/51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "authoredOn": "2026-12-08T21:35:57+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "ServiceRequest"
+    }
+  }, {
+    "fullUrl": "urn:uuid:9abda47d-55d5-a119-8b67-49670cce880d",
+    "resource": {
+      "resourceType": "DiagnosticReport",
+      "id": "9abda47d-55d5-a119-8b67-49670cce880d",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "FILL"
+          } ]
+        },
+        "system": "https://example.org/fhir/sid/test-befund",
+        "value": "556289639"
+      } ],
+      "basedOn": [ {
+        "reference": "ba168a74-c40f-809e-164d-0802669f0959"
+      } ],
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+          "code": "LAB",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "58410-2",
+          "display": "CBC panel - Blood by Automated count"
+        } ],
+        "text": "CBC panel - Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:b1381122-4c27-a0f2-0c6a-95073d839113"
+      },
+      "effectiveDateTime": "2018-12-04T21:35:57+00:00",
+      "issued": "2018-12-04T21:35:57.326+00:00",
+      "performer": [ {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|2b97893e-dc50-378b-a266-f089b8450329",
+        "display": "HARBOR HEALTH SERVICES INC"
+      } ],
+      "result": [ {
+        "reference": "urn:uuid:f2596db5-ddb7-6b1f-6043-4ddf2e5581a9",
+        "display": "Leukocytes [#/volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:36f095b6-072c-50c0-6656-65e33f6b73bf",
+        "display": "Erythrocytes [#/volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:8228b95e-e355-a79c-435a-1be4fbdfe081",
+        "display": "Hemoglobin [Mass/volume] in Blood"
+      }, {
+        "reference": "urn:uuid:16163ab2-130b-acc7-a0d0-1c3e6313467c",
+        "display": "Hematocrit [Volume Fraction] of Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:f79491e1-073c-1b6d-f223-a3e666814d8e",
+        "display": "MCV [Entitic volume] by Automated count"
+      }, {
+        "reference": "urn:uuid:bfa0f4d7-491b-419c-3b3f-59b30f5e3d72",
+        "display": "MCH [Entitic mass] by Automated count"
+      }, {
+        "reference": "urn:uuid:53bb1f61-c6c8-6cba-bacd-5086ac5002a3",
+        "display": "MCHC [Mass/volume] by Automated count"
+      }, {
+        "reference": "urn:uuid:bd0e8dff-2998-fd6a-c507-da9fb56c4a98",
+        "display": "Erythrocyte distribution width [Entitic volume] by Automated count"
+      }, {
+        "reference": "urn:uuid:7058b056-3ba8-c4e9-0899-5b6c49e07c9c",
+        "display": "Platelets [#/volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:f60b85ea-7e9c-d22f-7a49-148a700712d2",
+        "display": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:a35e8e84-1e26-1b54-128e-53e06529272e",
+        "display": "Platelet mean volume [Entitic volume] in Blood by Automated count"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "DiagnosticReport"
+    }
+  }, {
+    "fullUrl": "urn:uuid:18f7777d-4e02-e267-5650-fd8fc2dd078d",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "18f7777d-4e02-e267-5650-fd8fc2dd078d",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "18f7777d-4e02-e267-5650-fd8fc2dd078d"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2019-01-08T21:35:57+00:00",
+        "end": "2019-01-08T21:50:57+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|2b97893e-dc50-378b-a266-f089b8450329",
+        "display": "HARBOR HEALTH SERVICES INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:65cb2852-2fc6-ece4-c928-9ce25b6f5976",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "65cb2852-2fc6-ece4-c928-9ce25b6f5976",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:18f7777d-4e02-e267-5650-fd8fc2dd078d"
+      },
+      "performedPeriod": {
+        "start": "2019-01-08T21:35:57+00:00",
+        "end": "2019-01-08T21:50:57+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:8d1f594a-5ce0-675c-79ae-8e013b568b13",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "8d1f594a-5ce0-675c-79ae-8e013b568b13",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "8d1f594a-5ce0-675c-79ae-8e013b568b13"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2019-03-12T21:35:57+00:00",
+        "end": "2019-03-12T21:50:57+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|2b97893e-dc50-378b-a266-f089b8450329",
+        "display": "HARBOR HEALTH SERVICES INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:4616a2a9-25b9-3bb6-328b-4a35eee47711",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "4616a2a9-25b9-3bb6-328b-4a35eee47711",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:8d1f594a-5ce0-675c-79ae-8e013b568b13"
+      },
+      "onsetDateTime": "2019-03-12T21:35:57+00:00",
+      "abatementDateTime": "2019-11-12T21:35:57+00:00",
+      "recordedDate": "2019-03-12T21:35:57+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:3b4ced0b-3c43-a556-34e0-9452039ea731",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "3b4ced0b-3c43-a556-34e0-9452039ea731",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "3b4ced0b-3c43-a556-34e0-9452039ea731"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2019-05-14T21:35:57+00:00",
+        "end": "2019-05-14T21:50:57+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|2b97893e-dc50-378b-a266-f089b8450329",
+        "display": "HARBOR HEALTH SERVICES INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:bbef4006-c155-4f59-1016-03dd73bc1b38",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "bbef4006-c155-4f59-1016-03dd73bc1b38",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "bbef4006-c155-4f59-1016-03dd73bc1b38"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2019-08-13T21:35:57+00:00",
+        "end": "2019-08-13T21:50:57+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|2b97893e-dc50-378b-a266-f089b8450329",
+        "display": "HARBOR HEALTH SERVICES INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:d9578880-2207-562a-7607-6cd35d7977e8",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "d9578880-2207-562a-7607-6cd35d7977e8",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "d9578880-2207-562a-7607-6cd35d7977e8"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2019-11-12T21:35:57+00:00",
+        "end": "2019-11-12T21:50:57+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|2b97893e-dc50-378b-a266-f089b8450329",
+        "display": "HARBOR HEALTH SERVICES INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:8513b140-6e12-a637-9c3b-a6144efdd451",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "8513b140-6e12-a637-9c3b-a6144efdd451",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:d9578880-2207-562a-7607-6cd35d7977e8"
+      },
+      "performedPeriod": {
+        "start": "2019-11-12T21:35:57+00:00",
+        "end": "2019-11-12T21:50:57+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:8b217d16-4131-b651-7f3e-cb7eca5804e5",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "8b217d16-4131-b651-7f3e-cb7eca5804e5",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "8b217d16-4131-b651-7f3e-cb7eca5804e5"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2020-02-11T21:35:57+00:00",
+        "end": "2020-02-11T21:50:57+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|2b97893e-dc50-378b-a266-f089b8450329",
+        "display": "HARBOR HEALTH SERVICES INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:5e5b4199-dd8b-0fe2-6398-9ac8f3dfe5c0",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "5e5b4199-dd8b-0fe2-6398-9ac8f3dfe5c0",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:8b217d16-4131-b651-7f3e-cb7eca5804e5"
+      },
+      "onsetDateTime": "2020-02-11T21:35:57+00:00",
+      "abatementDateTime": "2020-02-11T21:35:57+00:00",
+      "recordedDate": "2020-02-11T21:35:57+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:67e2a623-2ecc-7ba5-e8c2-64f728233ef4",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "67e2a623-2ecc-7ba5-e8c2-64f728233ef4",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:8b217d16-4131-b651-7f3e-cb7eca5804e5"
+      },
+      "performedPeriod": {
+        "start": "2020-02-11T21:35:57+00:00",
+        "end": "2020-02-11T21:50:57+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:701cced8-a624-78c9-a870-0019374ecfc0",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "701cced8-a624-78c9-a870-0019374ecfc0",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "701cced8-a624-78c9-a870-0019374ecfc0"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "AMBULATORY"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2020-04-21T10:35:57+00:00",
+        "end": "2020-04-21T10:50:57+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "762952008",
+          "display": "Peanut (substance)"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|41e2a44c-477c-3511-96f9-12c476aa3b6a",
+        "display": "DR SOLOMON CARTER FULLER MENTAL HEALTH CENTER"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:c87ac9e9-36bf-ca2d-dbb1-cea080d70582",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "c87ac9e9-36bf-ca2d-dbb1-cea080d70582",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "c87ac9e9-36bf-ca2d-dbb1-cea080d70582"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "OUTPATIENT"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2020-04-27T21:35:57+00:00",
+        "end": "2020-04-27T21:50:57+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "65363002",
+          "display": "Otitis media"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|41e2a44c-477c-3511-96f9-12c476aa3b6a",
+        "display": "DR SOLOMON CARTER FULLER MENTAL HEALTH CENTER"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:ba104e3b-b5ee-e113-b6a5-0fe621b87afe",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "ba104e3b-b5ee-e113-b6a5-0fe621b87afe",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "65363002",
+          "display": "Otitis media"
+        } ],
+        "text": "Otitis media"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:c87ac9e9-36bf-ca2d-dbb1-cea080d70582"
+      },
+      "onsetDateTime": "2020-04-27T21:35:57+00:00",
+      "abatementDateTime": "2020-05-11T21:35:57+00:00",
+      "recordedDate": "2020-04-27T21:35:57+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:c8b67a07-9dd4-6322-0188-468daeebba72",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "c8b67a07-9dd4-6322-0188-468daeebba72",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement" ]
+      },
+      "status": "stopped",
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "308192",
+          "display": "Amoxicillin 500 MG Oral Tablet"
+        } ],
+        "text": "Amoxicillin 500 MG Oral Tablet"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "effectiveDateTime": "2020-04-27T21:35:57+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "MedicationStatement"
+    }
+  }, {
+    "fullUrl": "urn:uuid:f759674a-34d8-1992-8692-e953f8a0cc89",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "f759674a-34d8-1992-8692-e953f8a0cc89",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement" ]
+      },
+      "status": "stopped",
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "313820",
+          "display": "Acetaminophen 160 MG Chewable Tablet"
+        } ],
+        "text": "Acetaminophen 160 MG Chewable Tablet"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "effectiveDateTime": "2020-04-27T21:35:57+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "MedicationStatement"
+    }
+  }, {
+    "fullUrl": "urn:uuid:79b2b003-f9d9-4bca-c073-961609e74d14",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "79b2b003-f9d9-4bca-c073-961609e74d14",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "79b2b003-f9d9-4bca-c073-961609e74d14"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "AMBULATORY"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2020-04-30T23:35:57+00:00",
+        "end": "2020-05-01T00:11:37+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "419199007",
+          "display": "Allergy to substance (finding)"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|41e2a44c-477c-3511-96f9-12c476aa3b6a",
+        "display": "DR SOLOMON CARTER FULLER MENTAL HEALTH CENTER"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:d9cc100b-afe8-e4c1-6bcf-d7e1cd1e3757",
+    "resource": {
+      "resourceType": "AllergyIntolerance",
+      "id": "d9cc100b-afe8-e4c1-6bcf-d7e1cd1e3757",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed"
+        } ]
+      },
+      "type": "allergy",
+      "category": [ "environment" ],
+      "criticality": "low",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "419199007",
+          "display": "Allergy to substance (finding)"
+        } ],
+        "text": "Allergy to substance (finding)"
+      },
+      "patient": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "recordedDate": "2020-04-30T23:35:57+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "AllergyIntolerance"
+    }
+  }, {
+    "fullUrl": "urn:uuid:031b69f0-6362-379e-7343-6b96506a40ae",
+    "resource": {
+      "resourceType": "AllergyIntolerance",
+      "id": "031b69f0-6362-379e-7343-6b96506a40ae",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code": "active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+          "code": "confirmed"
+        } ]
+      },
+      "type": "allergy",
+      "category": [ "food" ],
+      "criticality": "low",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "762952008",
+          "display": "Peanut (substance)"
+        } ],
+        "text": "Peanut (substance)"
+      },
+      "patient": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "recordedDate": "2020-04-30T23:35:57+00:00",
+      "reaction": [ {
+        "manifestation": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "267036007",
+            "display": "Dyspnea (finding)"
+          } ],
+          "text": "Dyspnea (finding)"
+        } ],
+        "severity": "mild"
+      }, {
+        "manifestation": [ {
+          "coding": [ {
+            "system": "http://snomed.info/sct",
+            "code": "402387002",
+            "display": "Allergic angioedema (disorder)"
+          } ],
+          "text": "Allergic angioedema (disorder)"
+        } ],
+        "severity": "moderate"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "AllergyIntolerance"
+    }
+  }, {
+    "fullUrl": "urn:uuid:af8af38a-dac3-d8ce-846e-a83111fb7d79",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "af8af38a-dac3-d8ce-846e-a83111fb7d79",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "6206-7",
+          "display": "Peanut IgE Ab [Units/volume] in Serum"
+        } ],
+        "text": "Peanut IgE Ab [Units/volume] in Serum"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:79b2b003-f9d9-4bca-c073-961609e74d14"
+      },
+      "effectiveDateTime": "2020-05-01T00:11:37+00:00",
+      "issued": "2020-05-01T00:11:37.326+00:00",
+      "valueQuantity": {
+        "value": 0.29904,
+        "unit": "kU/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "kU/L"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:cd90dd4e-7d80-77cb-89e0-04f2297b51fb",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "cd90dd4e-7d80-77cb-89e0-04f2297b51fb",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "6273-7",
+          "display": "Walnut IgE Ab [Units/volume] in Serum"
+        } ],
+        "text": "Walnut IgE Ab [Units/volume] in Serum"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:79b2b003-f9d9-4bca-c073-961609e74d14"
+      },
+      "effectiveDateTime": "2020-05-01T00:11:37+00:00",
+      "issued": "2020-05-01T00:11:37.326+00:00",
+      "valueQuantity": {
+        "value": 0.31581,
+        "unit": "kU/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "kU/L"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:560d4463-bfe3-9d82-3919-29be546e0f58",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "560d4463-bfe3-9d82-3919-29be546e0f58",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "6082-2",
+          "display": "Codfish IgE Ab [Units/volume] in Serum"
+        } ],
+        "text": "Codfish IgE Ab [Units/volume] in Serum"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:79b2b003-f9d9-4bca-c073-961609e74d14"
+      },
+      "effectiveDateTime": "2020-05-01T00:11:37+00:00",
+      "issued": "2020-05-01T00:11:37.326+00:00",
+      "valueQuantity": {
+        "value": 0.076557,
+        "unit": "kU/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "kU/L"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:2a0726a2-7836-28dc-32ea-26cdddd22325",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "2a0726a2-7836-28dc-32ea-26cdddd22325",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "6246-3",
+          "display": "Shrimp IgE Ab [Units/volume] in Serum"
+        } ],
+        "text": "Shrimp IgE Ab [Units/volume] in Serum"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:79b2b003-f9d9-4bca-c073-961609e74d14"
+      },
+      "effectiveDateTime": "2020-05-01T00:11:37+00:00",
+      "issued": "2020-05-01T00:11:37.326+00:00",
+      "valueQuantity": {
+        "value": 0.34354,
+        "unit": "kU/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "kU/L"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:ead5760a-7da9-ce58-c82d-834f69c50c55",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "ead5760a-7da9-ce58-c82d-834f69c50c55",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "6276-0",
+          "display": "Wheat IgE Ab [Units/volume] in Serum"
+        } ],
+        "text": "Wheat IgE Ab [Units/volume] in Serum"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:79b2b003-f9d9-4bca-c073-961609e74d14"
+      },
+      "effectiveDateTime": "2020-05-01T00:11:37+00:00",
+      "issued": "2020-05-01T00:11:37.326+00:00",
+      "valueQuantity": {
+        "value": 0.15467,
+        "unit": "kU/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "kU/L"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:2f0e80ea-266c-1738-8f77-148a4041844e",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "2f0e80ea-266c-1738-8f77-148a4041844e",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "6106-9",
+          "display": "Egg white IgE Ab [Units/volume] in Serum"
+        } ],
+        "text": "Egg white IgE Ab [Units/volume] in Serum"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:79b2b003-f9d9-4bca-c073-961609e74d14"
+      },
+      "effectiveDateTime": "2020-05-01T00:11:37+00:00",
+      "issued": "2020-05-01T00:11:37.326+00:00",
+      "valueQuantity": {
+        "value": 0.18547,
+        "unit": "kU/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "kU/L"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:a1d8712f-a279-79e5-b0dd-9580a184b74f",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "a1d8712f-a279-79e5-b0dd-9580a184b74f",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "6248-9",
+          "display": "Soybean IgE Ab [Units/volume] in Serum"
+        } ],
+        "text": "Soybean IgE Ab [Units/volume] in Serum"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:79b2b003-f9d9-4bca-c073-961609e74d14"
+      },
+      "effectiveDateTime": "2020-05-01T00:11:37+00:00",
+      "issued": "2020-05-01T00:11:37.326+00:00",
+      "valueQuantity": {
+        "value": 0.1782,
+        "unit": "kU/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "kU/L"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:462dd745-609b-3e4e-7db0-00630ed8630a",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "462dd745-609b-3e4e-7db0-00630ed8630a",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "7258-7",
+          "display": "Cow milk IgE Ab [Units/volume] in Serum"
+        } ],
+        "text": "Cow milk IgE Ab [Units/volume] in Serum"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:79b2b003-f9d9-4bca-c073-961609e74d14"
+      },
+      "effectiveDateTime": "2020-05-01T00:11:37+00:00",
+      "issued": "2020-05-01T00:11:37.326+00:00",
+      "valueQuantity": {
+        "value": 0.31695,
+        "unit": "kU/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "kU/L"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:aea2eae9-d00a-fa12-ef71-ebbdbf168d9a",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "aea2eae9-d00a-fa12-ef71-ebbdbf168d9a",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "6189-5",
+          "display": "White oak IgE Ab [Units/volume] in Serum"
+        } ],
+        "text": "White oak IgE Ab [Units/volume] in Serum"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:79b2b003-f9d9-4bca-c073-961609e74d14"
+      },
+      "effectiveDateTime": "2020-05-01T00:11:37+00:00",
+      "issued": "2020-05-01T00:11:37.326+00:00",
+      "valueQuantity": {
+        "value": 0.15039,
+        "unit": "kU/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "kU/L"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:983234e8-d315-73ab-515a-0f6428d45c3f",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "983234e8-d315-73ab-515a-0f6428d45c3f",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "6085-5",
+          "display": "Common Ragweed IgE Ab [Units/volume] in Serum"
+        } ],
+        "text": "Common Ragweed IgE Ab [Units/volume] in Serum"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:79b2b003-f9d9-4bca-c073-961609e74d14"
+      },
+      "effectiveDateTime": "2020-05-01T00:11:37+00:00",
+      "issued": "2020-05-01T00:11:37.326+00:00",
+      "valueQuantity": {
+        "value": 0.090125,
+        "unit": "kU/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "kU/L"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:7b393ea0-bb7c-f901-891d-a950d0753086",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "7b393ea0-bb7c-f901-891d-a950d0753086",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "6833-8",
+          "display": "Cat dander IgE Ab [Units/volume] in Serum"
+        } ],
+        "text": "Cat dander IgE Ab [Units/volume] in Serum"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:79b2b003-f9d9-4bca-c073-961609e74d14"
+      },
+      "effectiveDateTime": "2020-05-01T00:11:37+00:00",
+      "issued": "2020-05-01T00:11:37.326+00:00",
+      "valueQuantity": {
+        "value": 0.22302,
+        "unit": "kU/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "kU/L"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:63a3c0b0-2c4b-7d00-4325-511c57bcebc8",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "63a3c0b0-2c4b-7d00-4325-511c57bcebc8",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "6095-4",
+          "display": "American house dust mite IgE Ab [Units/volume] in Serum"
+        } ],
+        "text": "American house dust mite IgE Ab [Units/volume] in Serum"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:79b2b003-f9d9-4bca-c073-961609e74d14"
+      },
+      "effectiveDateTime": "2020-05-01T00:11:37+00:00",
+      "issued": "2020-05-01T00:11:37.326+00:00",
+      "valueQuantity": {
+        "value": 0.23793,
+        "unit": "kU/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "kU/L"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:a6222848-bb20-7132-8d2a-f0b7ac59dc23",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "a6222848-bb20-7132-8d2a-f0b7ac59dc23",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "6075-6",
+          "display": "Cladosporium herbarum IgE Ab [Units/volume] in Serum"
+        } ],
+        "text": "Cladosporium herbarum IgE Ab [Units/volume] in Serum"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:79b2b003-f9d9-4bca-c073-961609e74d14"
+      },
+      "effectiveDateTime": "2020-05-01T00:11:37+00:00",
+      "issued": "2020-05-01T00:11:37.326+00:00",
+      "valueQuantity": {
+        "value": 0.026126,
+        "unit": "kU/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "kU/L"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:d2d03af4-83c1-1b65-e364-a38f1b6cb35b",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "d2d03af4-83c1-1b65-e364-a38f1b6cb35b",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "6844-5",
+          "display": "Honey bee IgE Ab [Units/volume] in Serum"
+        } ],
+        "text": "Honey bee IgE Ab [Units/volume] in Serum"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:79b2b003-f9d9-4bca-c073-961609e74d14"
+      },
+      "effectiveDateTime": "2020-05-01T00:11:37+00:00",
+      "issued": "2020-05-01T00:11:37.326+00:00",
+      "valueQuantity": {
+        "value": 0.29087,
+        "unit": "kU/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "kU/L"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:80f3b2d5-b1a6-6ce6-7999-393a46f9cf44",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "80f3b2d5-b1a6-6ce6-7999-393a46f9cf44",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "6158-0",
+          "display": "Latex IgE Ab [Units/volume] in Serum"
+        } ],
+        "text": "Latex IgE Ab [Units/volume] in Serum"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:79b2b003-f9d9-4bca-c073-961609e74d14"
+      },
+      "effectiveDateTime": "2020-05-01T00:11:37+00:00",
+      "issued": "2020-05-01T00:11:37.326+00:00",
+      "valueQuantity": {
+        "value": 0.055833,
+        "unit": "kU/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "kU/L"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:043ae5d9-5d5b-9952-e023-ac8b9c331df3",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "043ae5d9-5d5b-9952-e023-ac8b9c331df3",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "395142003",
+          "display": "Allergy screening test"
+        } ],
+        "text": "Allergy screening test"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:79b2b003-f9d9-4bca-c073-961609e74d14"
+      },
+      "performedPeriod": {
+        "start": "2020-04-30T23:35:57+00:00",
+        "end": "2020-05-01T00:11:37+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:95bef1a1-6ea5-efdd-5e25-976997345ca8",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "95bef1a1-6ea5-efdd-5e25-976997345ca8",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement" ]
+      },
+      "status": "active",
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "665078",
+          "display": "Loratadine 5 MG Chewable Tablet"
+        } ],
+        "text": "Loratadine 5 MG Chewable Tablet"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "effectiveDateTime": "2020-05-01T00:11:37+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "MedicationStatement"
+    }
+  }, {
+    "fullUrl": "urn:uuid:8af08933-d330-e73d-499b-9d96c9cef7c1",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "8af08933-d330-e73d-499b-9d96c9cef7c1",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement" ]
+      },
+      "status": "active",
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "1870230",
+          "display": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector"
+        } ],
+        "text": "NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "effectiveDateTime": "2020-05-01T00:11:37+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "MedicationStatement"
+    }
+  }, {
+    "fullUrl": "urn:uuid:e2c39a6f-cd8d-59cf-4646-59e5508b9f51",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "e2c39a6f-cd8d-59cf-4646-59e5508b9f51",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "e2c39a6f-cd8d-59cf-4646-59e5508b9f51"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2020-05-12T21:35:57+00:00",
+        "end": "2020-05-12T21:50:57+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|2b97893e-dc50-378b-a266-f089b8450329",
+        "display": "HARBOR HEALTH SERVICES INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:8eb928d1-5c7f-d3ae-ad01-d684c6de8053",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "8eb928d1-5c7f-d3ae-ad01-d684c6de8053",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:e2c39a6f-cd8d-59cf-4646-59e5508b9f51"
+      },
+      "onsetDateTime": "2020-05-12T21:35:57+00:00",
+      "abatementDateTime": "2020-11-10T21:35:57+00:00",
+      "recordedDate": "2020-05-12T21:35:57+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:264f5321-eaa9-336e-bfaa-6a31c9904da4",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "264f5321-eaa9-336e-bfaa-6a31c9904da4",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "264f5321-eaa9-336e-bfaa-6a31c9904da4"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2020-11-10T21:35:57+00:00",
+        "end": "2020-11-10T21:50:57+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|2b97893e-dc50-378b-a266-f089b8450329",
+        "display": "HARBOR HEALTH SERVICES INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:c9e9aa0e-483a-7715-2443-1f5dfe266236",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "c9e9aa0e-483a-7715-2443-1f5dfe266236",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:264f5321-eaa9-336e-bfaa-6a31c9904da4"
+      },
+      "performedPeriod": {
+        "start": "2020-11-10T21:35:57+00:00",
+        "end": "2020-11-10T21:50:57+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:c16f29fe-4f24-6930-60b3-f50e2919722d",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "c16f29fe-4f24-6930-60b3-f50e2919722d",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "c16f29fe-4f24-6930-60b3-f50e2919722d"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2021-05-11T21:35:57+00:00",
+        "end": "2021-05-11T21:50:57+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|2b97893e-dc50-378b-a266-f089b8450329",
+        "display": "HARBOR HEALTH SERVICES INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:b7f1bb89-565d-173e-2c2a-d11360df24eb",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "b7f1bb89-565d-173e-2c2a-d11360df24eb",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:c16f29fe-4f24-6930-60b3-f50e2919722d"
+      },
+      "onsetDateTime": "2021-05-11T21:35:57+00:00",
+      "abatementDateTime": "2021-05-11T21:35:57+00:00",
+      "recordedDate": "2021-05-11T21:35:57+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:d4c9b995-1404-1928-f183-1b9e314d7128",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "d4c9b995-1404-1928-f183-1b9e314d7128",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:c16f29fe-4f24-6930-60b3-f50e2919722d"
+      },
+      "performedPeriod": {
+        "start": "2021-05-11T21:35:57+00:00",
+        "end": "2021-05-11T21:50:57+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:9487f5cf-3878-ec32-f34b-a43eab0eb7b9",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "9487f5cf-3878-ec32-f34b-a43eab0eb7b9",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "9487f5cf-3878-ec32-f34b-a43eab0eb7b9"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2021-11-09T21:35:57+00:00",
+        "end": "2021-11-09T21:50:57+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|2b97893e-dc50-378b-a266-f089b8450329",
+        "display": "HARBOR HEALTH SERVICES INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:c2b64176-0d9d-67e2-5468-ff2412850c3c",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "c2b64176-0d9d-67e2-5468-ff2412850c3c",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:9487f5cf-3878-ec32-f34b-a43eab0eb7b9"
+      },
+      "onsetDateTime": "2021-11-09T21:35:57+00:00",
+      "abatementDateTime": "2022-05-10T21:35:57+00:00",
+      "recordedDate": "2021-11-09T21:35:57+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:710a42b7-af2e-c296-1b74-adea753a86b4",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "710a42b7-af2e-c296-1b74-adea753a86b4",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "710a42b7-af2e-c296-1b74-adea753a86b4"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2022-05-10T21:35:57+00:00",
+        "end": "2022-05-10T21:50:57+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|2b97893e-dc50-378b-a266-f089b8450329",
+        "display": "HARBOR HEALTH SERVICES INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:99cd1eb8-d059-adbb-baa5-943d42a7c2b7",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "99cd1eb8-d059-adbb-baa5-943d42a7c2b7",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:710a42b7-af2e-c296-1b74-adea753a86b4"
+      },
+      "performedPeriod": {
+        "start": "2022-05-10T21:35:57+00:00",
+        "end": "2022-05-10T21:50:57+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:5a927bdb-33fc-daf8-7fc7-908b14522c2f",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "5a927bdb-33fc-daf8-7fc7-908b14522c2f",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "5a927bdb-33fc-daf8-7fc7-908b14522c2f"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2022-11-08T21:35:57+00:00",
+        "end": "2022-11-08T21:50:57+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|2b97893e-dc50-378b-a266-f089b8450329",
+        "display": "HARBOR HEALTH SERVICES INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:fef048dd-bf0d-1c3d-a7e0-c6a4444c6d01",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "fef048dd-bf0d-1c3d-a7e0-c6a4444c6d01",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:5a927bdb-33fc-daf8-7fc7-908b14522c2f"
+      },
+      "onsetDateTime": "2022-11-08T21:35:57+00:00",
+      "abatementDateTime": "2022-11-08T21:35:57+00:00",
+      "recordedDate": "2022-11-08T21:35:57+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:e4870d27-4c51-ea5b-88b3-397cc5894bc1",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "e4870d27-4c51-ea5b-88b3-397cc5894bc1",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:5a927bdb-33fc-daf8-7fc7-908b14522c2f"
+      },
+      "performedPeriod": {
+        "start": "2022-11-08T21:35:57+00:00",
+        "end": "2022-11-08T21:50:57+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:8a6af594-8970-fda0-8e67-fd28169e39e7",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "8a6af594-8970-fda0-8e67-fd28169e39e7",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "8a6af594-8970-fda0-8e67-fd28169e39e7"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "EMER",
+        "display": "EMERGENCY"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2022-12-06T10:35:57+00:00",
+        "end": "2022-12-06T14:58:57+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "241929008",
+          "display": "Acute allergic reaction"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|2e1eaaf1-ebb0-332c-8921-f48e15b91879",
+        "display": "ALLIANCE HEALTH AT MARINA BAY"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:ffacd6d2-6dca-b61b-7342-ce397b51d860",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "ffacd6d2-6dca-b61b-7342-ce397b51d860",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "241929008",
+          "display": "Acute allergic reaction"
+        } ],
+        "text": "Acute allergic reaction"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:8a6af594-8970-fda0-8e67-fd28169e39e7"
+      },
+      "onsetDateTime": "2022-12-06T10:35:57+00:00",
+      "abatementDateTime": "2022-12-06T14:58:57+00:00",
+      "recordedDate": "2022-12-06T10:35:57+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:0641d773-19ff-1a55-2d31-fc742845e536",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "0641d773-19ff-1a55-2d31-fc742845e536",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "313191000",
+          "display": "Injection of epinephrine (procedure)"
+        } ],
+        "text": "Injection of epinephrine (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:8a6af594-8970-fda0-8e67-fd28169e39e7"
+      },
+      "performedPeriod": {
+        "start": "2022-12-06T10:35:57+00:00",
+        "end": "2022-12-06T10:50:57+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:e2a1adb0-d385-fe5b-ab2b-fd3d7e0f3c76",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "e2a1adb0-d385-fe5b-ab2b-fd3d7e0f3c76",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement" ]
+      },
+      "status": "stopped",
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "312617",
+          "display": "predniSONE 5 MG Oral Tablet"
+        } ],
+        "text": "predniSONE 5 MG Oral Tablet"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "effectiveDateTime": "2022-12-06T14:58:57+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "MedicationStatement"
+    }
+  }, {
+    "fullUrl": "urn:uuid:79f2bc29-d076-eea3-18cf-2f2e9f359215",
+    "resource": {
+      "resourceType": "MedicationAdministration",
+      "id": "79f2bc29-d076-eea3-18cf-2f2e9f359215",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationAdministration" ]
+      },
+      "status": "completed",
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "312617",
+          "display": "predniSONE 5 MG Oral Tablet"
+        } ],
+        "text": "predniSONE 5 MG Oral Tablet"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "context": {
+        "reference": "urn:uuid:8a6af594-8970-fda0-8e67-fd28169e39e7"
+      },
+      "effectiveDateTime": "2022-12-06T14:58:57+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "MedicationAdministration"
+    }
+  }, {
+    "fullUrl": "urn:uuid:4f9c313a-aa18-adfe-6cbe-c86c7528446b",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "4f9c313a-aa18-adfe-6cbe-c86c7528446b",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "4f9c313a-aa18-adfe-6cbe-c86c7528446b"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "VR",
+        "display": "VIRTUAL"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2022-12-06T16:58:57+00:00",
+        "end": "2022-12-06T17:13:57+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "762952008",
+          "display": "Peanut (substance)"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|41e2a44c-477c-3511-96f9-12c476aa3b6a",
+        "display": "DR SOLOMON CARTER FULLER MENTAL HEALTH CENTER"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:b0733b5b-a261-507f-6dc5-f2d7e4b6c0dc",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "b0733b5b-a261-507f-6dc5-f2d7e4b6c0dc",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "b0733b5b-a261-507f-6dc5-f2d7e4b6c0dc"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2023-11-14T21:35:57+00:00",
+        "end": "2023-11-14T21:50:57+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|2b97893e-dc50-378b-a266-f089b8450329",
+        "display": "HARBOR HEALTH SERVICES INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:1be8075b-2a31-2cf7-0789-3c590dd06128",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "1be8075b-2a31-2cf7-0789-3c590dd06128",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:b0733b5b-a261-507f-6dc5-f2d7e4b6c0dc"
+      },
+      "onsetDateTime": "2023-11-14T21:35:57+00:00",
+      "abatementDateTime": "2023-11-14T21:35:57+00:00",
+      "recordedDate": "2023-11-14T21:35:57+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:3b2e3899-5b43-7d26-5df0-5f00a2952e9b",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "3b2e3899-5b43-7d26-5df0-5f00a2952e9b",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:b0733b5b-a261-507f-6dc5-f2d7e4b6c0dc"
+      },
+      "performedPeriod": {
+        "start": "2023-11-14T21:35:57+00:00",
+        "end": "2023-11-14T21:50:57+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:c6b08ce1-93dd-f934-0c3f-e2c039c7ed47",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "c6b08ce1-93dd-f934-0c3f-e2c039c7ed47",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "c6b08ce1-93dd-f934-0c3f-e2c039c7ed47"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2024-11-19T21:35:57+00:00",
+        "end": "2024-11-19T21:50:57+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|2b97893e-dc50-378b-a266-f089b8450329",
+        "display": "HARBOR HEALTH SERVICES INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:aaa63777-5e23-dd2b-2323-8b917e27b125",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "aaa63777-5e23-dd2b-2323-8b917e27b125",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:c6b08ce1-93dd-f934-0c3f-e2c039c7ed47"
+      },
+      "onsetDateTime": "2024-11-19T21:35:57+00:00",
+      "abatementDateTime": "2024-11-19T21:35:57+00:00",
+      "recordedDate": "2024-11-19T21:35:57+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:19a5071d-006a-342c-4434-a3840700f136",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "19a5071d-006a-342c-4434-a3840700f136",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "6690-2",
+          "display": "Leukocytes [#/volume] in Blood by Automated count"
+        } ],
+        "text": "Leukocytes [#/volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:c6b08ce1-93dd-f934-0c3f-e2c039c7ed47"
+      },
+      "effectiveDateTime": "2024-11-19T21:35:57+00:00",
+      "issued": "2024-11-19T21:35:57.326+00:00",
+      "valueQuantity": {
+        "value": 8.6236,
+        "unit": "10*3/uL",
+        "system": "http://unitsofmeasure.org",
+        "code": "10*3/uL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:611ab8c0-628f-7b96-f939-d5a1284b31fc",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "611ab8c0-628f-7b96-f939-d5a1284b31fc",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "789-8",
+          "display": "Erythrocytes [#/volume] in Blood by Automated count"
+        } ],
+        "text": "Erythrocytes [#/volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:c6b08ce1-93dd-f934-0c3f-e2c039c7ed47"
+      },
+      "effectiveDateTime": "2024-11-19T21:35:57+00:00",
+      "issued": "2024-11-19T21:35:57.326+00:00",
+      "valueQuantity": {
+        "value": 4.1829,
+        "unit": "10*6/uL",
+        "system": "http://unitsofmeasure.org",
+        "code": "10*6/uL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:5bbef19e-ce81-2994-93f4-44eaa9ae9669",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "5bbef19e-ce81-2994-93f4-44eaa9ae9669",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "718-7",
+          "display": "Hemoglobin [Mass/volume] in Blood"
+        } ],
+        "text": "Hemoglobin [Mass/volume] in Blood"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:c6b08ce1-93dd-f934-0c3f-e2c039c7ed47"
+      },
+      "effectiveDateTime": "2024-11-19T21:35:57+00:00",
+      "issued": "2024-11-19T21:35:57.326+00:00",
+      "valueQuantity": {
+        "value": 17.083,
+        "unit": "g/dL",
+        "system": "http://unitsofmeasure.org",
+        "code": "g/dL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:720dc0e9-aa9a-5d48-77c8-cd7d16cf21b0",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "720dc0e9-aa9a-5d48-77c8-cd7d16cf21b0",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "4544-3",
+          "display": "Hematocrit [Volume Fraction] of Blood by Automated count"
+        } ],
+        "text": "Hematocrit [Volume Fraction] of Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:c6b08ce1-93dd-f934-0c3f-e2c039c7ed47"
+      },
+      "effectiveDateTime": "2024-11-19T21:35:57+00:00",
+      "issued": "2024-11-19T21:35:57.326+00:00",
+      "valueQuantity": {
+        "value": 41.687,
+        "unit": "%",
+        "system": "http://unitsofmeasure.org",
+        "code": "%"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:6874b466-8828-099d-3f68-700476c6023d",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "6874b466-8828-099d-3f68-700476c6023d",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "787-2",
+          "display": "MCV [Entitic volume] by Automated count"
+        } ],
+        "text": "MCV [Entitic volume] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:c6b08ce1-93dd-f934-0c3f-e2c039c7ed47"
+      },
+      "effectiveDateTime": "2024-11-19T21:35:57+00:00",
+      "issued": "2024-11-19T21:35:57.326+00:00",
+      "valueQuantity": {
+        "value": 84.898,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:948ca14b-02ed-7303-0988-6c78bf1eac01",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "948ca14b-02ed-7303-0988-6c78bf1eac01",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "785-6",
+          "display": "MCH [Entitic mass] by Automated count"
+        } ],
+        "text": "MCH [Entitic mass] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:c6b08ce1-93dd-f934-0c3f-e2c039c7ed47"
+      },
+      "effectiveDateTime": "2024-11-19T21:35:57+00:00",
+      "issued": "2024-11-19T21:35:57.326+00:00",
+      "valueQuantity": {
+        "value": 29.943,
+        "unit": "pg",
+        "system": "http://unitsofmeasure.org",
+        "code": "pg"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:c7ad8766-54ef-744a-dbf5-fede67826c47",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "c7ad8766-54ef-744a-dbf5-fede67826c47",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "786-4",
+          "display": "MCHC [Mass/volume] by Automated count"
+        } ],
+        "text": "MCHC [Mass/volume] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:c6b08ce1-93dd-f934-0c3f-e2c039c7ed47"
+      },
+      "effectiveDateTime": "2024-11-19T21:35:57+00:00",
+      "issued": "2024-11-19T21:35:57.326+00:00",
+      "valueQuantity": {
+        "value": 34.696,
+        "unit": "g/dL",
+        "system": "http://unitsofmeasure.org",
+        "code": "g/dL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:1bbc035b-94f6-f3b3-aa3c-73eb2549289f",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "1bbc035b-94f6-f3b3-aa3c-73eb2549289f",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "21000-5",
+          "display": "Erythrocyte distribution width [Entitic volume] by Automated count"
+        } ],
+        "text": "Erythrocyte distribution width [Entitic volume] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:c6b08ce1-93dd-f934-0c3f-e2c039c7ed47"
+      },
+      "effectiveDateTime": "2024-11-19T21:35:57+00:00",
+      "issued": "2024-11-19T21:35:57.326+00:00",
+      "valueQuantity": {
+        "value": 44.077,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:1874bef3-c20e-fea7-7145-6ff910a3e968",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "1874bef3-c20e-fea7-7145-6ff910a3e968",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "777-3",
+          "display": "Platelets [#/volume] in Blood by Automated count"
+        } ],
+        "text": "Platelets [#/volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:c6b08ce1-93dd-f934-0c3f-e2c039c7ed47"
+      },
+      "effectiveDateTime": "2024-11-19T21:35:57+00:00",
+      "issued": "2024-11-19T21:35:57.326+00:00",
+      "valueQuantity": {
+        "value": 354.56,
+        "unit": "10*3/uL",
+        "system": "http://unitsofmeasure.org",
+        "code": "10*3/uL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:9493bacd-d457-99bb-af03-28bf097059fd",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "9493bacd-d457-99bb-af03-28bf097059fd",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "32207-3",
+          "display": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+        } ],
+        "text": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:c6b08ce1-93dd-f934-0c3f-e2c039c7ed47"
+      },
+      "effectiveDateTime": "2024-11-19T21:35:57+00:00",
+      "issued": "2024-11-19T21:35:57.326+00:00",
+      "valueQuantity": {
+        "value": 367.18,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:901bbaff-fcb0-c3ec-3506-0a983c995b91",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "901bbaff-fcb0-c3ec-3506-0a983c995b91",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "32623-1",
+          "display": "Platelet mean volume [Entitic volume] in Blood by Automated count"
+        } ],
+        "text": "Platelet mean volume [Entitic volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:c6b08ce1-93dd-f934-0c3f-e2c039c7ed47"
+      },
+      "effectiveDateTime": "2024-11-19T21:35:57+00:00",
+      "issued": "2024-11-19T21:35:57.326+00:00",
+      "valueQuantity": {
+        "value": 10.454,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:801cf797-7b13-19e5-549a-2a2d0f974707",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "801cf797-7b13-19e5-549a-2a2d0f974707",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:c6b08ce1-93dd-f934-0c3f-e2c039c7ed47"
+      },
+      "performedPeriod": {
+        "start": "2024-11-19T21:35:57+00:00",
+        "end": "2024-11-19T21:50:57+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:5d0b99b6-c5d9-690b-8dba-8272a3ce7dca",
+    "resource": {
+      "resourceType": "ServiceRequest",
+      "id": "5d0b99b6-c5d9-690b-8dba-8272a3ce7dca",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ServiceRequestLab" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "PLAC"
+          } ]
+        },
+        "system": "https://example.org/fhir/sid/anforderung-lab-identifier",
+        "value": "212909363"
+      } ],
+      "status": "active",
+      "intent": "order",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ],
+        "text": "Laboratory"
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://example.org/fhir/CodeSystem/LabTests",
+          "code": "CBC panel - Blood by Automated count"
+        } ]
+      },
+      "subject": {
+        "reference": "Patient/51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "authoredOn": "2026-12-08T21:35:57+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "ServiceRequest"
+    }
+  }, {
+    "fullUrl": "urn:uuid:de77cabe-627e-3e2d-99ba-a05fcd894733",
+    "resource": {
+      "resourceType": "DiagnosticReport",
+      "id": "de77cabe-627e-3e2d-99ba-a05fcd894733",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "FILL"
+          } ]
+        },
+        "system": "https://example.org/fhir/sid/test-befund",
+        "value": "614751214"
+      } ],
+      "basedOn": [ {
+        "reference": "5d0b99b6-c5d9-690b-8dba-8272a3ce7dca"
+      } ],
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+          "code": "LAB",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "58410-2",
+          "display": "CBC panel - Blood by Automated count"
+        } ],
+        "text": "CBC panel - Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:c6b08ce1-93dd-f934-0c3f-e2c039c7ed47"
+      },
+      "effectiveDateTime": "2024-11-19T21:35:57+00:00",
+      "issued": "2024-11-19T21:35:57.326+00:00",
+      "performer": [ {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|2b97893e-dc50-378b-a266-f089b8450329",
+        "display": "HARBOR HEALTH SERVICES INC"
+      } ],
+      "result": [ {
+        "reference": "urn:uuid:19a5071d-006a-342c-4434-a3840700f136",
+        "display": "Leukocytes [#/volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:611ab8c0-628f-7b96-f939-d5a1284b31fc",
+        "display": "Erythrocytes [#/volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:5bbef19e-ce81-2994-93f4-44eaa9ae9669",
+        "display": "Hemoglobin [Mass/volume] in Blood"
+      }, {
+        "reference": "urn:uuid:720dc0e9-aa9a-5d48-77c8-cd7d16cf21b0",
+        "display": "Hematocrit [Volume Fraction] of Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:6874b466-8828-099d-3f68-700476c6023d",
+        "display": "MCV [Entitic volume] by Automated count"
+      }, {
+        "reference": "urn:uuid:948ca14b-02ed-7303-0988-6c78bf1eac01",
+        "display": "MCH [Entitic mass] by Automated count"
+      }, {
+        "reference": "urn:uuid:c7ad8766-54ef-744a-dbf5-fede67826c47",
+        "display": "MCHC [Mass/volume] by Automated count"
+      }, {
+        "reference": "urn:uuid:1bbc035b-94f6-f3b3-aa3c-73eb2549289f",
+        "display": "Erythrocyte distribution width [Entitic volume] by Automated count"
+      }, {
+        "reference": "urn:uuid:1874bef3-c20e-fea7-7145-6ff910a3e968",
+        "display": "Platelets [#/volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:9493bacd-d457-99bb-af03-28bf097059fd",
+        "display": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:901bbaff-fcb0-c3ec-3506-0a983c995b91",
+        "display": "Platelet mean volume [Entitic volume] in Blood by Automated count"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "DiagnosticReport"
+    }
+  }, {
+    "fullUrl": "urn:uuid:414bca79-3cf1-82cb-1ba7-deecfb1e49a8",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "414bca79-3cf1-82cb-1ba7-deecfb1e49a8",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "414bca79-3cf1-82cb-1ba7-deecfb1e49a8"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2025-11-25T21:35:57+00:00",
+        "end": "2025-11-25T21:50:57+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|2b97893e-dc50-378b-a266-f089b8450329",
+        "display": "HARBOR HEALTH SERVICES INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:74e1e2f2-d869-bb43-e110-ba4da9b9bdbe",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "74e1e2f2-d869-bb43-e110-ba4da9b9bdbe",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:414bca79-3cf1-82cb-1ba7-deecfb1e49a8"
+      },
+      "onsetDateTime": "2025-11-25T21:35:57+00:00",
+      "abatementDateTime": "2026-12-01T21:35:57+00:00",
+      "recordedDate": "2025-11-25T21:35:57+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:ffb9c1d3-4c58-312c-1dce-76acdc600d13",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "ffb9c1d3-4c58-312c-1dce-76acdc600d13",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "ffb9c1d3-4c58-312c-1dce-76acdc600d13"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "AMBULATORY"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2025-12-29T05:35:57+00:00",
+        "end": "2025-12-29T05:50:57+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "10509002",
+          "display": "Acute bronchitis (disorder)"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|41e2a44c-477c-3511-96f9-12c476aa3b6a",
+        "display": "DR SOLOMON CARTER FULLER MENTAL HEALTH CENTER"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:b96b1a69-7cc9-f3a7-975a-eda2940baeb1",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "b96b1a69-7cc9-f3a7-975a-eda2940baeb1",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "10509002",
+          "display": "Acute bronchitis (disorder)"
+        } ],
+        "text": "Acute bronchitis (disorder)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:ffb9c1d3-4c58-312c-1dce-76acdc600d13"
+      },
+      "onsetDateTime": "2025-12-29T05:35:57+00:00",
+      "abatementDateTime": "2026-01-14T05:44:00+00:00",
+      "recordedDate": "2025-12-29T05:35:57+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:6fc1875d-a105-9b2d-246e-2a9038fb04e3",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "6fc1875d-a105-9b2d-246e-2a9038fb04e3",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "269911007",
+          "display": "Sputum examination (procedure)"
+        } ],
+        "text": "Sputum examination (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:ffb9c1d3-4c58-312c-1dce-76acdc600d13"
+      },
+      "performedPeriod": {
+        "start": "2025-12-29T05:35:57+00:00",
+        "end": "2025-12-29T05:44:00+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:813e8d4e-c69d-00c6-8d17-1d101fc6f4ac",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "813e8d4e-c69d-00c6-8d17-1d101fc6f4ac",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement" ]
+      },
+      "status": "stopped",
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "313782",
+          "display": "Acetaminophen 325 MG Oral Tablet"
+        } ],
+        "text": "Acetaminophen 325 MG Oral Tablet"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "effectiveDateTime": "2025-12-29T05:44:00+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "MedicationStatement"
+    }
+  }, {
+    "fullUrl": "urn:uuid:f9a65e6c-d91d-bcbd-221f-d2cea832954f",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "f9a65e6c-d91d-bcbd-221f-d2cea832954f",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "f9a65e6c-d91d-bcbd-221f-d2cea832954f"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "OUTPATIENT"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2026-01-06T21:35:57+00:00",
+        "end": "2026-01-06T21:50:57+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|41e2a44c-477c-3511-96f9-12c476aa3b6a",
+        "display": "DR SOLOMON CARTER FULLER MENTAL HEALTH CENTER"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:f3a4cba9-7a35-0272-23f9-4ce755880c2e",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "f3a4cba9-7a35-0272-23f9-4ce755880c2e",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "f3a4cba9-7a35-0272-23f9-4ce755880c2e"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf",
+        "display": "Nico Tamer Huber"
+      },
+      "period": {
+        "start": "2026-12-01T21:35:57+00:00",
+        "end": "2026-12-01T21:50:57+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|2b97893e-dc50-378b-a266-f089b8450329",
+        "display": "HARBOR HEALTH SERVICES INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:69cad7a8-7773-911e-539a-721d8a4b1499",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "69cad7a8-7773-911e-539a-721d8a4b1499",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:51355f89-caea-fe00-e1d5-595865f8b9cf"
+      },
+      "encounter": {
+        "reference": "urn:uuid:f3a4cba9-7a35-0272-23f9-4ce755880c2e"
+      },
+      "performedPeriod": {
+        "start": "2026-12-01T21:35:57+00:00",
+        "end": "2026-12-01T21:50:57+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  } ]
+}
