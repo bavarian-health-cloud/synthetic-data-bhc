@@ -8,7 +8,14 @@
 
 - **Generator:** [Synthea](https://github.com/synthetichealth/synthea), a synthetic patient generator.
 - **Variant:** [medblocks/synthea_highmed](https://github.com/medblocks/synthea_highmed) (Apache-2.0), image digest `sha256:a4ccae9ffa84a2cddcc55aa1f36f216b14cc0704bf814e11a58eaaf1246e8d5a`.
-- **Runs:** four runs of 500 patients with seeds 20261201 to 20261204. The runs returned 2,377 patients. The first 2,000 in generation order are included. No record was edited.
+- **Runs:** four Synthea runs of 500 patients each. The runs returned 2,377 patients. The first 2,000 in generation order are included. No record was edited.
+
+| Seed | Patients returned | Patients included | Files |
+|---|---|---|---|
+| 20261201 | 602 | 602 | `patient-0001` to `patient-0602` |
+| 20261202 | 595 | 595 | `patient-0603` to `patient-1197` |
+| 20261203 | 626 | 626 | `patient-1198` to `patient-1823` |
+| 20261204 | 554 | 177 | `patient-1824` to `patient-2000` |
 
 ## Contents
 
