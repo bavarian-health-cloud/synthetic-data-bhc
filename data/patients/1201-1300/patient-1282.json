@@ -1,0 +1,1574 @@
+{
+  "resourceType": "Bundle",
+  "type": "transaction",
+  "entry": [ {
+    "fullUrl": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972",
+    "resource": {
+      "resourceType": "Patient",
+      "id": "0b97805f-69a7-2585-6e78-8f6bf0d85972",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient" ]
+      },
+      "identifier": [ {
+        "use": "usual",
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "MR"
+          } ]
+        },
+        "system": "https://www.example.org/fhir/sid/patienten",
+        "value": "62947951"
+      }, {
+        "use": "official",
+        "type": {
+          "coding": [ {
+            "system": "http://fhir.de/CodeSystem/identifier-type-de-basis",
+            "code": "GKV"
+          } ]
+        },
+        "system": "http://fhir.de/NamingSystem/gkv/kvid-10",
+        "value": "G760286686"
+      }, {
+        "use": "secondary",
+        "type": {
+          "coding": [ {
+            "system": "http://fhir.de/CodeSystem/identifier-type-de-basis",
+            "code": "PKV"
+          } ]
+        },
+        "system": "http://fhir.de/NamingSystem/gkv/kvid-10",
+        "value": "390986"
+      } ],
+      "name": [ {
+        "use": "official",
+        "family": "Lang",
+        "given": [ "Chiara", "Lucia" ]
+      } ],
+      "telecom": [ {
+        "system": "phone",
+        "value": "030-508-3032",
+        "use": "home"
+      } ],
+      "gender": "female",
+      "birthDate": "2023-10-05",
+      "address": [ {
+        "line": [ "384 Schwedenwinde Orchard" ],
+        "city": "Wellesley",
+        "state": "MA",
+        "postalCode": "02492",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Patient"
+    }
+  }, {
+    "fullUrl": "urn:uuid:94e06aa3-85af-7010-8c2d-619b6f968b05",
+    "resource": {
+      "resourceType": "ResearchSubject",
+      "id": "94e06aa3-85af-7010-8c2d-619b6f968b05",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/ResearchSubject" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "ANON"
+          } ]
+        },
+        "system": "https://www.example.org/fhir/core/sid/SubjectIdentificationCode",
+        "value": "33619"
+      } ],
+      "status": "candidate",
+      "period": {
+        "start": "2023-10-05T04:17:38+00:00",
+        "end": "2026-12-03T04:17:38+00:00"
+      },
+      "individual": {
+        "reference": "Patient/0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "consent": {
+        "reference": "Consent/e1a48769-86c2-d872-688b-e85afc4ff848"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "ResearchSubject"
+    }
+  }, {
+    "fullUrl": "urn:uuid:e1a48769-86c2-d872-688b-e85afc4ff848",
+    "resource": {
+      "resourceType": "Consent",
+      "id": "e1a48769-86c2-d872-688b-e85afc4ff848",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/modul-consent/StructureDefinition/mii-pr-consent-einwilligung" ]
+      },
+      "status": "active",
+      "scope": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/consentscope",
+          "code": "research",
+          "display": "Consent to participate in research protocol and information sharing required"
+        } ],
+        "text": "Consent to participate in research protocol and information sharing required"
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "57016-8",
+          "display": "Consent"
+        } ],
+        "text": "Consent"
+      }, {
+        "coding": [ {
+          "system": "https://www.medizininformatik-initiative.de/fhir/modul-consent/CodeSystem/mii-cs-consent-consent_category",
+          "code": "2.16.840.1.113883.3.1937.777.24.2.184",
+          "display": "Einwilligungserklärung"
+        } ],
+        "text": "Einwilligungserklärung"
+      } ],
+      "patient": {
+        "reference": "Patient/0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "dateTime": "2026-12-03T04:17:38+00:00",
+      "policy": [ {
+        "uri": "urn:oid:2.16.840.1.113883.3.1937.777.24.2.1791"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Consent"
+    }
+  }, {
+    "fullUrl": "urn:uuid:d55eeabb-db56-4397-9922-c794d8f0884f",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "d55eeabb-db56-4397-9922-c794d8f0884f",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Vitalstatus" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "survey"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "67162-8"
+        } ]
+      },
+      "subject": {
+        "reference": "Patient/0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "effectiveDateTime": "2026-12-03T04:17:38+00:00",
+      "valueCodeableConcept": {
+        "coding": [ {
+          "system": "https://www.medizininformatik-initiative.de/fhir/core/modul-person/CodeSystem/Vitalstatus",
+          "code": "L"
+        } ]
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:2cdcf085-6df9-b3d6-53c4-95e0183a6582",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "2cdcf085-6df9-b3d6-53c4-95e0183a6582",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "2cdcf085-6df9-b3d6-53c4-95e0183a6582"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972",
+        "display": "Chiara Lucia Lang"
+      },
+      "period": {
+        "start": "2023-10-05T04:17:38+00:00",
+        "end": "2023-10-05T04:32:38+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c25911bc-3240-358a-86ce-5f45bb8f0c53",
+        "display": "TUFTS MEDICAL CENTER COMMUNITY CARE INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:5b22ed39-242d-0e01-e8da-5daacd1ace48",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "5b22ed39-242d-0e01-e8da-5daacd1ace48",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cdcf085-6df9-b3d6-53c4-95e0183a6582"
+      },
+      "onsetDateTime": "2023-10-05T04:17:38+00:00",
+      "abatementDateTime": "2023-10-05T04:17:38+00:00",
+      "recordedDate": "2023-10-05T04:17:38+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:cf653e27-0113-4606-fbc1-d7f35b0d37f7",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "cf653e27-0113-4606-fbc1-d7f35b0d37f7",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "6690-2",
+          "display": "Leukocytes [#/volume] in Blood by Automated count"
+        } ],
+        "text": "Leukocytes [#/volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cdcf085-6df9-b3d6-53c4-95e0183a6582"
+      },
+      "effectiveDateTime": "2023-10-05T04:17:38+00:00",
+      "issued": "2023-10-05T04:17:38.188+00:00",
+      "valueQuantity": {
+        "value": 5.5987,
+        "unit": "10*3/uL",
+        "system": "http://unitsofmeasure.org",
+        "code": "10*3/uL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:fed1acd9-88d8-cb1f-c8e7-a67a93585204",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "fed1acd9-88d8-cb1f-c8e7-a67a93585204",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "789-8",
+          "display": "Erythrocytes [#/volume] in Blood by Automated count"
+        } ],
+        "text": "Erythrocytes [#/volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cdcf085-6df9-b3d6-53c4-95e0183a6582"
+      },
+      "effectiveDateTime": "2023-10-05T04:17:38+00:00",
+      "issued": "2023-10-05T04:17:38.188+00:00",
+      "valueQuantity": {
+        "value": 4.9777,
+        "unit": "10*6/uL",
+        "system": "http://unitsofmeasure.org",
+        "code": "10*6/uL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:40ecc3af-dd0d-e91e-932a-7db458c836a9",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "40ecc3af-dd0d-e91e-932a-7db458c836a9",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "718-7",
+          "display": "Hemoglobin [Mass/volume] in Blood"
+        } ],
+        "text": "Hemoglobin [Mass/volume] in Blood"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cdcf085-6df9-b3d6-53c4-95e0183a6582"
+      },
+      "effectiveDateTime": "2023-10-05T04:17:38+00:00",
+      "issued": "2023-10-05T04:17:38.188+00:00",
+      "valueQuantity": {
+        "value": 12.013,
+        "unit": "g/dL",
+        "system": "http://unitsofmeasure.org",
+        "code": "g/dL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:486bd113-533d-12f3-ae18-07d6a6131404",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "486bd113-533d-12f3-ae18-07d6a6131404",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "4544-3",
+          "display": "Hematocrit [Volume Fraction] of Blood by Automated count"
+        } ],
+        "text": "Hematocrit [Volume Fraction] of Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cdcf085-6df9-b3d6-53c4-95e0183a6582"
+      },
+      "effectiveDateTime": "2023-10-05T04:17:38+00:00",
+      "issued": "2023-10-05T04:17:38.188+00:00",
+      "valueQuantity": {
+        "value": 42.803,
+        "unit": "%",
+        "system": "http://unitsofmeasure.org",
+        "code": "%"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:2b45d097-97d7-0afa-834d-521a9875678f",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "2b45d097-97d7-0afa-834d-521a9875678f",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "787-2",
+          "display": "MCV [Entitic volume] by Automated count"
+        } ],
+        "text": "MCV [Entitic volume] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cdcf085-6df9-b3d6-53c4-95e0183a6582"
+      },
+      "effectiveDateTime": "2023-10-05T04:17:38+00:00",
+      "issued": "2023-10-05T04:17:38.188+00:00",
+      "valueQuantity": {
+        "value": 83.289,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:72a10295-93d5-2807-cc71-7e0d155ed3c3",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "72a10295-93d5-2807-cc71-7e0d155ed3c3",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "785-6",
+          "display": "MCH [Entitic mass] by Automated count"
+        } ],
+        "text": "MCH [Entitic mass] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cdcf085-6df9-b3d6-53c4-95e0183a6582"
+      },
+      "effectiveDateTime": "2023-10-05T04:17:38+00:00",
+      "issued": "2023-10-05T04:17:38.188+00:00",
+      "valueQuantity": {
+        "value": 31.839,
+        "unit": "pg",
+        "system": "http://unitsofmeasure.org",
+        "code": "pg"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:b72db5a7-b2ff-3130-4ccd-d5aa107b019c",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "b72db5a7-b2ff-3130-4ccd-d5aa107b019c",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "786-4",
+          "display": "MCHC [Mass/volume] by Automated count"
+        } ],
+        "text": "MCHC [Mass/volume] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cdcf085-6df9-b3d6-53c4-95e0183a6582"
+      },
+      "effectiveDateTime": "2023-10-05T04:17:38+00:00",
+      "issued": "2023-10-05T04:17:38.188+00:00",
+      "valueQuantity": {
+        "value": 33.57,
+        "unit": "g/dL",
+        "system": "http://unitsofmeasure.org",
+        "code": "g/dL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:129c26a3-77f4-8090-6bc2-00e8abf8ab84",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "129c26a3-77f4-8090-6bc2-00e8abf8ab84",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "21000-5",
+          "display": "Erythrocyte distribution width [Entitic volume] by Automated count"
+        } ],
+        "text": "Erythrocyte distribution width [Entitic volume] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cdcf085-6df9-b3d6-53c4-95e0183a6582"
+      },
+      "effectiveDateTime": "2023-10-05T04:17:38+00:00",
+      "issued": "2023-10-05T04:17:38.188+00:00",
+      "valueQuantity": {
+        "value": 40.752,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:cdf6628d-011d-b39a-99b1-9497a51a0f70",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "cdf6628d-011d-b39a-99b1-9497a51a0f70",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "777-3",
+          "display": "Platelets [#/volume] in Blood by Automated count"
+        } ],
+        "text": "Platelets [#/volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cdcf085-6df9-b3d6-53c4-95e0183a6582"
+      },
+      "effectiveDateTime": "2023-10-05T04:17:38+00:00",
+      "issued": "2023-10-05T04:17:38.188+00:00",
+      "valueQuantity": {
+        "value": 411.47,
+        "unit": "10*3/uL",
+        "system": "http://unitsofmeasure.org",
+        "code": "10*3/uL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:3c637794-5341-17b8-e918-95b6be3fc838",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "3c637794-5341-17b8-e918-95b6be3fc838",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "32207-3",
+          "display": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+        } ],
+        "text": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cdcf085-6df9-b3d6-53c4-95e0183a6582"
+      },
+      "effectiveDateTime": "2023-10-05T04:17:38+00:00",
+      "issued": "2023-10-05T04:17:38.188+00:00",
+      "valueQuantity": {
+        "value": 449.51,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:79dacd18-a937-cc48-9587-29b61fd3826c",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "79dacd18-a937-cc48-9587-29b61fd3826c",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "32623-1",
+          "display": "Platelet mean volume [Entitic volume] in Blood by Automated count"
+        } ],
+        "text": "Platelet mean volume [Entitic volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cdcf085-6df9-b3d6-53c4-95e0183a6582"
+      },
+      "effectiveDateTime": "2023-10-05T04:17:38+00:00",
+      "issued": "2023-10-05T04:17:38.188+00:00",
+      "valueQuantity": {
+        "value": 10.177,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:34bfed5b-c8d7-dafa-49e0-a6cd8e768507",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "34bfed5b-c8d7-dafa-49e0-a6cd8e768507",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cdcf085-6df9-b3d6-53c4-95e0183a6582"
+      },
+      "performedPeriod": {
+        "start": "2023-10-05T04:17:38+00:00",
+        "end": "2023-10-05T04:32:38+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:2767829c-cac6-4f99-1739-2874b2cf2bbc",
+    "resource": {
+      "resourceType": "ServiceRequest",
+      "id": "2767829c-cac6-4f99-1739-2874b2cf2bbc",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ServiceRequestLab" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "PLAC"
+          } ]
+        },
+        "system": "https://example.org/fhir/sid/anforderung-lab-identifier",
+        "value": "782890793"
+      } ],
+      "status": "active",
+      "intent": "order",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ],
+        "text": "Laboratory"
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://example.org/fhir/CodeSystem/LabTests",
+          "code": "CBC panel - Blood by Automated count"
+        } ]
+      },
+      "subject": {
+        "reference": "Patient/0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "authoredOn": "2026-12-03T04:17:38+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "ServiceRequest"
+    }
+  }, {
+    "fullUrl": "urn:uuid:ae7c1848-64ac-85e6-219f-804778784f33",
+    "resource": {
+      "resourceType": "DiagnosticReport",
+      "id": "ae7c1848-64ac-85e6-219f-804778784f33",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "FILL"
+          } ]
+        },
+        "system": "https://example.org/fhir/sid/test-befund",
+        "value": "557880487"
+      } ],
+      "basedOn": [ {
+        "reference": "2767829c-cac6-4f99-1739-2874b2cf2bbc"
+      } ],
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+          "code": "LAB",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "58410-2",
+          "display": "CBC panel - Blood by Automated count"
+        } ],
+        "text": "CBC panel - Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "encounter": {
+        "reference": "urn:uuid:2cdcf085-6df9-b3d6-53c4-95e0183a6582"
+      },
+      "effectiveDateTime": "2023-10-05T04:17:38+00:00",
+      "issued": "2023-10-05T04:17:38.188+00:00",
+      "performer": [ {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c25911bc-3240-358a-86ce-5f45bb8f0c53",
+        "display": "TUFTS MEDICAL CENTER COMMUNITY CARE INC"
+      } ],
+      "result": [ {
+        "reference": "urn:uuid:cf653e27-0113-4606-fbc1-d7f35b0d37f7",
+        "display": "Leukocytes [#/volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:fed1acd9-88d8-cb1f-c8e7-a67a93585204",
+        "display": "Erythrocytes [#/volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:40ecc3af-dd0d-e91e-932a-7db458c836a9",
+        "display": "Hemoglobin [Mass/volume] in Blood"
+      }, {
+        "reference": "urn:uuid:486bd113-533d-12f3-ae18-07d6a6131404",
+        "display": "Hematocrit [Volume Fraction] of Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:2b45d097-97d7-0afa-834d-521a9875678f",
+        "display": "MCV [Entitic volume] by Automated count"
+      }, {
+        "reference": "urn:uuid:72a10295-93d5-2807-cc71-7e0d155ed3c3",
+        "display": "MCH [Entitic mass] by Automated count"
+      }, {
+        "reference": "urn:uuid:b72db5a7-b2ff-3130-4ccd-d5aa107b019c",
+        "display": "MCHC [Mass/volume] by Automated count"
+      }, {
+        "reference": "urn:uuid:129c26a3-77f4-8090-6bc2-00e8abf8ab84",
+        "display": "Erythrocyte distribution width [Entitic volume] by Automated count"
+      }, {
+        "reference": "urn:uuid:cdf6628d-011d-b39a-99b1-9497a51a0f70",
+        "display": "Platelets [#/volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:3c637794-5341-17b8-e918-95b6be3fc838",
+        "display": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:79dacd18-a937-cc48-9587-29b61fd3826c",
+        "display": "Platelet mean volume [Entitic volume] in Blood by Automated count"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "DiagnosticReport"
+    }
+  }, {
+    "fullUrl": "urn:uuid:5c26b325-655f-1a28-31e7-6000a3f9ff88",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "5c26b325-655f-1a28-31e7-6000a3f9ff88",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "5c26b325-655f-1a28-31e7-6000a3f9ff88"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972",
+        "display": "Chiara Lucia Lang"
+      },
+      "period": {
+        "start": "2023-11-09T04:17:38+00:00",
+        "end": "2023-11-09T04:32:38+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c25911bc-3240-358a-86ce-5f45bb8f0c53",
+        "display": "TUFTS MEDICAL CENTER COMMUNITY CARE INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:5cd47fb7-4f25-b758-b8d2-0f8decf8bbd3",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "5cd47fb7-4f25-b758-b8d2-0f8decf8bbd3",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "encounter": {
+        "reference": "urn:uuid:5c26b325-655f-1a28-31e7-6000a3f9ff88"
+      },
+      "onsetDateTime": "2023-11-09T04:17:38+00:00",
+      "abatementDateTime": "2024-01-11T04:17:38+00:00",
+      "recordedDate": "2023-11-09T04:17:38+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:674f34f7-5c4e-e852-01ad-815dd7d596a6",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "674f34f7-5c4e-e852-01ad-815dd7d596a6",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "674f34f7-5c4e-e852-01ad-815dd7d596a6"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972",
+        "display": "Chiara Lucia Lang"
+      },
+      "period": {
+        "start": "2024-01-11T04:17:38+00:00",
+        "end": "2024-01-11T04:32:38+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c25911bc-3240-358a-86ce-5f45bb8f0c53",
+        "display": "TUFTS MEDICAL CENTER COMMUNITY CARE INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:4349b72e-d174-87e1-e690-d332c523bf6c",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "4349b72e-d174-87e1-e690-d332c523bf6c",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "encounter": {
+        "reference": "urn:uuid:674f34f7-5c4e-e852-01ad-815dd7d596a6"
+      },
+      "performedPeriod": {
+        "start": "2024-01-11T04:17:38+00:00",
+        "end": "2024-01-11T04:32:38+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:e0141b5f-2ef1-675c-9f98-47cce9be8db2",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "e0141b5f-2ef1-675c-9f98-47cce9be8db2",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "e0141b5f-2ef1-675c-9f98-47cce9be8db2"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972",
+        "display": "Chiara Lucia Lang"
+      },
+      "period": {
+        "start": "2024-03-14T04:17:38+00:00",
+        "end": "2024-03-14T04:32:38+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c25911bc-3240-358a-86ce-5f45bb8f0c53",
+        "display": "TUFTS MEDICAL CENTER COMMUNITY CARE INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:fb61c6f7-a5ae-15dc-91a6-bff5cdfd53c8",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "fb61c6f7-a5ae-15dc-91a6-bff5cdfd53c8",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "encounter": {
+        "reference": "urn:uuid:e0141b5f-2ef1-675c-9f98-47cce9be8db2"
+      },
+      "onsetDateTime": "2024-03-14T04:17:38+00:00",
+      "abatementDateTime": "2024-09-12T04:17:38+00:00",
+      "recordedDate": "2024-03-14T04:17:38+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:65dacbd7-e145-1129-39ce-65de7ad847fb",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "65dacbd7-e145-1129-39ce-65de7ad847fb",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "65dacbd7-e145-1129-39ce-65de7ad847fb"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972",
+        "display": "Chiara Lucia Lang"
+      },
+      "period": {
+        "start": "2024-06-13T04:17:38+00:00",
+        "end": "2024-06-13T04:32:38+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c25911bc-3240-358a-86ce-5f45bb8f0c53",
+        "display": "TUFTS MEDICAL CENTER COMMUNITY CARE INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:f6c92ded-3ef6-0147-2e76-709319f1b9df",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "f6c92ded-3ef6-0147-2e76-709319f1b9df",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "f6c92ded-3ef6-0147-2e76-709319f1b9df"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972",
+        "display": "Chiara Lucia Lang"
+      },
+      "period": {
+        "start": "2024-09-12T04:17:38+00:00",
+        "end": "2024-09-12T04:32:38+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c25911bc-3240-358a-86ce-5f45bb8f0c53",
+        "display": "TUFTS MEDICAL CENTER COMMUNITY CARE INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:49c6e63a-ebf6-510a-e20a-61dca6c56293",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "49c6e63a-ebf6-510a-e20a-61dca6c56293",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "encounter": {
+        "reference": "urn:uuid:f6c92ded-3ef6-0147-2e76-709319f1b9df"
+      },
+      "performedPeriod": {
+        "start": "2024-09-12T04:17:38+00:00",
+        "end": "2024-09-12T04:32:38+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:fc0804be-f2f0-0b64-7cc7-3a721f7631bc",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "fc0804be-f2f0-0b64-7cc7-3a721f7631bc",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "fc0804be-f2f0-0b64-7cc7-3a721f7631bc"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972",
+        "display": "Chiara Lucia Lang"
+      },
+      "period": {
+        "start": "2024-12-12T04:17:38+00:00",
+        "end": "2024-12-12T04:32:38+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c25911bc-3240-358a-86ce-5f45bb8f0c53",
+        "display": "TUFTS MEDICAL CENTER COMMUNITY CARE INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:8054191e-f169-3085-80ee-8bb6032c74e8",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "8054191e-f169-3085-80ee-8bb6032c74e8",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "encounter": {
+        "reference": "urn:uuid:fc0804be-f2f0-0b64-7cc7-3a721f7631bc"
+      },
+      "onsetDateTime": "2024-12-12T04:17:38+00:00",
+      "abatementDateTime": "2025-09-11T04:17:38+00:00",
+      "recordedDate": "2024-12-12T04:17:38+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:3242fd20-9b34-9b8c-49ba-f298ecb0a150",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "3242fd20-9b34-9b8c-49ba-f298ecb0a150",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "3242fd20-9b34-9b8c-49ba-f298ecb0a150"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972",
+        "display": "Chiara Lucia Lang"
+      },
+      "period": {
+        "start": "2025-03-13T04:17:38+00:00",
+        "end": "2025-03-13T04:32:38+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c25911bc-3240-358a-86ce-5f45bb8f0c53",
+        "display": "TUFTS MEDICAL CENTER COMMUNITY CARE INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:ffdcc4f3-834d-672b-53f6-185c4a6b75be",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "ffdcc4f3-834d-672b-53f6-185c4a6b75be",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "ffdcc4f3-834d-672b-53f6-185c4a6b75be"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972",
+        "display": "Chiara Lucia Lang"
+      },
+      "period": {
+        "start": "2025-09-11T04:17:38+00:00",
+        "end": "2025-09-11T04:32:38+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c25911bc-3240-358a-86ce-5f45bb8f0c53",
+        "display": "TUFTS MEDICAL CENTER COMMUNITY CARE INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:d0ca39b3-7e19-a77e-4e04-3787d255ac16",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "d0ca39b3-7e19-a77e-4e04-3787d255ac16",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "encounter": {
+        "reference": "urn:uuid:ffdcc4f3-834d-672b-53f6-185c4a6b75be"
+      },
+      "performedPeriod": {
+        "start": "2025-09-11T04:17:38+00:00",
+        "end": "2025-09-11T04:32:38+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:0b8d7739-3a94-13f4-4ab3-4f8ca673dd94",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "0b8d7739-3a94-13f4-4ab3-4f8ca673dd94",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "0b8d7739-3a94-13f4-4ab3-4f8ca673dd94"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972",
+        "display": "Chiara Lucia Lang"
+      },
+      "period": {
+        "start": "2026-03-12T04:17:38+00:00",
+        "end": "2026-03-12T04:32:38+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c25911bc-3240-358a-86ce-5f45bb8f0c53",
+        "display": "TUFTS MEDICAL CENTER COMMUNITY CARE INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:160fee88-8ead-9304-0134-6e609f079590",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "160fee88-8ead-9304-0134-6e609f079590",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972"
+      },
+      "encounter": {
+        "reference": "urn:uuid:0b8d7739-3a94-13f4-4ab3-4f8ca673dd94"
+      },
+      "onsetDateTime": "2026-03-12T04:17:38+00:00",
+      "recordedDate": "2026-03-12T04:17:38+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:cafb3ce5-e204-593e-2074-f015d5113e31",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "cafb3ce5-e204-593e-2074-f015d5113e31",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "cafb3ce5-e204-593e-2074-f015d5113e31"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:0b97805f-69a7-2585-6e78-8f6bf0d85972",
+        "display": "Chiara Lucia Lang"
+      },
+      "period": {
+        "start": "2026-09-10T04:17:38+00:00",
+        "end": "2026-09-10T04:32:38+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|c25911bc-3240-358a-86ce-5f45bb8f0c53",
+        "display": "TUFTS MEDICAL CENTER COMMUNITY CARE INC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  } ]
+}

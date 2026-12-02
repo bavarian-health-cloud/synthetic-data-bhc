@@ -1,0 +1,2117 @@
+{
+  "resourceType": "Bundle",
+  "type": "transaction",
+  "entry": [ {
+    "fullUrl": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd",
+    "resource": {
+      "resourceType": "Patient",
+      "id": "21586cc0-9d70-ae84-0024-33a5fe63ddfd",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient" ]
+      },
+      "identifier": [ {
+        "use": "usual",
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "MR"
+          } ]
+        },
+        "system": "https://www.example.org/fhir/sid/patienten",
+        "value": "81716491"
+      }, {
+        "use": "official",
+        "type": {
+          "coding": [ {
+            "system": "http://fhir.de/CodeSystem/identifier-type-de-basis",
+            "code": "GKV"
+          } ]
+        },
+        "system": "http://fhir.de/NamingSystem/gkv/kvid-10",
+        "value": "J628896786"
+      }, {
+        "use": "secondary",
+        "type": {
+          "coding": [ {
+            "system": "http://fhir.de/CodeSystem/identifier-type-de-basis",
+            "code": "PKV"
+          } ]
+        },
+        "system": "http://fhir.de/NamingSystem/gkv/kvid-10",
+        "value": "824946"
+      } ],
+      "name": [ {
+        "use": "official",
+        "family": "Schwanenflugel",
+        "given": [ "Lucy", "Gemma" ]
+      } ],
+      "telecom": [ {
+        "system": "phone",
+        "value": "030-649-4639",
+        "use": "home"
+      } ],
+      "gender": "female",
+      "birthDate": "2023-03-08",
+      "address": [ {
+        "line": [ "146 Scharf Approach" ],
+        "city": "Belmont",
+        "state": "MA",
+        "postalCode": "02478",
+        "country": "US"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Patient"
+    }
+  }, {
+    "fullUrl": "urn:uuid:198210f9-62f9-a946-b2bd-59360bcdd0d2",
+    "resource": {
+      "resourceType": "ResearchSubject",
+      "id": "198210f9-62f9-a946-b2bd-59360bcdd0d2",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/ResearchSubject" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "ANON"
+          } ]
+        },
+        "system": "https://www.example.org/fhir/core/sid/SubjectIdentificationCode",
+        "value": "86817"
+      } ],
+      "status": "candidate",
+      "period": {
+        "start": "2023-03-08T04:52:20+00:00",
+        "end": "2026-12-09T04:52:20+00:00"
+      },
+      "individual": {
+        "reference": "Patient/21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "consent": {
+        "reference": "Consent/2b9d3c62-7db5-b333-7290-cb4d13c73fdc"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "ResearchSubject"
+    }
+  }, {
+    "fullUrl": "urn:uuid:2b9d3c62-7db5-b333-7290-cb4d13c73fdc",
+    "resource": {
+      "resourceType": "Consent",
+      "id": "2b9d3c62-7db5-b333-7290-cb4d13c73fdc",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/modul-consent/StructureDefinition/mii-pr-consent-einwilligung" ]
+      },
+      "status": "active",
+      "scope": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/consentscope",
+          "code": "research",
+          "display": "Consent to participate in research protocol and information sharing required"
+        } ],
+        "text": "Consent to participate in research protocol and information sharing required"
+      },
+      "category": [ {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "57016-8",
+          "display": "Consent"
+        } ],
+        "text": "Consent"
+      }, {
+        "coding": [ {
+          "system": "https://www.medizininformatik-initiative.de/fhir/modul-consent/CodeSystem/mii-cs-consent-consent_category",
+          "code": "2.16.840.1.113883.3.1937.777.24.2.184",
+          "display": "Einwilligungserklärung"
+        } ],
+        "text": "Einwilligungserklärung"
+      } ],
+      "patient": {
+        "reference": "Patient/21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "dateTime": "2026-12-09T04:52:20+00:00",
+      "policy": [ {
+        "uri": "urn:oid:2.16.840.1.113883.3.1937.777.24.2.1791"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "Consent"
+    }
+  }, {
+    "fullUrl": "urn:uuid:ecb597b3-7aea-4c60-9087-33a6f7c0b101",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "ecb597b3-7aea-4c60-9087-33a6f7c0b101",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Vitalstatus" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "survey"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "67162-8"
+        } ]
+      },
+      "subject": {
+        "reference": "Patient/21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "effectiveDateTime": "2026-12-09T04:52:20+00:00",
+      "valueCodeableConcept": {
+        "coding": [ {
+          "system": "https://www.medizininformatik-initiative.de/fhir/core/modul-person/CodeSystem/Vitalstatus",
+          "code": "L"
+        } ]
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:725a18fb-7eb5-e8f7-de74-f85df3250b70",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "725a18fb-7eb5-e8f7-de74-f85df3250b70",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "725a18fb-7eb5-e8f7-de74-f85df3250b70"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd",
+        "display": "Lucy Gemma Schwanenflugel"
+      },
+      "period": {
+        "start": "2023-03-08T04:52:20+00:00",
+        "end": "2023-03-08T05:07:20+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|00ffb204-07b4-3c72-a678-fa252e6cf86c",
+        "display": "BEDFORD-LEXINGTON INTERNAL MEDICINE, PC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:4ba2d268-68ab-88be-4e28-25bc12ea496d",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "4ba2d268-68ab-88be-4e28-25bc12ea496d",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:725a18fb-7eb5-e8f7-de74-f85df3250b70"
+      },
+      "onsetDateTime": "2023-03-08T04:52:20+00:00",
+      "abatementDateTime": "2023-03-08T04:52:20+00:00",
+      "recordedDate": "2023-03-08T04:52:20+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:9810e71d-2dde-36fc-168c-356b2fcec441",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "9810e71d-2dde-36fc-168c-356b2fcec441",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "6690-2",
+          "display": "Leukocytes [#/volume] in Blood by Automated count"
+        } ],
+        "text": "Leukocytes [#/volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:725a18fb-7eb5-e8f7-de74-f85df3250b70"
+      },
+      "effectiveDateTime": "2023-03-08T04:52:20+00:00",
+      "issued": "2023-03-08T04:52:20.696+00:00",
+      "valueQuantity": {
+        "value": 8.4115,
+        "unit": "10*3/uL",
+        "system": "http://unitsofmeasure.org",
+        "code": "10*3/uL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:ce75a447-6085-80d7-3c31-8773272bee03",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "ce75a447-6085-80d7-3c31-8773272bee03",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "789-8",
+          "display": "Erythrocytes [#/volume] in Blood by Automated count"
+        } ],
+        "text": "Erythrocytes [#/volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:725a18fb-7eb5-e8f7-de74-f85df3250b70"
+      },
+      "effectiveDateTime": "2023-03-08T04:52:20+00:00",
+      "issued": "2023-03-08T04:52:20.696+00:00",
+      "valueQuantity": {
+        "value": 5.367,
+        "unit": "10*6/uL",
+        "system": "http://unitsofmeasure.org",
+        "code": "10*6/uL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:3ee7eb3f-ad70-b46e-3b93-f9076b6b633a",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "3ee7eb3f-ad70-b46e-3b93-f9076b6b633a",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "718-7",
+          "display": "Hemoglobin [Mass/volume] in Blood"
+        } ],
+        "text": "Hemoglobin [Mass/volume] in Blood"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:725a18fb-7eb5-e8f7-de74-f85df3250b70"
+      },
+      "effectiveDateTime": "2023-03-08T04:52:20+00:00",
+      "issued": "2023-03-08T04:52:20.696+00:00",
+      "valueQuantity": {
+        "value": 16.265,
+        "unit": "g/dL",
+        "system": "http://unitsofmeasure.org",
+        "code": "g/dL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:7d07720d-fe87-625e-f9d4-9f9bcc28f5f9",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "7d07720d-fe87-625e-f9d4-9f9bcc28f5f9",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "4544-3",
+          "display": "Hematocrit [Volume Fraction] of Blood by Automated count"
+        } ],
+        "text": "Hematocrit [Volume Fraction] of Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:725a18fb-7eb5-e8f7-de74-f85df3250b70"
+      },
+      "effectiveDateTime": "2023-03-08T04:52:20+00:00",
+      "issued": "2023-03-08T04:52:20.696+00:00",
+      "valueQuantity": {
+        "value": 48.306,
+        "unit": "%",
+        "system": "http://unitsofmeasure.org",
+        "code": "%"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:6f19fe0a-b116-cd9e-111b-a243ac61c9c8",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "6f19fe0a-b116-cd9e-111b-a243ac61c9c8",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "787-2",
+          "display": "MCV [Entitic volume] by Automated count"
+        } ],
+        "text": "MCV [Entitic volume] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:725a18fb-7eb5-e8f7-de74-f85df3250b70"
+      },
+      "effectiveDateTime": "2023-03-08T04:52:20+00:00",
+      "issued": "2023-03-08T04:52:20.696+00:00",
+      "valueQuantity": {
+        "value": 94.421,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:49e436be-c769-2b27-050f-3a685a55a85e",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "49e436be-c769-2b27-050f-3a685a55a85e",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "785-6",
+          "display": "MCH [Entitic mass] by Automated count"
+        } ],
+        "text": "MCH [Entitic mass] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:725a18fb-7eb5-e8f7-de74-f85df3250b70"
+      },
+      "effectiveDateTime": "2023-03-08T04:52:20+00:00",
+      "issued": "2023-03-08T04:52:20.696+00:00",
+      "valueQuantity": {
+        "value": 27.139,
+        "unit": "pg",
+        "system": "http://unitsofmeasure.org",
+        "code": "pg"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:14ca1a5c-1a7f-5917-f95c-4982c716e130",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "14ca1a5c-1a7f-5917-f95c-4982c716e130",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "786-4",
+          "display": "MCHC [Mass/volume] by Automated count"
+        } ],
+        "text": "MCHC [Mass/volume] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:725a18fb-7eb5-e8f7-de74-f85df3250b70"
+      },
+      "effectiveDateTime": "2023-03-08T04:52:20+00:00",
+      "issued": "2023-03-08T04:52:20.696+00:00",
+      "valueQuantity": {
+        "value": 34.484,
+        "unit": "g/dL",
+        "system": "http://unitsofmeasure.org",
+        "code": "g/dL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:ff113f60-a54d-c65c-447f-aeb744ad9afb",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "ff113f60-a54d-c65c-447f-aeb744ad9afb",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "21000-5",
+          "display": "Erythrocyte distribution width [Entitic volume] by Automated count"
+        } ],
+        "text": "Erythrocyte distribution width [Entitic volume] by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:725a18fb-7eb5-e8f7-de74-f85df3250b70"
+      },
+      "effectiveDateTime": "2023-03-08T04:52:20+00:00",
+      "issued": "2023-03-08T04:52:20.696+00:00",
+      "valueQuantity": {
+        "value": 43.854,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:d8d39f2d-d958-2eeb-59b1-3137ef4e7bb2",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "d8d39f2d-d958-2eeb-59b1-3137ef4e7bb2",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "777-3",
+          "display": "Platelets [#/volume] in Blood by Automated count"
+        } ],
+        "text": "Platelets [#/volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:725a18fb-7eb5-e8f7-de74-f85df3250b70"
+      },
+      "effectiveDateTime": "2023-03-08T04:52:20+00:00",
+      "issued": "2023-03-08T04:52:20.696+00:00",
+      "valueQuantity": {
+        "value": 269.19,
+        "unit": "10*3/uL",
+        "system": "http://unitsofmeasure.org",
+        "code": "10*3/uL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:ed165797-3b0d-3608-a394-70d2c8cf927c",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "ed165797-3b0d-3608-a394-70d2c8cf927c",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "32207-3",
+          "display": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+        } ],
+        "text": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:725a18fb-7eb5-e8f7-de74-f85df3250b70"
+      },
+      "effectiveDateTime": "2023-03-08T04:52:20+00:00",
+      "issued": "2023-03-08T04:52:20.696+00:00",
+      "valueQuantity": {
+        "value": 199.08,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:44fab5ad-420f-9737-adee-6c261d52d0a8",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "44fab5ad-420f-9737-adee-6c261d52d0a8",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab" ]
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "32623-1",
+          "display": "Platelet mean volume [Entitic volume] in Blood by Automated count"
+        } ],
+        "text": "Platelet mean volume [Entitic volume] in Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:725a18fb-7eb5-e8f7-de74-f85df3250b70"
+      },
+      "effectiveDateTime": "2023-03-08T04:52:20+00:00",
+      "issued": "2023-03-08T04:52:20.696+00:00",
+      "valueQuantity": {
+        "value": 11.337,
+        "unit": "fL",
+        "system": "http://unitsofmeasure.org",
+        "code": "fL"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Observation"
+    }
+  }, {
+    "fullUrl": "urn:uuid:d59026f3-c550-5ad5-6925-0dc93742ec88",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "d59026f3-c550-5ad5-6925-0dc93742ec88",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:725a18fb-7eb5-e8f7-de74-f85df3250b70"
+      },
+      "performedPeriod": {
+        "start": "2023-03-08T04:52:20+00:00",
+        "end": "2023-03-08T05:07:20+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:16a72847-8a1b-3abf-3f4c-6c67ff73e99b",
+    "resource": {
+      "resourceType": "ServiceRequest",
+      "id": "16a72847-8a1b-3abf-3f4c-6c67ff73e99b",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ServiceRequestLab" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "PLAC"
+          } ]
+        },
+        "system": "https://example.org/fhir/sid/anforderung-lab-identifier",
+        "value": "543119590"
+      } ],
+      "status": "active",
+      "intent": "order",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ],
+        "text": "Laboratory"
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://example.org/fhir/CodeSystem/LabTests",
+          "code": "CBC panel - Blood by Automated count"
+        } ]
+      },
+      "subject": {
+        "reference": "Patient/21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "authoredOn": "2026-12-09T04:52:20+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "ServiceRequest"
+    }
+  }, {
+    "fullUrl": "urn:uuid:57a8e92b-c5d9-1fee-8be7-8258c199efbc",
+    "resource": {
+      "resourceType": "DiagnosticReport",
+      "id": "57a8e92b-c5d9-1fee-8be7-8258c199efbc",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "FILL"
+          } ]
+        },
+        "system": "https://example.org/fhir/sid/test-befund",
+        "value": "932009787"
+      } ],
+      "basedOn": [ {
+        "reference": "16a72847-8a1b-3abf-3f4c-6c67ff73e99b"
+      } ],
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+          "code": "LAB",
+          "display": "Laboratory"
+        } ]
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "58410-2",
+          "display": "CBC panel - Blood by Automated count"
+        } ],
+        "text": "CBC panel - Blood by Automated count"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:725a18fb-7eb5-e8f7-de74-f85df3250b70"
+      },
+      "effectiveDateTime": "2023-03-08T04:52:20+00:00",
+      "issued": "2023-03-08T04:52:20.696+00:00",
+      "performer": [ {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|00ffb204-07b4-3c72-a678-fa252e6cf86c",
+        "display": "BEDFORD-LEXINGTON INTERNAL MEDICINE, PC"
+      } ],
+      "result": [ {
+        "reference": "urn:uuid:9810e71d-2dde-36fc-168c-356b2fcec441",
+        "display": "Leukocytes [#/volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:ce75a447-6085-80d7-3c31-8773272bee03",
+        "display": "Erythrocytes [#/volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:3ee7eb3f-ad70-b46e-3b93-f9076b6b633a",
+        "display": "Hemoglobin [Mass/volume] in Blood"
+      }, {
+        "reference": "urn:uuid:7d07720d-fe87-625e-f9d4-9f9bcc28f5f9",
+        "display": "Hematocrit [Volume Fraction] of Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:6f19fe0a-b116-cd9e-111b-a243ac61c9c8",
+        "display": "MCV [Entitic volume] by Automated count"
+      }, {
+        "reference": "urn:uuid:49e436be-c769-2b27-050f-3a685a55a85e",
+        "display": "MCH [Entitic mass] by Automated count"
+      }, {
+        "reference": "urn:uuid:14ca1a5c-1a7f-5917-f95c-4982c716e130",
+        "display": "MCHC [Mass/volume] by Automated count"
+      }, {
+        "reference": "urn:uuid:ff113f60-a54d-c65c-447f-aeb744ad9afb",
+        "display": "Erythrocyte distribution width [Entitic volume] by Automated count"
+      }, {
+        "reference": "urn:uuid:d8d39f2d-d958-2eeb-59b1-3137ef4e7bb2",
+        "display": "Platelets [#/volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:ed165797-3b0d-3608-a394-70d2c8cf927c",
+        "display": "Platelet distribution width [Entitic volume] in Blood by Automated count"
+      }, {
+        "reference": "urn:uuid:44fab5ad-420f-9737-adee-6c261d52d0a8",
+        "display": "Platelet mean volume [Entitic volume] in Blood by Automated count"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "DiagnosticReport"
+    }
+  }, {
+    "fullUrl": "urn:uuid:87714491-905b-bbeb-8341-faf2ec7c648f",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "87714491-905b-bbeb-8341-faf2ec7c648f",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "87714491-905b-bbeb-8341-faf2ec7c648f"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd",
+        "display": "Lucy Gemma Schwanenflugel"
+      },
+      "period": {
+        "start": "2023-04-12T04:52:20+00:00",
+        "end": "2023-04-12T05:07:20+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|00ffb204-07b4-3c72-a678-fa252e6cf86c",
+        "display": "BEDFORD-LEXINGTON INTERNAL MEDICINE, PC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:bc2c9e4c-d87f-9ecd-8048-99d54b80edf4",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "bc2c9e4c-d87f-9ecd-8048-99d54b80edf4",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:87714491-905b-bbeb-8341-faf2ec7c648f"
+      },
+      "onsetDateTime": "2023-04-12T04:52:20+00:00",
+      "abatementDateTime": "2023-04-12T04:52:20+00:00",
+      "recordedDate": "2023-04-12T04:52:20+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:05bc4613-4083-ebde-94cd-9b65b3bfad61",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "05bc4613-4083-ebde-94cd-9b65b3bfad61",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:87714491-905b-bbeb-8341-faf2ec7c648f"
+      },
+      "performedPeriod": {
+        "start": "2023-04-12T04:52:20+00:00",
+        "end": "2023-04-12T05:07:20+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:c8a495f2-5059-1bbe-1e9e-90b3432dbd21",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "c8a495f2-5059-1bbe-1e9e-90b3432dbd21",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "c8a495f2-5059-1bbe-1e9e-90b3432dbd21"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd",
+        "display": "Lucy Gemma Schwanenflugel"
+      },
+      "period": {
+        "start": "2023-06-14T04:52:20+00:00",
+        "end": "2023-06-14T05:07:20+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|00ffb204-07b4-3c72-a678-fa252e6cf86c",
+        "display": "BEDFORD-LEXINGTON INTERNAL MEDICINE, PC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:22e05612-f78e-e720-5d1a-de9f9c12fb02",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "22e05612-f78e-e720-5d1a-de9f9c12fb02",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:c8a495f2-5059-1bbe-1e9e-90b3432dbd21"
+      },
+      "onsetDateTime": "2023-06-14T04:52:20+00:00",
+      "abatementDateTime": "2023-06-14T04:52:20+00:00",
+      "recordedDate": "2023-06-14T04:52:20+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:3bf8f02b-a45d-ccaa-1461-9fe3eadf8217",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "3bf8f02b-a45d-ccaa-1461-9fe3eadf8217",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:c8a495f2-5059-1bbe-1e9e-90b3432dbd21"
+      },
+      "performedPeriod": {
+        "start": "2023-06-14T04:52:20+00:00",
+        "end": "2023-06-14T05:07:20+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:de8e72e3-8167-e898-126b-152cc1bfd2ab",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "de8e72e3-8167-e898-126b-152cc1bfd2ab",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "de8e72e3-8167-e898-126b-152cc1bfd2ab"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd",
+        "display": "Lucy Gemma Schwanenflugel"
+      },
+      "period": {
+        "start": "2023-08-16T04:52:20+00:00",
+        "end": "2023-08-16T05:07:20+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|00ffb204-07b4-3c72-a678-fa252e6cf86c",
+        "display": "BEDFORD-LEXINGTON INTERNAL MEDICINE, PC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:32e498c3-a587-e830-3891-5de7559645ab",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "32e498c3-a587-e830-3891-5de7559645ab",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:de8e72e3-8167-e898-126b-152cc1bfd2ab"
+      },
+      "onsetDateTime": "2023-08-16T04:52:20+00:00",
+      "abatementDateTime": "2025-08-13T04:52:20+00:00",
+      "recordedDate": "2023-08-16T04:52:20+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:e430c730-9b4d-7520-56b3-31ca671f3c77",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "e430c730-9b4d-7520-56b3-31ca671f3c77",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "e430c730-9b4d-7520-56b3-31ca671f3c77"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "AMBULATORY"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd",
+        "display": "Lucy Gemma Schwanenflugel"
+      },
+      "period": {
+        "start": "2023-11-07T13:52:20+00:00",
+        "end": "2023-11-07T14:07:20+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "195662009",
+          "display": "Acute viral pharyngitis (disorder)"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|217cb6f6-e822-3831-9d9d-ffa104971042",
+        "display": "ENCOMPASS HEALTH REHABILITATION HOSP OF NEW ENGLAN"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:a6ea3ed0-ed60-0599-3d0c-99308f63d0af",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "a6ea3ed0-ed60-0599-3d0c-99308f63d0af",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "195662009",
+          "display": "Acute viral pharyngitis (disorder)"
+        } ],
+        "text": "Acute viral pharyngitis (disorder)"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:e430c730-9b4d-7520-56b3-31ca671f3c77"
+      },
+      "onsetDateTime": "2023-11-07T13:52:20+00:00",
+      "abatementDateTime": "2023-11-20T11:52:20+00:00",
+      "recordedDate": "2023-11-07T13:52:20+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:32c29d35-be9d-b715-294e-ab13fea6ff4b",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "32c29d35-be9d-b715-294e-ab13fea6ff4b",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "117015009",
+          "display": "Throat culture (procedure)"
+        } ],
+        "text": "Throat culture (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:e430c730-9b4d-7520-56b3-31ca671f3c77"
+      },
+      "performedPeriod": {
+        "start": "2023-11-07T13:52:20+00:00",
+        "end": "2023-11-07T14:07:20+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:8572b915-b923-f90a-fa30-257322f71072",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "8572b915-b923-f90a-fa30-257322f71072",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "8572b915-b923-f90a-fa30-257322f71072"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd",
+        "display": "Lucy Gemma Schwanenflugel"
+      },
+      "period": {
+        "start": "2023-11-15T04:52:20+00:00",
+        "end": "2023-11-15T05:07:20+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|00ffb204-07b4-3c72-a678-fa252e6cf86c",
+        "display": "BEDFORD-LEXINGTON INTERNAL MEDICINE, PC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:d6ff2940-f303-07b4-22d6-ddaf5eac2873",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "d6ff2940-f303-07b4-22d6-ddaf5eac2873",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "d6ff2940-f303-07b4-22d6-ddaf5eac2873"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "OUTPATIENT"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd",
+        "display": "Lucy Gemma Schwanenflugel"
+      },
+      "period": {
+        "start": "2023-12-03T04:52:20+00:00",
+        "end": "2023-12-03T05:07:20+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "65363002",
+          "display": "Otitis media"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|217cb6f6-e822-3831-9d9d-ffa104971042",
+        "display": "ENCOMPASS HEALTH REHABILITATION HOSP OF NEW ENGLAN"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:d51bf543-eafc-f4b7-c96b-48922720cf84",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "d51bf543-eafc-f4b7-c96b-48922720cf84",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "65363002",
+          "display": "Otitis media"
+        } ],
+        "text": "Otitis media"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:d6ff2940-f303-07b4-22d6-ddaf5eac2873"
+      },
+      "onsetDateTime": "2023-12-03T04:52:20+00:00",
+      "abatementDateTime": "2024-02-14T04:52:20+00:00",
+      "recordedDate": "2023-12-03T04:52:20+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:b49ffca3-dcc1-d35c-1fa6-bfa2a872b4b3",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "b49ffca3-dcc1-d35c-1fa6-bfa2a872b4b3",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement" ]
+      },
+      "status": "stopped",
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "308192",
+          "display": "Amoxicillin 500 MG Oral Tablet"
+        } ],
+        "text": "Amoxicillin 500 MG Oral Tablet"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "effectiveDateTime": "2023-12-03T04:52:20+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "MedicationStatement"
+    }
+  }, {
+    "fullUrl": "urn:uuid:b7f7a5c7-d85e-f937-49c9-f5a8b9c835cf",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "b7f7a5c7-d85e-f937-49c9-f5a8b9c835cf",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement" ]
+      },
+      "status": "stopped",
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "198405",
+          "display": "Ibuprofen 100 MG Oral Tablet"
+        } ],
+        "text": "Ibuprofen 100 MG Oral Tablet"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "effectiveDateTime": "2023-12-03T04:52:20+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "MedicationStatement"
+    }
+  }, {
+    "fullUrl": "urn:uuid:5b0ee6a5-45ef-7ffd-f403-1caf14074a2e",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "5b0ee6a5-45ef-7ffd-f403-1caf14074a2e",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "5b0ee6a5-45ef-7ffd-f403-1caf14074a2e"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd",
+        "display": "Lucy Gemma Schwanenflugel"
+      },
+      "period": {
+        "start": "2024-02-14T04:52:20+00:00",
+        "end": "2024-02-14T05:07:20+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|00ffb204-07b4-3c72-a678-fa252e6cf86c",
+        "display": "BEDFORD-LEXINGTON INTERNAL MEDICINE, PC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:c2ebb746-7240-4535-eb06-a44949d63939",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "c2ebb746-7240-4535-eb06-a44949d63939",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "c2ebb746-7240-4535-eb06-a44949d63939"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd",
+        "display": "Lucy Gemma Schwanenflugel"
+      },
+      "period": {
+        "start": "2024-05-15T04:52:20+00:00",
+        "end": "2024-05-15T05:07:20+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|00ffb204-07b4-3c72-a678-fa252e6cf86c",
+        "display": "BEDFORD-LEXINGTON INTERNAL MEDICINE, PC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:2f0756b1-8896-0076-bcb8-ccfb3dcb544d",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "2f0756b1-8896-0076-bcb8-ccfb3dcb544d",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "2f0756b1-8896-0076-bcb8-ccfb3dcb544d"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd",
+        "display": "Lucy Gemma Schwanenflugel"
+      },
+      "period": {
+        "start": "2024-08-14T04:52:20+00:00",
+        "end": "2024-08-14T05:07:20+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|00ffb204-07b4-3c72-a678-fa252e6cf86c",
+        "display": "BEDFORD-LEXINGTON INTERNAL MEDICINE, PC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:f144ae53-00f0-106a-2557-009e09068712",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "f144ae53-00f0-106a-2557-009e09068712",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "f144ae53-00f0-106a-2557-009e09068712"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd",
+        "display": "Lucy Gemma Schwanenflugel"
+      },
+      "period": {
+        "start": "2025-02-12T04:52:20+00:00",
+        "end": "2025-02-12T05:07:20+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|00ffb204-07b4-3c72-a678-fa252e6cf86c",
+        "display": "BEDFORD-LEXINGTON INTERNAL MEDICINE, PC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:49901d4b-671f-5466-4e73-39cc4d6f58fe",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "49901d4b-671f-5466-4e73-39cc4d6f58fe",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "49901d4b-671f-5466-4e73-39cc4d6f58fe"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "AMBULATORY"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd",
+        "display": "Lucy Gemma Schwanenflugel"
+      },
+      "period": {
+        "start": "2025-08-02T04:52:20+00:00",
+        "end": "2025-08-02T05:07:20+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "36971009",
+          "display": "Sinusitis (disorder)"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|217cb6f6-e822-3831-9d9d-ffa104971042",
+        "display": "ENCOMPASS HEALTH REHABILITATION HOSP OF NEW ENGLAN"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:ed76cb61-ce29-13ab-630e-bc6a050934ee",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "ed76cb61-ce29-13ab-630e-bc6a050934ee",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "36971009",
+          "display": "Sinusitis (disorder)"
+        } ],
+        "text": "Sinusitis (disorder)"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:49901d4b-671f-5466-4e73-39cc4d6f58fe"
+      },
+      "onsetDateTime": "2025-08-02T04:52:20+00:00",
+      "abatementDateTime": "2025-11-07T04:52:20+00:00",
+      "recordedDate": "2025-08-02T04:52:20+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:4c60178f-a80f-8a25-be19-38fc550d2bbf",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "4c60178f-a80f-8a25-be19-38fc550d2bbf",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationStatement" ]
+      },
+      "status": "stopped",
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "562251",
+          "display": "Amoxicillin 250 MG / Clavulanate 125 MG Oral Tablet"
+        } ],
+        "text": "Amoxicillin 250 MG / Clavulanate 125 MG Oral Tablet"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "effectiveDateTime": "2025-08-02T04:52:20+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "MedicationStatement"
+    }
+  }, {
+    "fullUrl": "urn:uuid:4016d3bc-d4f5-8327-e708-4d7c975bad90",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "4016d3bc-d4f5-8327-e708-4d7c975bad90",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "4016d3bc-d4f5-8327-e708-4d7c975bad90"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd",
+        "display": "Lucy Gemma Schwanenflugel"
+      },
+      "period": {
+        "start": "2025-08-13T04:52:20+00:00",
+        "end": "2025-08-13T05:07:20+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|00ffb204-07b4-3c72-a678-fa252e6cf86c",
+        "display": "BEDFORD-LEXINGTON INTERNAL MEDICINE, PC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:76b4dea6-80ec-3b15-13a8-6631fd15d83c",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "76b4dea6-80ec-3b15-13a8-6631fd15d83c",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:4016d3bc-d4f5-8327-e708-4d7c975bad90"
+      },
+      "performedPeriod": {
+        "start": "2025-08-13T04:52:20+00:00",
+        "end": "2025-08-13T05:07:20+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  }, {
+    "fullUrl": "urn:uuid:15e82675-e0f7-ab67-2bab-f8f22f604c9e",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "15e82675-e0f7-ab67-2bab-f8f22f604c9e",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "15e82675-e0f7-ab67-2bab-f8f22f604c9e"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "AMBULATORY"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd",
+        "display": "Lucy Gemma Schwanenflugel"
+      },
+      "period": {
+        "start": "2025-09-05T04:52:20+00:00",
+        "end": "2025-09-05T05:07:20+00:00"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "36971009",
+          "display": "Sinusitis (disorder)"
+        } ]
+      } ],
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|217cb6f6-e822-3831-9d9d-ffa104971042",
+        "display": "ENCOMPASS HEALTH REHABILITATION HOSP OF NEW ENGLAN"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:36d00c6e-0505-dc64-676f-6adbe4bdceba",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "36d00c6e-0505-dc64-676f-6adbe4bdceba",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "40055000",
+          "display": "Chronic sinusitis (disorder)"
+        } ],
+        "text": "Chronic sinusitis (disorder)"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:15e82675-e0f7-ab67-2bab-f8f22f604c9e"
+      },
+      "onsetDateTime": "2025-09-05T04:52:20+00:00",
+      "recordedDate": "2025-09-05T04:52:20+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:77ca5b19-abf1-78a4-b7e1-77ce42069689",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "77ca5b19-abf1-78a4-b7e1-77ce42069689",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "77ca5b19-abf1-78a4-b7e1-77ce42069689"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd",
+        "display": "Lucy Gemma Schwanenflugel"
+      },
+      "period": {
+        "start": "2026-02-11T04:52:20+00:00",
+        "end": "2026-02-11T05:07:20+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|00ffb204-07b4-3c72-a678-fa252e6cf86c",
+        "display": "BEDFORD-LEXINGTON INTERNAL MEDICINE, PC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:2af4e23f-9a3c-4dd0-bb27-50202b1dc282",
+    "resource": {
+      "resourceType": "Condition",
+      "id": "2af4e23f-9a3c-4dd0-bb27-50202b1dc282",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose" ]
+      },
+      "clinicalStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "resolved"
+        } ]
+      },
+      "verificationStatus": {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed"
+        } ]
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "314529007",
+          "display": "Medication review due (situation)"
+        } ],
+        "text": "Medication review due (situation)"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:77ca5b19-abf1-78a4-b7e1-77ce42069689"
+      },
+      "onsetDateTime": "2026-02-11T04:52:20+00:00",
+      "abatementDateTime": "2026-08-12T04:52:20+00:00",
+      "recordedDate": "2026-02-11T04:52:20+00:00"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Condition"
+    }
+  }, {
+    "fullUrl": "urn:uuid:791cfdad-ce6c-23cb-9fdb-44cb17c0ea66",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "791cfdad-ce6c-23cb-9fdb-44cb17c0ea66",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung" ]
+      },
+      "identifier": [ {
+        "type": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "VN"
+          } ]
+        },
+        "system": "http://medizininformatik-initiative.de/fhir/NamingSystem/Aufnahmenummer/MusterKrankenhaus",
+        "value": "791cfdad-ce6c-23cb-9fdb-44cb17c0ea66"
+      } ],
+      "status": "finished",
+      "class": {
+        "system": "http://hl7.org/fhir/v3/ActCode/cs.html",
+        "code": "AMB",
+        "display": "WELLNESS"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd",
+        "display": "Lucy Gemma Schwanenflugel"
+      },
+      "period": {
+        "start": "2026-08-12T04:52:20+00:00",
+        "end": "2026-08-12T05:07:20+00:00"
+      },
+      "serviceProvider": {
+        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|00ffb204-07b4-3c72-a678-fa252e6cf86c",
+        "display": "BEDFORD-LEXINGTON INTERNAL MEDICINE, PC"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Encounter"
+    }
+  }, {
+    "fullUrl": "urn:uuid:cf51fc4a-8dc2-9c58-3782-c547c8d5ada8",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "cf51fc4a-8dc2-9c58-3782-c547c8d5ada8",
+      "meta": {
+        "profile": [ "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure" ]
+      },
+      "status": "completed",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "430193006",
+          "display": "Medication Reconciliation (procedure)"
+        } ],
+        "text": "Medication Reconciliation (procedure)"
+      },
+      "subject": {
+        "reference": "urn:uuid:21586cc0-9d70-ae84-0024-33a5fe63ddfd"
+      },
+      "encounter": {
+        "reference": "urn:uuid:791cfdad-ce6c-23cb-9fdb-44cb17c0ea66"
+      },
+      "performedPeriod": {
+        "start": "2026-08-12T04:52:20+00:00",
+        "end": "2026-08-12T05:07:20+00:00"
+      }
+    },
+    "request": {
+      "method": "POST",
+      "url": "Procedure"
+    }
+  } ]
+}
